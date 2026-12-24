@@ -15,23 +15,28 @@ const layouts = lang === 'en' ? ['Sonic|Sensory|Lab', 'Sonic Sensory|Lab'] : ['è
   const gl = cv.getContext('webgl', { antialias: false, powerPreference: 'low-power' });
   if (!gl) return;
   const frag = `precision highp float;
-uniform vec2 R, M; uniform float D, T, H, F, Y, E; uniform int K; uniform sampler2D S, B;
+uniform bool Compact; uniform vec2 R, M, Stage; uniform float D, T, H, F, Y, E; uniform int K; uniform sampler2D S, B;
 const vec3 INK = vec3(.043), PAPER = vec3(.898);
 float hash(vec2 p){ p = fract(p * vec2(.1031, .1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }
 // The name scrolls with the page, the pattern stays put. Y: scroll, E: height of the opening.
-float txt(vec2 p){ p.y += Y; return p.y > R.y ? 0. : texture2D(S, p / R).r; }
-float soft(vec2 p){ p.y += Y; return p.y > R.y ? 0. : texture2D(B, p / R).r; }
+float txt(vec2 p){ p.y += Y; return Stage.y <= 0. || p.y > R.y ? 0. : texture2D(S, p / R).r; }
+float soft(vec2 p){ p.y += Y; return Stage.y <= 0. || p.y > R.y ? 0. : texture2D(B, p / R).r; }
 void main(){
   vec2 p = vec2(gl_FragCoord.x, R.y * D - gl_FragCoord.y) / D;
+  bool mobile = Compact;
+  bool opening = mobile && Stage.y > 0.;
+  float margin = min(p.y + Y - Stage.x, Stage.y - p.y - Y);
+  if (opening && margin < 0.) { gl_FragColor = vec4(PAPER, 1.); return; }
   float m = H * exp(-dot(p - M, p - M) / 26000.);
   // Direct contact displaces the pattern even where there are no letters.
   float press = F * exp(-dot(p - M, p - M) / 14500.);
   vec3 col = PAPER;
   float quiet = smoothstep(E - 30., E + 30., p.y + Y);
+  if (opening) quiet = 0.;
   if (K == 0) {                 // order and disorder: nested squares on a grid, shaken loose (after Vera Molnar)
     float s = R.x < 700. ? 6.5 : 12.;
     float a = 0.;
-    p -= (p - M) * (.49 * press);
+    p -= (p - M) * ((mobile ? .25 : .49) * press);
     vec2 g = floor(p / s);
     vec2 c = (g + .5) * s;
     float on = step(.5, txt(c));
@@ -53,24 +58,26 @@ void main(){
   } else if (K == 1) {          // the same shape many times over, each copy turning at its own rate (after John Whitney)
     float u = min(R.x, R.y);
     if (quiet >= 1.) { gl_FragColor = vec4(PAPER, 1.); return; }
-    for (int i = 22; i >= 0; i--) {
-      float f = float(i);
-      vec2 o = vec2(sin(T * .35 + f * .09 * (1. + .6 * sin(T * .11))), cos(T * .27 + f * .13)) * f * u * .0125;
-      // Pull the echoes apart even when pressing the exact center.
-      o -= (M - R * .5) * (H + .75 * F) * f * .012;
-      o += F * u * .085 * vec2(sin(f * .23), cos(f * .23) - 1.);
-      float t = txt(p + o);
-      float k = mod(f, 2.);
-      vec3 c = k > .5 ? PAPER : INK;
-      if (i == 6) c = vec3(.894, .325, .169);
-      if (i == 12) c = vec3(.169, .384, .851);
-      if (i == 18) c = vec3(.071, .565, .435);
-      col = mix(col, c, t);
+    // Bound the entire sweep, including touch and hover. The phone uses half
+    // as many samples and keeps a paper gap between each colour.
+    float reach = mobile ? min(23., u * .06) : min(60., min(R.x * .05, (Stage.y - Stage.x) * .12));
+    vec2 drag = clamp((M - vec2(R.x * .5, (Stage.x + Stage.y) * .5 - Y)) / (u * .37), -1., 1.);
+    for (int i = 12; i >= 0; i--) {
+      if (mobile && i > 6) continue;
+      float f = float(i) / (mobile ? 6. : 12.);
+      vec2 spin = vec2(cos(.62 * T + f * 1.18), sin(.46 * T + f * .93));
+      vec2 delta = mix(spin * .68, .88 * drag + .12 * spin, H);
+      vec2 o = f * reach * delta;
+      vec3 c = mod(float(i), 2.) > .5 ? PAPER : INK;
+      if (i == (mobile ? 2 : 4)) c = vec3(.894, .325, .169);
+      if (i == (mobile ? 4 : 8)) c = vec3(.169, .384, .851);
+      if (i == (mobile ? 6 : 12)) c = vec3(.071, .565, .435);
+      col = mix(col, c, txt(p - o));
     }
   } else if (K == 2) {          // the name exists only where the stripes slip out of step (after Bridget Riley)
     float P = R.x < 700. ? 9. : 13.;
     float w = sin(p.x * .0065 + T * .5) * 26. + sin(p.x * .013 - T * .33 + p.y * .004) * 14.;
-    w += m * 70. + press * 22. * sin((p.x - M.x) * .032);
+    w += m * (mobile ? 37. : 70.) + press * (mobile ? 13. : 22.) * sin((p.x - M.x) * .032);
     float t = smoothstep(.25, .75, txt(p));
     float y = (p.y + w) / P + t * .5;
     float v = abs(fract(y) - .5) * 2.;
@@ -80,14 +87,15 @@ void main(){
     float G = R.x < 700. ? 4. : 6.5;
     float A = G * 2.6 * (1. + .35 * sin(T * .6));
     float a = 0.;
-    p.y += press * (26. + 12. * cos((p.x - M.x) * .055));
+    p.y += press * (mobile ? .45 : 1.) * (26. + 12. * cos((p.x - M.x) * .055));
     float j0 = floor(p.y / G);
     for (int i = -1; i < 8; i++) {
+      if (mobile && i > 4) break;
       float y = (j0 + float(i) + .5) * G;
       float roll = exp(-pow((y - mod(T * 70., R.y * 1.6) + R.y * .2) / 60., 2.));
-      float x = p.x + roll * 34. * sin(y * .09 + T * 5.) + m * 16. * sin(y * .12 + T * 6.);
+      float x = p.x + roll * (mobile ? 7. : 34.) * sin(y * .09 + T * 5.) + m * (mobile ? 6. : 16.) * sin(y * .12 + T * 6.);
       float b = soft(vec2(x, y)), b2 = soft(vec2(x + 2., y));
-      float lift = A * (1. + m * 1.6);
+      float lift = A * (mobile ? .82 + .42 * m : 1. + m * 1.6);
       float wob = sin(x * .05 + y * .3 + T * 3.) * (1. + b * 2.);
       float d = abs(p.y - (y - b * lift + wob)) / sqrt(1. + pow((b2 - b) * lift * .5, 2.));
       float th = mix(.12, G * .3, smoothstep(.15, .8, b));
@@ -96,9 +104,10 @@ void main(){
     col = mix(PAPER, INK, a);
   }
   float faint = K == 0 ? .32 : K == 1 ? .1 : K == 2 ? .075 : .2;
-  if (R.x < 700.) faint = K == 0 ? .5 : K == 1 ? .2 : K == 2 ? .14 : .36;   // small screens need more contrast
+  if (mobile) faint = K == 0 ? .14 : K == 2 ? .05 : .12;
   faint += press * .12;
-  gl_FragColor = vec4(mix(PAPER, col, mix(1., faint, quiet)), 1.);
+  float strength = mix(smoothstep(0., mobile ? 26. : 20., margin), faint, quiet);
+  gl_FragColor = vec4(mix(PAPER, col, strength), 1.);
 }`;
   const program = (vertex, fragment) => {
     const pr = gl.createProgram();
@@ -115,7 +124,7 @@ void main(){
   const screen = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, screen);
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
   gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-  const U = {}; for (const n of ['R', 'M', 'D', 'T', 'H', 'F', 'Y', 'E', 'K', 'S', 'B']) U[n] = gl.getUniformLocation(pr, n);
+  const U = {}; for (const n of ['Compact', 'R', 'M', 'Stage', 'D', 'T', 'H', 'F', 'Y', 'E', 'K', 'S', 'B']) U[n] = gl.getUniformLocation(pr, n);
   gl.uniform1i(U.S, 0); gl.uniform1i(U.B, 1);
   const tex = [0, 1].map((i) => {
     gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
@@ -224,24 +233,62 @@ void main(){
   const activeTraces = () => kind === 1 && (whitney ??= makeTraces());
   let traces = activeTraces();
   let traceTime = 0;
+  const art = top?.querySelector('.art');
+  const phone = matchMedia('(max-width: 700px), (max-height: 520px) and (pointer: coarse)');
+  let y0 = 0, y1 = 0, ground = false;
   const type = () => {
     if (!top) return;                 // set the name as large as the free area allows
     const c = document.createElement('canvas'), x = c.getContext('2d', { willReadFrequently: true }); c.width = w; c.height = h;
     x.fillStyle = '#000'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = font; x.textBaseline = 'alphabetic';
-    const pad = w < 700 ? 20 : 60, head = document.querySelector('.site-header').offsetHeight, bottom = document.querySelector('.intro').offsetHeight + (w < 700 ? 30 : 60);
-    const zh = !font.includes('Sora'), cap = zh ? 0.86 : 0.74, lead = zh ? 1.04 : 0.98, room = top.clientHeight - head - bottom;
-    const fit = layouts.map((l) => ({ l, s: Math.min((w - pad * 2) / Math.max(...l.map((s) => x.measureText(s).width)), room / ((lead * (l.length - 1) + cap + (zh ? 0 : .2)) * 100)) })).sort((a, b) => b.s - a.s)[0];
-    const px = fit.s * 100; x.font = font.replace('100px', px + 'px');
-    const tall = px * (lead * (fit.l.length - 1) + cap), y0 = head + (room - tall) / 2 + px * cap * (zh ? .98 : 1);
-    fit.l.forEach((s, i) => x.fillText(s, pad - px * (zh ? .03 : .05), y0 + i * px * lead));
+    const zh = !font.includes('Sora');
+    // Measure the actual glyphs and keep the entire motion inside the artwork.
+    const mobile = phone.matches;
+    const box = art.getBoundingClientRect();
+    y0 = Math.round(box.top + scrollY);
+    y1 = Math.min(h, y0 + Math.round(box.height));
+    const room = y1 - y0;
+    const reach = mobile ? Math.min(23, w * .06) : Math.min(60, w * .05, room * .12);
+    const gap = mobile ? Math.min(24, w * .055) : reach * .85;
+    const pad = mobile ? reach + 15 : Math.max(60, reach + 20);
+    const choices = mobile ? [layouts[zh ? 1 : 0]] : layouts;
+    const fits = choices.map(lines => {
+      const metrics = lines.map(s => x.measureText(s));
+      const widths = metrics.map(m => m.actualBoundingBoxLeft + m.actualBoundingBoxRight);
+      const heights = metrics.map(m => m.actualBoundingBoxAscent + m.actualBoundingBoxDescent);
+      const widest = Math.max(...widths), total = heights.reduce((a, b) => a + b, 0);
+      const spaces = gap * (lines.length - 1);
+      const scale = Math.max(.01, Math.min((w - 2 * pad) / widest, (room - 2 * (reach + 20) - spaces) / total));
+      return { lines, widths, heights, widest, scale, tall: total * scale + spaces };
+    });
+    const fit = fits.sort((a,b) => b.scale - a.scale)[0];
+    x.font = font.replace('100px', fit.scale * 100 + 'px');
+    let lineTop = y0 + (room - fit.tall) / 2;
+    fit.lines.forEach((line, i) => {
+      const m = x.measureText(line);
+      const extra = (fit.widest - fit.widths[i]) * fit.scale;
+      const left = mobile ? (w - fit.widest * fit.scale) / 2 + (zh && i === 1 ? extra : 0) : pad;
+      x.fillText(line, left + m.actualBoundingBoxLeft, lineTop + m.actualBoundingBoxAscent);
+      lineTop += fit.heights[i] * fit.scale + gap;
+    });
     tex[0](c);
     let b = c; for (const k of w < 700 ? [2] : [2, 4]) { const n = document.createElement('canvas'); n.width = w / k; n.height = h / k; const z = n.getContext('2d'); z.imageSmoothingQuality = 'high'; z.drawImage(b, 0, 0, n.width, n.height); b = n; }
     tex[1](b);
   };
   const end = () => top ? top.clientHeight : -1000;
-  const below = () => scrollY > end();   // only the faint ground is in view
+  const below = () => phone.matches ? ground : scrollY > end();
+  // On mobile the artwork scrolls with the document. After it leaves the screen,
+  // reuse the same canvas for the faint ground, without a second WebGL context.
+  const place = () => {
+    ground = !top || (phone.matches && scrollY >= y1);
+    cv.classList.toggle('in-page', phone.matches && !ground);
+  };
   const draw = () => {
-    const y = Math.max(0, scrollY), e = end(), cut = e - y;
+    const opening = phone.matches && !ground;
+    const y = phone.matches ? 0 : Math.max(0, scrollY);
+    const e = phone.matches ? (opening ? h + 32 : -1000) : end();
+    const cut = e - y;
+    gl.uniform1i(U.Compact, phone.matches ? 1 : 0);
+    gl.uniform2f(U.Stage, ground ? 0 : y0, ground ? 0 : y1);
     if (traces && cut <= -30) {
       gl.clear(gl.COLOR_BUFFER_BIT);
       traces(cut);
@@ -250,22 +297,34 @@ void main(){
     gl.uniform2f(U.R, w, h); gl.uniform2f(U.M, mx, my); gl.uniform1f(U.D, dpr); gl.uniform1f(U.T, t); gl.uniform1f(U.H, near);
     gl.uniform1f(U.F, touch ? near : 0);
     gl.uniform1f(U.Y, y); gl.uniform1f(U.E, e);
+    if (opening) {
+      gl.clearColor(.898, .898, .898, 1);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.enable(gl.SCISSOR_TEST);
+      gl.scissor(0, Math.floor((h - y1) * dpr), cv.width, Math.ceil((y1 - y0) * dpr));
+    }
     gl.uniform1i(U.K, kind); gl.drawArrays(gl.TRIANGLES, 0, 3);
+    if (opening) gl.disable(gl.SCISSOR_TEST);
     if (traces && cut < h) traces(cut);
   };
   const size = () => {
     if (cv.clientWidth === w && cv.clientHeight === h) return;
     dpr = Math.min(devicePixelRatio || 1, 1.5); w = cv.clientWidth; h = cv.clientHeight;
     cv.width = w * dpr; cv.height = h * dpr; gl.viewport(0, 0, cv.width, cv.height);
-    type(); draw();
+    type(); place(); draw(); schedule();
   };
   const intro = top?.querySelector('.intro');
   let touch = false, held = false;
+  const schedule = () => { if (!raf && !still.matches) raf = requestAnimationFrame(tick); };
   const tick = (now) => {
-    raf = requestAnimationFrame(tick);
+    raf = 0;
+    // A preference change can reach a pending frame before the change event.
+    if (still.matches) { run(); return; }
     const calm = below();
-    const movingLines = traces && (calm || scrollY > 0);
-    if (!movingLines && !touch && now - last < (calm ? 64 : 31)) return;
+    const movingLines = traces && (calm || (!phone.matches && scrollY > 0));
+    if (phone.matches && calm && !touch && !hover && near < .005) return;
+    schedule();
+    if (!phone.matches && !movingLines && !touch && now - last < (calm ? 64 : 31)) return;
     const dt = Math.min((now - last) / 1000, .1); last = now; t += dt * (calm ? (w < 700 ? .7 : .4) : 1);
     if (movingLines) traceTime += dt;
     if (touch) {
@@ -282,13 +341,13 @@ void main(){
     draw();
   };
   const run = () => {
-    cancelAnimationFrame(raf);
+    cancelAnimationFrame(raf); raf = 0;
     if (still.matches) { touch = held = hover = false; near = 0; draw(); }
-    else raf = requestAnimationFrame(tick);
+    else schedule();
   };
   addEventListener('pointermove', (e) => {
     if (e.pointerType === 'touch' || held) return;
-    touch = false;
+    touch = false; schedule();
     const b = cv.getBoundingClientRect();
     tx = e.clientX - b.left; ty = e.clientY - b.top; hover = Boolean(traces) || !below();
   }, { passive: true });
@@ -309,31 +368,33 @@ void main(){
     const start = e.type === 'touchstart';
     if (!start && !held) return;
     const point = e.touches[0];
-    tx = point.clientX; ty = point.clientY;
+    tx = point.clientX; ty = point.clientY + (phone.matches && !ground ? scrollY : 0);
     if (start) {
-      touch = held = true; hover = false;
+      touch = held = true; hover = false; schedule();
       mx = tx; my = ty; near = .3;
       if (intro) intro.removeAttribute('data-gesture');
     }
     // Reduced motion responds only to direct manipulation, without inertia.
     if (still.matches) { mx = tx; my = ty; near = .45; draw(); }
   };
-  if (top) {
-    top.style.touchAction = 'pan-y pinch-zoom';
-    intro.dataset.gesture = cv.dataset.gesture;
-  }
+  if (top) intro.dataset.gesture = cv.dataset.gesture;
   for (const n of ['touchstart', 'touchmove']) addEventListener(n, track, { passive: true });
   for (const n of ['touchend', 'touchcancel', 'blur', 'pagehide']) addEventListener(n, release);
   size();
-  if (top) { h1.className = 'sr-only'; document.fonts.load(font, h1.textContent).then(() => { type(); draw(); }); }
+  if (top) { h1.className = 'sr-only'; document.fonts.load(font, h1.textContent).then(() => { type(); place(); draw(); }); }
   let asked = false;
   addEventListener('scroll', () => {
+    if (phone.matches) {
+      if (top && ground !== (scrollY >= y1)) { place(); draw(); schedule(); }
+      return;
+    }
     // The curve pass already redraws on every frame. On inner pages it stays fixed.
     if (asked || (touch && !still.matches) || (traces && (!top || (!still.matches && scrollY > 0)))) return;
     asked = true;
     requestAnimationFrame(() => { asked = false; draw(); });
   }, { passive: true });
   new ResizeObserver(size).observe(cv);
+  if (art) new ResizeObserver(() => { type(); place(); draw(); }).observe(art);
   run();
   still.addEventListener('change', run);
 

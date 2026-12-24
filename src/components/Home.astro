@@ -9,8 +9,8 @@ const all = await works();
 ---
 <Base lang={lang} description={t.lead} image={all[0].data.image.src} current="work" home>
   <div class="top">
+    <div class="art"><h1 class="big">{t.name}</h1></div>
     <p class="intro">{t.lead}</p>
-    <h1 class="big">{t.name}</h1>
   </div>
   <nav class="filter" aria-label={t.filter}>
     <a href="#all" data-tag="">{t.all}</a>

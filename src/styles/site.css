@@ -22,7 +22,8 @@ h1 { margin: 40px 0 0; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.15; l
 .home .site-header nav a:not(.lang) { padding: 5px 10px; }
 .home .site-header nav { gap: 14px; }
 .home .site-header .lang:hover { background: var(--ink); }
-.home .top { position: relative; height: 100svh; margin-top: -101px; display: flex; align-items: flex-end; }
+.home .top { position: relative; height: 100svh; margin-top: -101px; padding-top: 101px; display: flex; flex-direction: column; align-items: flex-start; }
+.home .art { touch-action: pan-y pinch-zoom; flex: 1; width: 100%; display: grid; align-items: center; }
 .home .intro { position: relative; z-index: 1; margin: 0 0 36px; padding: 18px 22px; max-width: 40em; }
 @media (hover: none) and (pointer: coarse) {
   .home .intro[data-gesture]::before {
@@ -61,7 +62,7 @@ h1 { margin: 40px 0 0; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.15; l
 .fx-control:active { transform: scale(.91); }
 @media (hover: hover) { .fx-control:hover .cycle { transform-origin: center; transform: rotate(45deg); } }
 @media (prefers-reduced-motion: no-preference) { .fx-control .cycle { transition: transform .24s ease; } }
-@media (max-width: 640px) {
+@media (max-width: 700px), (max-height: 520px) and (pointer: coarse) {
   .fx-control { top: max(18px, env(safe-area-inset-top)); left: max(16px, env(safe-area-inset-left)); }
   /* Keep the visible tab in the 20px gutter, with extra room to tap. */
   .fx-control.away, a.fx-control {
@@ -148,16 +149,53 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; margin-top: 120px; padding-bottom: 56px; font-size: 14px; color: #333; }
 
 @media (max-width: 1000px) { .wall { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 640px) {
+@media (max-width: 700px), (max-height: 520px) and (pointer: coarse) {
   .wrap { padding-inline: 20px; }
   .site-header { flex-wrap: wrap; gap: 14px; padding-block: 22px 18px; }
   .site-header nav { gap: 22px; width: 100%; }
   .lang { margin-left: auto; }
   h1 { margin-top: 20px; }
   .intro { margin-bottom: 24px; }
-  .home .top { margin-top: -77px; }
+  .home .top { display: block; height: auto; margin-top: 0; padding-top: 0; }
+  .home .art {
+    height: clamp(300px, min(115vw, 55svh), 520px);
+  }
+  .home .fx { min-height: 400px; pointer-events: none; }
+  .home .fx.in-page { position: absolute; }
+  @media (prefers-reduced-motion: no-preference) {
+    .home .fx:not(.in-page) { animation: ground-in .35s ease-out; }
+    @keyframes ground-in { from { opacity: 0; } to { opacity: 1; } }
+  }
+  .home .site-header nav a, .home .intro { background: transparent; }
   .home .site-header nav { width: auto; }
-  .home .intro { margin: 0 0 20px; padding: 12px 14px; font-size: 16px; }
+  .home .intro[data-gesture]::before {
+    left: 0; bottom: calc(100% - 23px);
+    padding: 0;
+    color: var(--soft); font-size: 12px; background: transparent;
+  }
+  .home .intro { max-width: none; padding: 38px 0 0; margin: 0;
+    font-size: clamp(16px, 4.2vw, 19px); line-height: 1.6; letter-spacing: -.012em; }
+  .home:lang(zh-Hant) .intro { line-height: 1.8; letter-spacing: 0; }
+  .home .filter {
+    margin-block: 32px 20px;
+    border-top: 1px solid #ababab;
+    padding-top: 10px;
+    gap: 0 16px;
+    font-size: 14px;
+  }
+  .home .filter a { display: flex; align-items: center; min-height: 44px; }
+  .home .filter .sq { width: 9px; height: 9px; margin-right: 5px; }
+  .home:lang(zh-Hant) .filter { justify-content: space-between; column-gap: 4px; }
+  .home:lang(en) .filter { justify-content: space-between; gap: 0 6px; font-size: clamp(12px, 3.28vw, 14px); }
+  .home:lang(en) .filter .sq { width: 8px; height: 8px; margin-right: 4px; }
+  @media (max-width: 374px) {
+    .home:lang(en) .filter { display: grid; grid-template-columns: auto auto auto; font-size: 14px; }
+    .home:lang(zh-Hant) .filter { font-size: 13px; }
+  }
+  .home .cap { flex-wrap: wrap; row-gap: 2px; }
+  .home .cap > span:first-child { text-wrap: pretty; }
+  .home .date { font-variant-numeric: tabular-nums; }
+  .home .tags { font-size: 13px; }
   .wall { grid-template-columns: 1fr; gap: 32px; }
   .gallery { columns: 1; }
   .wide iframe { display: none; } /* phones show only page one of an embedded PDF; the link opens it all */
