@@ -1,0 +1,23 @@
+tags: [talk]
+start: "2024-07-20"
+date: "2024.7.20"
+image: ../../assets/works/scientist-artist.jpg
+poster: false
+en:
+  title: "Scientists × Artists Prototyping Room"
+  body:
+    - "In this panel, organised with the Coevolution Research Assembly, two scientists and two artists shared their work and looked for ways to collaborate."
+    - "The scientists came from the National Center for High-performance Computing and the National Laboratory Animal Center. They spoke about computing and cloud rendering for the stage, and about gene modification in biomedical research. Performing artist Su Wen-Chi talked about technology and the body, and visual artist Yao Jui-Lan about working with scientists and local communities."
+zh:
+  title: "科學家✕藝術家提案室"
+  by: "郭嘉真、張小慧、蘇文琪、姚睿蘭"
+  body:
+    - "這場圓桌論壇與共演化研究隊合作，邀請兩位科學家與兩位藝術家分享各自的工作，一起尋找合作的可能。"
+    - "國家高速網路與計算中心的郭嘉真介紹計算科學與雲端算圖在舞台上的應用，國家實驗動物中心的張小慧介紹生物醫學研究中的基因改造。表演藝術家蘇文琪談科技與身體，視覺藝術家姚睿蘭分享與科學家及在地社群合作的經驗。"
+gallery:
+  - image: ../../assets/works/scientist-artist-1.jpg
+    en: "The panel in the Technology Building, Taipei."
+    zh: "論壇現場，科技大樓。"
+  - image: ../../assets/works/scientist-artist-2.jpg
+    en: "Speakers in discussion."
+    zh: "講者討論。"

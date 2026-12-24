@@ -1,0 +1,31 @@
+tags: [project, residency, exhibition]
+start: "2022-11-26"
+date: "2022.11.26–2023.2.26"
+image: ../../assets/works/interfaces-0.jpg
+poster: false
+en:
+  title: "Interfaces of the Invisible"
+  body:
+    - "Building on the Plastic Soup project, which connected artists from Latin America and Taiwan, Interfaces of the Invisible continued the focus on environmental data interpretation. In 2022, the project unfolded in Querétaro, Mexico, where the Zone Sound Creative team was invited to participate in field research and an artist residency, exploring invisible signals and phenomena in nature."
+    - "The project centered around “environmental sensing” and “embodied experience,” using redesigned aeolian harps and other installations to reveal invisible natural elements such as airflow, geological patterns, and sound waves, translating them into sensory perceptions. The design of the aeolian harps, influenced by factors like wind speed and string material, generated aleatoric music, reflecting the spontaneous creativity of nature without human intervention."
+    - "During the exhibition at the Museo de la Ciudad de Querétaro, we collaborated with the Geoscience Center of the National Autonomous University of Mexico (UNAM) to conduct workshops themed around “walking.” Participants used DIY aeolian harps and geological probes to interact with the environment through sound, rediscovering the connections between humans and nature."
+    - "Participating organizations: Zone Sound Creative, BEMA, dériveLAB."
+zh:
+  title: "無形介面"
+  body:
+    - "延續 2021 年由臺灣文化部拉美交流補助所支持的《塑膠湯》計畫，同樣關注於環境感知及身體經驗的《無形介面》2022 年在墨西哥正式展開。團隊受邀參與田野調查與駐地創作，探索自然中難以捕捉的訊號與現象，利用重新設計的風弦琴裝置，以「行走」為方法，揭示氣流、地質與聲波等不可見的自然元素，並將其轉化為聲音與視覺表現。風弦琴的設計依據風速、琴弦材質等多種因素，隨著風勢變化產生偶然音樂，反映出自然界中無需人為干預的即興創作。"
+    - "在克雷塔羅市博物館展覽期間，我們與墨西哥自治大學地球科學中心實驗室合作，舉辦了以「漫步」為主題的工作坊。參與者使用自製風弦琴與地質探測儀，透過聲音化技術與環境對話，重新感知人與自然之間的連結。"
+    - "參與單位：融聲創意、BEMA 文化中心、城市跨域實驗室 dériveLAB。"
+gallery:
+  - image: ../../assets/works/interfaces-1.jpg
+    en: "Testing the aeolian harp in Mexico, converting wind into sound, capturing airflow in the environment."
+    zh: "在墨西哥測試風弦琴，將風力轉化為聲音，捕捉環境中的氣流。"
+  - image: ../../assets/works/interfaces-2.jpg
+    en: "Installing the customized aeolian harp at the Museo de la Ciudad de Querétaro."
+    zh: "在克雷塔羅市博物館安裝作品。"
+  - image: ../../assets/works/interfaces-3.jpg
+    en: "Testing the visualization of sound and geological sensing (radio waves) at BEMA."
+    zh: "在 BEMA 測試聲波與地質感測的視覺化表現。"
+  - image: ../../assets/works/interfaces-4.jpg
+    en: "Using a geological sensor to collect data at the Museo de la Ciudad de Querétaro, recording the material state underground along the path."
+    zh: "使用地質感測儀在墨西哥克雷塔羅市博物館內進行數據收集，沿著移動路徑記錄地下的物質狀態。"

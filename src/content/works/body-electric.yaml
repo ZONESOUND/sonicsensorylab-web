@@ -1,0 +1,20 @@
+tags: [exhibition]
+start: "2025-02-14"
+date: "2025.2.14–3.2"
+image: ../../assets/works/body-electric.jpg
+poster: false
+instagram: DF43zoiyZSR
+en:
+  title: "Body Electric"
+  body:
+    - "“Body Electric” explores physiological sensing for musical expression by developing prototypes that transform biological signals, such as electromyography, respiration, and pulse, into musical languages. Participants can use these prototypes to participate in the sonification process, which reveals patterns and qualities intrinsic to our internal rhythms and prompts reflection on how we interpret and express bio-states."
+    - "“Body Electric” is an experimental platform that embraces inclusivity. It facilitates alternative musical expression across various physical conditions."
+zh:
+  title: "生物電聲"
+  body:
+    - "「生物電聲」是聲化感官實驗室嘗試結合近期關注的聽覺多樣性（aural diversity）、聲音化（sonification）與資料轉譯的實驗項目，探索生理感測技術在音樂表達中的應用，開發將生物訊號（如肌電、呼吸與脈搏）轉化為音樂語言的原型介面。觀眾可透過這些互動裝置，將生理感測數據轉化為聲音，從而揭示隱藏於身體韻律中的模式與特質。"
+    - "「生物電聲」作為一個實驗性平台，結合共融設計理念，探索不同身體條件下的音樂表達可能性。"
+gallery:
+  - image: ../../assets/works/body-electric-poster.jpg
+    en: "Key visual."
+    zh: "主視覺。"

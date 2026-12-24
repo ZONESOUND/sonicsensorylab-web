@@ -1,0 +1,6 @@
+---
+import Work from '../../../components/Work.astro';
+import { workPaths } from '../../../i18n';
+export const getStaticPaths = workPaths;
+---
+<Work lang="zh" {...Astro.props} />

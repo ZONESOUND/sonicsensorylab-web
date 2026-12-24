@@ -1,0 +1,157 @@
+---
+// Full-screen opening. The lab's name is drawn into a texture and one small shader reworks it. Plain WebGL, no library.
+// Without WebGL the heading simply shows as large type.
+import '@fontsource/sora/800.css';
+import '@fontsource/noto-sans-tc/900.css';
+import { ui, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const layouts = lang === 'en' ? ['Sonic|Sensory|Lab', 'Sonic Sensory|Lab'] : ['聲化感官|實驗室', '聲化|感官|實驗室'];
+---
+<canvas class="fx" aria-hidden="true" data-layouts={JSON.stringify(layouts)}></canvas>
+<h1 class="big">{ui[lang].name}</h1>
+<script is:inline>
+(() => {
+  const cv = document.querySelector('.fx'), h1 = document.querySelector('.big');
+  const gl = cv.getContext('webgl', { antialias: false, powerPreference: 'low-power' });
+  if (!gl) return;
+  const frag = `precision highp float;
+uniform vec2 R, M; uniform float D, T, H; uniform int K; uniform sampler2D S, B;
+const vec3 INK = vec3(.043), PAPER = vec3(.898);
+float hash(vec2 p){ p = fract(p * vec2(.1031, .1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }
+float txt(vec2 p){ return texture2D(S, p / R).r; }
+float soft(vec2 p){ return texture2D(B, p / R).r; }
+void main(){
+  vec2 p = vec2(gl_FragCoord.x, R.y * D - gl_FragCoord.y) / D;
+  float m = H * exp(-dot(p - M, p - M) / 26000.);
+  vec3 col = PAPER;
+  if (K == 0) {                 // order and disorder: nested squares on a grid, shaken loose (after Vera Molnar)
+    float s = R.x < 700. ? 6.5 : 12.;
+    float a = 0.;
+    vec2 g = floor(p / s);
+    vec2 c = (g + .5) * s;
+    float on = step(.5, txt(c));
+    float d = .10 + .55 * pow(.5 + .5 * sin(c.x * .004 - T * .45 + sin(c.y * .006 + T * .2)), 5.) + 1.3 * H * exp(-dot(c - M, c - M) / 26000.);
+    float beat = floor(T * 1.5 + hash(g + 3.) );
+    vec2 q = p - c;
+    for (int i = 0; i < 2; i++) {
+      float f = float(i);
+      if (on < .5 && i > 0) break;
+      float h1 = hash(g + f * 7.1 + beat), h2 = hash(g.yx + f * 3.7 + beat);
+      float an = (h1 - .5) * d * 1.6;
+      vec2 o = (vec2(h1, h2) - .5) * d * s * .45;
+      vec2 r = mat2(cos(an), -sin(an), sin(an), cos(an)) * (q - o);
+      float size = s * (on > .5 ? .5 - f * .27 : .07);
+      float e = abs(max(abs(r.x), abs(r.y)) - size);
+      a = max(a, 1. - smoothstep(on > .5 ? .6 : .1, on > .5 ? 1.3 : .8, e));
+    }
+    col = mix(PAPER, INK, a);
+  } else if (K == 1) {          // the same shape many times over, each copy turning at its own rate (after John Whitney)
+    float u = min(R.x, R.y);
+    for (int i = 22; i >= 0; i--) {
+      float f = float(i);
+      vec2 o = vec2(sin(T * .35 + f * .09 * (1. + .6 * sin(T * .11))), cos(T * .27 + f * .13)) * f * u * .0125;
+      o += (M - R * .5) * H * f * -.012;
+      float t = txt(p + o);
+      float k = mod(f, 2.);
+      vec3 c = k > .5 ? PAPER : INK;
+      if (i == 6) c = vec3(.894, .325, .169);
+      if (i == 12) c = vec3(.169, .384, .851);
+      if (i == 18) c = vec3(.071, .565, .435);
+      col = mix(col, c, t);
+    }
+  } else if (K == 2) {          // the name exists only where the stripes slip out of step (after Bridget Riley)
+    float P = R.x < 700. ? 9. : 13.;
+    float w = sin(p.x * .0065 + T * .5) * 26. + sin(p.x * .013 - T * .33 + p.y * .004) * 14.;
+    w += m * 70.;
+    float t = smoothstep(.25, .75, txt(p));
+    float y = (p.y + w) / P + t * .5;
+    float v = abs(fract(y) - .5) * 2.;
+    float px = 1.6 / P, cut = mix(.36, .74, t);
+    col = mix(INK, PAPER, smoothstep(cut - px, cut + px, v));
+  } else {                      // scan lines lifted by the brightness of the image (after the Vasulkas)
+    float G = R.x < 700. ? 4. : 6.5;
+    float A = G * 2.6 * (1. + .35 * sin(T * .6));
+    float a = 0.;
+    float j0 = floor(p.y / G);
+    for (int i = -1; i < 8; i++) {
+      float y = (j0 + float(i) + .5) * G;
+      float roll = exp(-pow((y - mod(T * 70., R.y * 1.6) + R.y * .2) / 60., 2.));
+      float x = p.x + roll * 34. * sin(y * .09 + T * 5.) + m * 16. * sin(y * .12 + T * 6.);
+      float b = soft(vec2(x, y)), b2 = soft(vec2(x + 2., y));
+      float lift = A * (1. + m * 1.6);
+      float wob = sin(x * .05 + y * .3 + T * 3.) * (1. + b * 2.);
+      float d = abs(p.y - (y - b * lift + wob)) / sqrt(1. + pow((b2 - b) * lift * .5, 2.));
+      float th = mix(.12, G * .3, smoothstep(.15, .8, b));
+      a = max(a, (1. - smoothstep(th, th + .95, d)) * mix(.55, 1., b));
+    }
+    col = mix(PAPER, INK, a);
+  }
+  gl_FragColor = vec4(col, 1.);
+}`;
+  const pr = gl.createProgram();
+  for (const [type, src] of [[gl.VERTEX_SHADER, 'attribute vec2 v; void main(){ gl_Position = vec4(v, 0., 1.); }'], [gl.FRAGMENT_SHADER, frag]]) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); gl.attachShader(pr, s);
+  }
+  gl.bindAttribLocation(pr, 0, 'v'); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { gl.getAttachedShaders(pr).forEach((s) => console.error(gl.getShaderInfoLog(s))); return; }
+  gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  const U = {}; for (const n of ['R', 'M', 'D', 'T', 'H', 'K', 'S', 'B']) U[n] = gl.getUniformLocation(pr, n);
+  gl.uniform1i(U.S, 0); gl.uniform1i(U.B, 1);
+  const tex = [0, 1].map((i) => {
+    gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    return (src) => { gl.activeTexture(gl.TEXTURE0 + i); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, src); };
+  });
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const font = document.documentElement.lang === 'en' ? '800 100px Sora' : '900 100px "Noto Sans TC"';
+  const layouts = JSON.parse(cv.dataset.layouts).map((l) => l.split('|'));
+  let w, h, dpr, mx = 0, my = 0, tx = 0, ty = 0, near = 0, hover = false, last = 0, t = 6, on = false, raf = 0;
+  // One of the four per visit, never the same twice in a row.
+  let before = -1; try { before = +(localStorage.getItem('fx') ?? -1); } catch {}
+  const rest = [0, 1, 2, 3].filter((k) => k !== before), kind = rest[Math.floor(Math.random() * rest.length)];
+  try { localStorage.setItem('fx', kind); } catch {}
+  cv.dataset.kind = kind;
+  const type = () => {                 // set the name as large as the free area allows
+    const c = document.createElement('canvas'), x = c.getContext('2d', { willReadFrequently: true }); c.width = w; c.height = h;
+    x.fillStyle = '#000'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = font; x.textBaseline = 'alphabetic';
+    const pad = w < 700 ? 20 : 60, top = document.querySelector('.site-header').offsetHeight, bottom = document.querySelector('.intro').offsetHeight + (w < 700 ? 30 : 60);
+    const zh = !font.includes('Sora'), cap = zh ? 0.86 : 0.74, lead = zh ? 1.04 : 0.98, room = h - top - bottom;
+    const fit = layouts.map((l) => ({ l, s: Math.min((w - pad * 2) / Math.max(...l.map((s) => x.measureText(s).width)), room / ((lead * (l.length - 1) + cap + (zh ? 0 : .2)) * 100)) })).sort((a, b) => b.s - a.s)[0];
+    const px = fit.s * 100; x.font = font.replace('100px', px + 'px');
+    const tall = px * (lead * (fit.l.length - 1) + cap), y0 = top + (room - tall) / 2 + px * cap * (zh ? .98 : 1);
+    fit.l.forEach((s, i) => x.fillText(s, pad - px * (zh ? .03 : .05), y0 + i * px * lead));
+    tex[0](c);
+    let b = c; for (const k of w < 700 ? [2] : [2, 4]) { const n = document.createElement('canvas'); n.width = w / k; n.height = h / k; const z = n.getContext('2d'); z.imageSmoothingQuality = 'high'; z.drawImage(b, 0, 0, n.width, n.height); b = n; }
+    tex[1](b);
+  };
+  const draw = () => {
+    gl.uniform2f(U.R, w, h); gl.uniform2f(U.M, mx, my); gl.uniform1f(U.D, dpr); gl.uniform1f(U.T, t); gl.uniform1f(U.H, near);
+    gl.uniform1i(U.K, kind); gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+  const size = () => {
+    if (cv.clientWidth === w && cv.clientHeight === h) return;
+    dpr = Math.min(devicePixelRatio || 1, 1.5); w = cv.clientWidth; h = cv.clientHeight;
+    cv.width = w * dpr; cv.height = h * dpr; gl.viewport(0, 0, cv.width, cv.height);
+    type(); draw();
+  };
+  const tick = (now) => {
+    raf = requestAnimationFrame(tick);
+    if (now - last < 31) return;       // about 30 frames a second is enough
+    const dt = Math.min((now - last) / 1000, .1); last = now; t += dt;
+    near += ((hover ? 1 : 0) - near) * .07; mx += (tx - mx) * .16; my += (ty - my) * .16;
+    draw();
+  };
+  const run = () => { cancelAnimationFrame(raf); if (on && !still.matches) raf = requestAnimationFrame(tick); else draw(); };
+  addEventListener('pointermove', (e) => { const b = cv.getBoundingClientRect(); tx = e.clientX - b.left; ty = e.clientY - b.top; hover = ty < h; }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { hover = false; });
+  size(); h1.className = 'sr-only';
+  document.fonts.load(font, h1.textContent).then(() => { type(); draw(); });
+  new ResizeObserver(size).observe(cv);
+  new IntersectionObserver(([e]) => { on = e.isIntersecting; run(); }).observe(cv);
+  still.addEventListener('change', run);
+})();
+</script>

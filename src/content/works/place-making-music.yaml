@@ -1,0 +1,56 @@
+tags: [project, workshop]
+start: "2024-09-07"
+date: "2024.9.7–9.15"
+image: ../../assets/works/place-making-music.jpg
+poster: false
+en:
+  title: "Place Making Music"
+  by: "Po-Hao Chi, Kaffe Matthews"
+  body:
+    - "Place Making Music is a sonic bike project by the artists Po-Hao Chi and Kaffe Matthews. Sounds are placed on a map of the city, and a bicycle fitted with speakers plays them as it reaches each place, so the route a rider chooses shapes the music they hear."
+    - "Over two weekends at C-LAB in Taipei, participants made their own sound for the streets nearby, laid it out with the Sonic-Bikes Mapper, and tested it by riding. On September 14 and 15, 2024, the bikes were open to the public as part of the Wandering Music Festival, with a sharing session on September 14."
+    - "Sonic Sensory Lab took part in and carried out the project, supporting the two artists in working at C-LAB and joining the festival. The results were later shown in the exhibition Another Shape of Sound."
+  credits:
+    - "Organizer: Zone Sound Creative"
+    - "Co-organizer: C-LAB Taiwan Sound Lab"
+    - "Implementation: Bicrophonic Research Institute, Sonic Sensory Lab"
+    - "Sponsors: Department of Cultural Affairs, Taipei City Government; TSMC Education and Culture Foundation; Cycling Life-Style Foundation"
+    - "Partners: Goethe-Institut Taipei; Berlin Senate"
+    - "Technical consultant: Chen Bo-Yu"
+    - "AI application development: Lai Zhu-Yuan"
+    - "Film: Lin Ting-Hui"
+zh:
+  title: "地方創造音樂"
+  by: "紀柏豪、Kaffe Matthews"
+  body:
+    - "《地方創造音樂》是藝術家紀柏豪與 Kaffe Matthews 的聲響單車計畫。聲音先放在城市地圖上，裝有喇叭的單車騎到那個地點時便會播放，騎乘者選擇的路線決定了聽到的音樂。"
+    - "在 C-LAB 的兩個週末，參與者為周邊街道製作聲音，用 Sonic-Bikes Mapper 放上地圖，再騎車實際測試。2024 年 9 月 14、15 日，聲響單車在聲徜音樂節開放公眾騎乘，14 日並舉行分享會。"
+    - "聲化感官實驗室參與並執行這項計畫，支持兩位藝術家在 C-LAB 進行創作、參與音樂節。計畫成果後來在展覽《聲音的另一種形狀》中展出。"
+  credits:
+    - "主辦單位：融聲創意"
+    - "協辦單位：C-LAB 臺灣聲響實驗室"
+    - "執行單位：移動聲音研究中心 Bicrophonic Research Institute、聲化感官實驗室"
+    - "贊助單位：臺北市政府文化局、台積電文教基金會、自行車新文化基金會"
+    - "合作單位：歌德學院（台北）德國文化中心、柏林參議院"
+    - "技術顧問：陳柏昱"
+    - "AI 應用開發：賴竹原"
+    - "活動協力：胡貽斐、陳旻靖、侯思屹、林庭慧"
+    - "拍攝剪輯：林庭慧"
+film:
+  youtube: jqYcazS07es
+  image: ../../assets/works/place-making-music-film.jpg
+  en: "Film of the project."
+  zh: "計畫紀錄影片。"
+gallery:
+  - image: ../../assets/works/place-making-music-1.jpg
+    en: "A sonic bike with speakers on the handlebars."
+    zh: "車把上裝有喇叭的聲響單車。"
+  - image: ../../assets/works/place-making-music-2.jpg
+    en: "The map used to place sounds in the streets around C-LAB."
+    zh: "用來在 C-LAB 周邊街道放置聲音的地圖。"
+  - image: ../../assets/works/place-making-music-3.jpg
+    en: "Kaffe Matthews introduces the Bicrophonic Research Institute at the workshop."
+    zh: "Kaffe Matthews 在工作坊介紹移動聲音研究中心。"
+  - image: ../../assets/works/place-making-music-4.jpg
+    en: "Bikes ready at the workshop."
+    zh: "工作坊現場的單車。"

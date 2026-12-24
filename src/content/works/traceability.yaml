@@ -1,0 +1,22 @@
+tags: [project, exhibition]
+start: "2023-07-06"
+date: "2023.7.6–8.6"
+image: ../../assets/works/traceability.jpg
+poster: false
+en:
+  title: "Traceability"
+  body:
+    - "Traceability: A Hydrological Study of Xizhi explores the complex relationship between Xizhi and water through collaborative learning events, water investigations, and artistic translations. In collaboration with the local cultural and historical team Rexizhi, this project involved a comprehensive study along the Keelung River. The study examined water-related facilities such as pumping stations, ecological trails, ditches, and flood storage areas. Community residents were invited to observe and document local narratives, particularly their experiences with past floods and evolving water management strategies. These activities not only gathered rich audio materials and environmental data but also captured the hydrological characteristics of Xizhi through various recording and sensing techniques."
+    - "The exhibition integrates research, observations, and creative work through interactive soundscapes, video, and installation to investigate how Xizhi’s flood history has shaped the landscape and the community’s relationship with water. It showcases the journey from the origins of hydrological systems to the urban environment, reconstructing the dynamic changes in local hydrology and reflecting the ongoing search for balance between nature and urban life."
+zh:
+  title: "溯源計畫"
+  body:
+    - "《溯源計畫》探索了汐止地區與水之間的複雜關係，透過共學現場、尋水查訪及藝術轉譯，展開一系列深入的田野調查。此計畫由融聲創意與汐止在地團隊「返腳咖」合作，沿著基隆河流域，考察了與水文相關的設施，如抽水站、生態步道、涵洞及蓄洪池，並邀請社區居民共同觀察、記錄地方故事。這些活動不僅收集了豐富的聲音素材和環境數據，也透過多樣的錄音和感測技術捕捉了汐止地區的水文特徵。"
+    - "成果展覽整合了研究、觀察與創作，以互動聲景、錄像及裝置藝術的形式呈現，展示了從水文系統源頭到城市環境的探尋過程。展覽重現了在地水文的動態變化，並反映人們在自然與都市之間尋求平衡的過程。"
+gallery:
+  - image: ../../assets/works/traceability-2.jpg
+    en: "Exhibition view at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出現場。"
+  - image: ../../assets/works/traceability-3.jpg
+    en: "Exhibition view at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出現場。"

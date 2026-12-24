@@ -1,0 +1,18 @@
+tags: [workshop]
+start: "2023-05-13"
+date: "2023.5.13"
+image: ../../assets/works/voice-of-mobility.jpg
+poster: false
+en:
+  title: "Voice of Mobility: Data Sonification Workshop"
+  body:
+    - "\"The Data Sonification Workshop\" on May 13, 2023, led by Po-Hao Chi and Yuchin Chen of Sonic Sensory Lab, was held at the Department of Geography, National Taiwan University. This workshop aims to introduce the concept and applications of Data Sonification, using modern tools and techniques to transform data into auditory experiences. Participants will engage with Max/MSP for data-to-sound mapping, delve into sound synthesis, and experiment with various audio effects. The course includes hands-on exercises with Taipei Metro data, highlighting how sonification can enhance data's emotional impact and memorability, effectively complementing traditional data visualizations."
+zh:
+  title: "Voice of Mobility 資料聲音化工作坊"
+  body:
+    - "什麼是資料聲音化？想了解數據資訊的力量與音樂科技的可能性嗎？本次工作坊由聲化感官實驗室團隊成員紀柏豪及陳瑜璟帶領，於2023.5.13 (六) 在臺灣大學地理系舉行。介紹有關 Data Sonification 的案例及基礎知識，並演示如何使用現代工具和技術進行轉譯，讓學員以不同方式體驗數據。"
+    - "課程中使用圖像化開發工具 Max/MSP 來實現將資料映射到聲音，學習聲音合成概念，並透過內建功能創造不同聲響效果，快速驗證想法，並以台北捷運數據來實作資料轉譯，討論如何以「聲音化」來激發情感和共鳴，使數據更加生動和易於記憶，填補視覺化帶來的訊息鴻溝。"
+gallery:
+  - image: ../../assets/works/voice-of-mobility-poster.jpg
+    en: "Poster."
+    zh: "海報。"

@@ -1,0 +1,26 @@
+// Checks the built site: links resolve, both languages pair up, English pages contain no stray Chinese.
+import { readFileSync, existsSync, globSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+const dist = 'dist', base = (process.env.BASE_PATH || '').replace(/\/$/, '');
+const pages = globSync('**/*.html', { cwd: dist });
+const errors = pages.length ? [] : ['no pages: build first']; let links = 0;
+for (const p of pages) {
+  const html = readFileSync(join(dist, p), 'utf8');
+  for (const [, u] of html.matchAll(/(?:href|src|poster)="([^"#]+)"/g)) {
+    if (/^(https?:|mailto:|data:)/.test(u)) continue;
+    links++;
+    let f = decodeURIComponent(u);
+    if (!f.startsWith(base + '/')) { errors.push(`${p}: outside base ${u}`); continue; }
+    f = join(dist, f.slice(base.length)); if (f.endsWith('/')) f += 'index.html';
+    if (!existsSync(f)) errors.push(`${p}: broken ${u}`);
+  }
+  const twin = p.startsWith('zh/') ? p.slice(3) : 'zh/' + p;
+  if (!pages.includes(twin)) errors.push(`${p}: no counterpart ${twin}`);
+  if (!p.startsWith('zh/')) {
+    const text = html.replace(/<a class="lang"[\s\S]*?<\/a>/, '').replace(/<[^>]+>/g, ' ');
+    const zh = text.match(/[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+/g);
+    if (zh) errors.push(`${p}: Chinese in English page: ${zh.slice(0, 3)}`);
+  }
+}
+console.log(`${pages.length} pages, ${links} links, ${errors.length} problems`);
+if (errors.length) { console.log(errors.join('\n')); process.exit(1); }

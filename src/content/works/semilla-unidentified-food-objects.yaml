@@ -1,0 +1,22 @@
+tags: [exhibition]
+start: "2023-09-22"
+date: "2023.9.22–10.8"
+image: ../../assets/works/semilla-unidentified-food-objects.jpg
+poster: false
+en:
+  title: "Semilla × Unidentified Food Objects"
+  body:
+    - "This exhibition, running from September 22 to October 8, 2023, features two works that invite viewers to contemplate our place in this ever-changing world and our interactions with the surrounding environment."
+    - "Nicole L’Huillier's \"Semilla, and Semilla Manual\" is a sound installation symbolizing resonance and mutual care. Based on the Earth's resonant frequency, it creates a protective amulet for the buried land, exploring issues of identity and collectivity. On the other hand, Maggie Coblentz's \"Unidentified Food Objects\" reimagines dietary patterns on Earth and in outer space. It challenges traditional views of space food and pioneers a new realm of interstellar cuisine."
+zh:
+  title: "種子 × 未定義食物體"
+  body:
+    - "本次展覽於2023年9月22日至2023年10月8日展出，透過兩部作品以其獨特的視角和方法，邀請觀眾思考我們在這個多變世界中的位置，以及我們與周圍環境的相互作用與影響。"
+    - "Nicole L’Huillier的《種子，與種子手冊》是一種聲音裝置，象徵著共鳴和互相關懷，其以地球共振頻率為基礎，創造出一種可以保護埋藏土地的共振護身符，進而探索身份與集體性的問題；另一方面，Maggie Coblentz的《未定義食物體》則重新定義了地球和外太空的飲食模式，挑戰我們對太空食品的傳統看法，並開創了星際美食的新領域。"
+gallery:
+  - image: ../../assets/works/semilla-1.jpg
+    en: "Exhibition view at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出現場。"
+  - image: ../../assets/works/semilla-unidentified-food-objects-poster.jpg
+    en: "Key visual."
+    zh: "主視覺。"

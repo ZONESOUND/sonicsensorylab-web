@@ -1,0 +1,20 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { filterOf } from '../tags';
+import { ui, url, type Lang } from '../i18n';
+interface Props { work: CollectionEntry<'works'>; lang: Lang; eager?: boolean }
+const { work, lang, eager = false } = Astro.props;
+const { image, poster, date, tags } = work.data;
+const text = work.data[lang];
+const sizes = '(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 420px';
+---
+<a class="card" data-tags={tags.map(filterOf).join(' ')} href={url(lang, `works/${work.id}/`)}>
+  <span class:list={['pic', { poster }]}>
+    <Image src={image} alt="" widths={[420, 720, 1000]} sizes={sizes} loading={eager ? 'eager' : 'lazy'} />
+    <span class="squares" aria-hidden="true">{[...new Set(tags.map(filterOf))].map((f) => <i class={`sq ${f}`}></i>)}</span>
+    <span class="over" aria-hidden="true"><span>{text.body[0]}</span></span>
+  </span>
+  <span class="cap"><span>{text.title}</span><span class="date">{date}</span></span>
+  <span class="tags">{tags.map((tag) => ui[lang].tags[tag]).join(lang === 'zh' ? '、' : ', ')}</span>
+</a>

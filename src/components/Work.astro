@@ -1,0 +1,50 @@
+---
+import { Image, getImage } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { filterOf } from '../tags';
+import Card from './Card.astro';
+import { ui, url, works, type Lang } from '../i18n';
+interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
+const { lang, work, next } = Astro.props;
+const t = ui[lang];
+const { image, tags, date, gallery, partOf, video, film, pdf, instagram } = work.data;
+const all = await works();
+const parent = partOf && all.find((w) => w.id === partOf.id);
+const parts = all.filter((w) => w.data.partOf?.id === work.id);
+const still = video && await getImage({ src: video.poster, width: 1600 });
+const file = (name: string) => url('en') + name;
+const text = work.data[lang];
+---
+<Base lang={lang} path={`works/${work.id}/`} title={text.title} description={text.body[0]} image={image.src}>
+  <article>
+    <Image class="hero" src={image} alt={text.title} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />
+    <div class="cols">
+      <h1>{text.title}</h1>
+      <p class="meta">{text.by && <>{text.by}<br /></>}{date}<br />{tags.map((tag) => <><a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a><br /></>)}{parent && <>{t.partOf} <a class="link" href={url(lang, `works/${parent.id}/`)}>{parent.data[lang].title}</a><br /></>}{instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}</p>
+      <div class="body">{text.body.map((p) => <p>{p}</p>)}
+        {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p>{c}</p>)}</div>}
+      </div>
+    </div>
+    {video && <figure class="wide">
+      <video controls muted playsinline preload="none" poster={still!.src} src={file(video.file)} style={`aspect-ratio: ${video.poster.width} / ${video.poster.height}`}></video>
+      <figcaption>{video[lang]}</figcaption>
+    </figure>}
+    {film && <figure class="wide">
+      <a class="film" href={`https://www.youtube.com/watch?v=${film.youtube}`} aria-label={`${film[lang]} ${t.watch}`}><Image src={film.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 1400px) 100vw, 1280px" /></a>
+      <figcaption>{film[lang]} <a class="link" href={`https://www.youtube.com/watch?v=${film.youtube}`}>{t.watch}</a></figcaption>
+    </figure>}
+    {pdf && <figure class="wide">
+      <iframe src={file(pdf.file)} title={pdf[lang]} loading="lazy"></iframe>
+      <figcaption>{pdf[lang]} <a class="link" href={file(pdf.file)}>{t.openPdf}</a></figcaption>
+    </figure>}
+    {gallery.length > 0 && <div class="gallery">{gallery.map((g) => (
+      <figure><Image src={g.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 640px" /><figcaption>{g[lang]}</figcaption></figure>
+    ))}</div>}
+    {parts.length > 0 && <section class="parts"><h2>{t.parts}</h2><div class="wall">{parts.map((w) => <Card work={w} lang={lang} />)}</div></section>}
+  </article>
+  <nav class="next">
+    <a href={url(lang)}>← {t.work}</a>
+    <a href={url(lang, `works/${next.id}/`)}>{next.data[lang].title} →</a>
+  </nav>
+</Base>

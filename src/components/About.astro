@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import cover from '../assets/undertone.jpg';
+import Base from '../layouts/Base.astro';
+import { ui, url, contact, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+---
+<Base lang={lang} path="about/" title={t.about} description={t.intro} current="about">
+  <div class="cols">
+    <h1>{t.about}</h1>
+    <p class="meta">
+      <a href={`mailto:${contact.email}`}>{contact.email}</a><br />
+      {contact.phone}<br />
+      <a href={contact.instagram}>Instagram</a><br />
+      {t.runBy} <a class="link" href={contact.site}>{t.company}</a>
+    </p>
+    <div class="body"><p>{t.intro}</p>{t.aboutBody.map((p) => <p>{p}</p>)}</div>
+  </div>
+  <h2>{t.publication}</h2>
+  <a class="publication" href={`${url('en')}undertone-vol1.pdf`}>
+    <Image src={cover} alt="" widths={[260, 520]} sizes="260px" />
+    <span>UNDERTONE Vol.1<br /><span class="date">2024, PDF</span></span>
+  </a>
+</Base>
