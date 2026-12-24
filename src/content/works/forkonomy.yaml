@@ -1,6 +1,8 @@
 tags: [talk]
 start: "2024-06-22"
 date: "2024.6.22"
+place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+time: "16:00–19:00"
 image: ../../assets/works/forkonomy.jpg
 poster: false
 en:

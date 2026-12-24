@@ -20,6 +20,8 @@ const works = defineCollection({
     tags: z.array(z.enum(tags)).min(1),
     start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
     date: z.string(), // shown on the page
+    place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
+    time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
     image: image(),
     poster: z.boolean(), // posters are shown whole, photos are cropped to 4:3
     partOf: reference('works').optional(), // the larger project; that page lists this work in return

@@ -1,6 +1,7 @@
 tags: [residency, exhibition]
 start: "2026-12-26"
 date: "2026.12.26–12.31"
+place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/what-the-forest-tells.jpg
 poster: false
 partOf: subterranea

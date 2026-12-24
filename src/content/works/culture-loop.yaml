@@ -1,6 +1,7 @@
 tags: [project, exhibition]
 start: "2026-12-10"
 date: "2026.12.10–12.30"
+place: { en: "G.MAP (Gwangju Media Art Platform), South Korea", zh: "韓國光州媒體藝術平台 G.MAP" }
 image: ../../assets/works/culture-loop.jpg
 poster: false
 en:

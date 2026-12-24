@@ -1,6 +1,7 @@
 tags: [workshop]
 start: "2024-03-23"
 date: "2024.3.23"
+place: { en: "University Café", zh: "相信世代 University Café" }
 image: ../../assets/works/community-sound-map.jpg
 poster: false
 en:

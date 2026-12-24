@@ -1,6 +1,7 @@
 tags: [exhibition]
 start: "2024-07-19"
 date: "2024.7.19–8.11"
+place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/interwoven-networks.jpg
 poster: false
 instagram: C9PNVaCSkKw
@@ -14,6 +15,15 @@ zh:
   body:
     - "《網絡編織 Interwoven Networks》展覽於2024年7月19日至8月11日展出，探索科技與技術發展如何在個體與結構、本地與全球之間，以及勞動狀態與地緣政治關係中產生交織影響。首先，Aarti Sunder的作品《鬼影剪輯：許多黑盒子中的一些清晰像素》揭示了Amazon人力派遣平台Mturk中的勞動政治，探討這種平台經濟如何在全球範圍內運作並影響經濟生態，使勞動者在數據收集和轉換的過程中日漸孤立。另一方面，Marisa Jahn的《銅色景觀》則從歷史應用的角度審視銅的開採，進一步揭露這一資源對全球南方勞動者健康的持續影響，並透過數位印刷品呈現礦區社區在滿足全球需求中所承受的沉重代價。兩件作品彼此呼應，共同探討了技術、資源與人之間的複雜聯繫。"
 gallery:
+  - image: ../../assets/works/interwoven-1.jpg
+    en: "Exhibition view at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出現場。"
+  - image: ../../assets/works/interwoven-2.jpg
+    en: "Exhibition view at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出現場。"
+  - image: ../../assets/works/interwoven-3.jpg
+    en: "Exhibition view at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出現場。"
   - image: ../../assets/works/interwoven-networks-poster.jpg
     en: "Poster."
     zh: "海報。"

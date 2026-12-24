@@ -1,6 +1,8 @@
 tags: [workshop]
 start: "2023-12-23"
 date: "2023.12.23"
+place: { en: "Online", zh: "線上" }
+time: "10:00–12:00"
 image: ../../assets/works/max-for-live-rnbo.jpg
 poster: false
 en:

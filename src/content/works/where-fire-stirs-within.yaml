@@ -1,6 +1,7 @@
 tags: [residency, exhibition]
 start: "2026-09-12"
 date: "2026.9.12–10.11"
+place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/where-fire-stirs-within.jpg
 poster: false
 instagram: DdBOYvszh2a
@@ -19,3 +20,19 @@ zh:
     - "計畫自2025年七月起，融聲創意 x 聲化感官實驗室 與 拉脫維亞 RIXC 新媒體文化中心 合作，選送三組藝術家前往 RIXC 進行駐村計畫，透過實地田野調查，深入自然場域創作，經由創作語彙詮釋人與環境的共存關係。"
     - "《潛火之聲》延續藝術家近年對地景、聲音與非人存在的研究，從法國皮拉特沙丘的野火地景，延伸至拉脫維亞高沼澤的濕地生態。透過田野踏查、聲音採集、3D 掃描與空間轉譯，我們試著從不同尺度感知環境中持續發生、卻不一定能被人直接察覺的變化。"
     - "「潛火」象徵生態系統中持續發生的變化與轉化。聲景生態學對環境的聆聽、東亞山水畫對身體與地景關係的思考，以及佛教對生滅、循環與時間的觀照，都成為這次創作的重要感知方法。"
+gallery:
+  - image: ../../assets/works/fire-1.jpg
+    en: "A visitor using the VR work."
+    zh: "觀眾體驗 VR 作品。"
+  - image: ../../assets/works/fire-2.jpg
+    en: "3D scanning combined with ink painting."
+    zh: "3D 掃描與水墨畫的結合。"
+  - image: ../../assets/works/fire-3.jpg
+    en: "3D scanning combined with ink painting."
+    zh: "3D 掃描與水墨畫的結合。"
+  - image: ../../assets/works/fire-4.jpg
+    en: "3D scanning combined with ink painting."
+    zh: "3D 掃描與水墨畫的結合。"
+  - image: ../../assets/works/fire-poster.jpg
+    en: "Key visual. The exhibition was later extended to October 11."
+    zh: "主視覺。展覽後來延長至 10 月 11 日。"

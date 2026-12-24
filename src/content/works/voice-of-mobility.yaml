@@ -1,6 +1,8 @@
 tags: [workshop]
 start: "2023-05-13"
 date: "2023.5.13"
+place: { en: "Department of Geography, National Taiwan University", zh: "臺灣大學地理系館" }
+time: "14:00–17:00"
 image: ../../assets/works/voice-of-mobility.jpg
 poster: false
 en:

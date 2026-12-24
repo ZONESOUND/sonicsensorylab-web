@@ -33,7 +33,7 @@ export const ui = {
   },
 } as const;
 
-export const contact = { email: 'info@zonesoundcreative.com', phone: '+886 2 2692 4180', site: 'https://zonesoundcreative.com', instagram: 'https://www.instagram.com/sonic_sensory_lab/' };
+export const contact = { email: 'info@sonicsensorylab.art', phone: '+886 2 2692 4180', site: 'https://zonesoundcreative.com', instagram: 'https://www.instagram.com/sonic_sensory_lab/' };
 
 /** path is written without language, e.g. "works/am-r/" */
 export const url = (lang: Lang, path = '') =>

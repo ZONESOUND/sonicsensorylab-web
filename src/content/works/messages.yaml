@@ -1,6 +1,8 @@
 tags: [talk]
 start: "2024-06-09"
 date: "2024.6.9"
+place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+time: "15:00–16:30"
 image: ../../assets/works/messages.jpg
 poster: false
 en:

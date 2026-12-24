@@ -1,6 +1,7 @@
 tags: [workshop]
 start: "2024-06-15"
 date: "2024.6.15"
+place: { en: "National Taipei University of Technology", zh: "臺北科技大學" }
 image: ../../assets/works/3d-scanning.jpg
 poster: true
 en:

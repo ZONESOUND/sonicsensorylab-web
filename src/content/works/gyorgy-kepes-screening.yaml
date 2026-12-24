@@ -1,6 +1,8 @@
 tags: [talk]
 start: "2024-07-28"
 date: "2024.7.28"
+place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+time: "15:00–17:00"
 image: ../../assets/works/kepes.jpg
 poster: false
 en:

@@ -1,6 +1,8 @@
 tags: [talk]
 start: "2024-07-06"
 date: "2024.7.6"
+place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+time: "15:00–16:30"
 image: ../../assets/works/deep-sensing.jpg
 poster: false
 en:

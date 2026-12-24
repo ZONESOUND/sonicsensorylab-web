@@ -1,6 +1,7 @@
 tags: [residency, exhibition]
 start: "2023-08-12"
 date: "2023.8.12–8.28"
+place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/scale-signal-spectrum.jpg
 poster: false
 en:
@@ -36,3 +37,9 @@ gallery:
   - image: ../../assets/works/scale-6.jpg
     en: "The project’s phase results at the Taiwan Science and Technology Studies Annual Meeting, C-LAB."
     zh: "本計畫階段成果在台灣科技與社會年會中呈現，地點為空總當代文化實驗場。"
+  - image: ../../assets/works/scale-key.jpg
+    en: "Key visual."
+    zh: "主視覺。"
+  - image: ../../assets/works/scale-7.jpg
+    en: "Opening at Sonic Sensory Lab."
+    zh: "聲化感官實驗室開幕現場。"

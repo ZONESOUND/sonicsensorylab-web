@@ -1,6 +1,7 @@
 tags: [exhibition]
 start: "2026-12-04"
 date: "2026.12.4–12.20"
+place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/dropped-my-keys.jpg
 poster: false
 instagram: DgXXgSADKNR
@@ -21,3 +22,10 @@ zh:
     - "鑰匙是一種具有高度指向性的物件，用途建立於與另一事物的對應之上。遺失並未改變它的物理形態，卻使其脫離原有的功能與歸屬。這種介於留存與缺席之間的處境，也成為觀看生命的一種借喻。"
     - "「鑰匙掉了」與「要死掉了」，在近似的音節之間，偶然地將遺失與死亡連繫在一起。作品藉由關係的中斷、身分的消解與價值的轉變，重新審視個體與世界之間的連結。"
     - "透過影像、聲音與物件構成空間裝置，以近似標本的方式收存城市中的遺落景象，將靜止的物質形態與持續流動的時間並置，開啟另一種感知自身處境的回應：若生命不再以任何目的為前提，「無用」是否也是一種「存在」的價值？"
+gallery:
+  - image: ../../assets/works/keys-1.jpg
+    en: "From the series of keys found around the city."
+    zh: "在城市各處遇見的鑰匙。"
+  - image: ../../assets/works/keys-2.jpg
+    en: "From the series of keys found around the city."
+    zh: "在城市各處遇見的鑰匙。"

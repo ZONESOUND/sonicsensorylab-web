@@ -7,22 +7,26 @@ en:
   title: "Subterranea"
   body:
     - "Subterranea is a residency exchange between Sonic Sensory Lab, Zone Sound Creative and the RIXC Center for New Media Culture in Latvia. In 2025 and 2026, three groups of artists travelled from Taiwan to Latvia to do fieldwork in forests and wetlands."
-    - "Yuchin Chen and Lilac Red worked there in the summer of 2025, making 3D scans and field recordings in the forest. In the autumn, Tuan Mu worked with the French artist Rodolphe Macabéo in the peat bogs of Ķemeri National Park. ChiaYi Chen was in residence in May and June 2026."
+    - "Yuchin Chen and Lilac Red worked there in the summer of 2025, making 3D scans and field recordings in the forest. In the autumn, Tuan Mu worked with the French artist Rodolphe Macabéo in the peat bogs of Ķemeri National Park."
+    - "ChiaYi Chen was in residence in May and June 2026. Fallen Landscapes follows forests, peat bogs and the abandoned bunkers on the coast near Liepāja, where nature is taking over what people built. Chen collected the textures of dead wood, fungi and crumbling concrete, and brought them together again in augmented reality."
+    - "Tuan Mu and Rodolphe Macabéo showed the augmented reality work Ember at the 2025 RIXC Art Science Festival and performed Fire dwells in Xylem at RIXC Gallery."
     - "Back in Taiwan, the project continues with exhibitions at the lab’s space in the Taipei Music Center and a talk in which the artists share their residency experience."
   credits:
     - "Partner: RIXC Center for New Media Culture"
     - "Curated by Zone Sound Creative, Sonic Sensory Lab"
-    - "Sponsors: Ministry of Culture, Taiwan; Department of Cultural Affairs, Taipei City Government; State Culture Capital Foundation of Latvia; Riga City Council"
+    - "Sponsors: Ministry of Culture, Taiwan; Department of Cultural Affairs, Taipei City Government; Youth Department, New Taipei City Government; State Culture Capital Foundation of Latvia; Riga City Council"
 zh:
   title: "潛域 Subterranea"
   body:
     - "「潛域 Subterranea」是聲化感官實驗室、融聲創意與拉脫維亞 RIXC 新媒體文化中心合作的駐村交流計畫。2025 至 2026 年，三組藝術家從臺灣前往拉脫維亞，在森林與濕地進行田野創作。"
-    - "陳瑜璟與賈梨 Lilac Red 於 2025 年夏天駐村，在森林中進行 3D 掃描與環境錄音。同年秋天，段沐與法國藝術家 Rodolphe Macabéo 在 Ķemeri 國家公園的泥炭沼澤創作。陳家翊於 2026 年五、六月駐村。"
+    - "陳瑜璟與賈梨 Lilac Red 於 2025 年夏天駐村，在森林中進行 3D 掃描與環境錄音。同年秋天，段沐與法國藝術家 Rodolphe Macabéo 在 Ķemeri 國家公園的泥炭沼澤創作。"
+    - "陳家翊於 2026 年五、六月駐村。《枯景地景 Fallen Landscapes》關注林地、泥炭沼澤，以及 Liepāja 海岸的荒廢碉堡，那裡的人造物正逐漸被自然接管。陳家翊採集枯木紋理、真菌與剝落的混凝土，再透過擴增實境重新組合。"
+    - "段沐與 Rodolphe Macabéo 在 2025 年 RIXC 藝術科學節展出擴增實境作品《Ember》，並在 RIXC 藝廊演出《Fire dwells in Xylem》。"
     - "回到臺灣後，計畫在實驗室位於臺北流行音樂中心的空間舉辦展覽，並由藝術家在講座中分享駐村經驗。"
   credits:
     - "合作單位：RIXC 新媒體文化中心"
     - "策劃：融聲創意、聲化感官實驗室"
-    - "贊助單位：文化部、臺北市政府文化局、拉脫維亞國家文化首都基金會、里加市議會"
+    - "贊助單位：文化部、臺北市政府文化局、新北市政府青年局、拉脫維亞國家文化首都基金會、里加市議會"
 gallery:
   - image: ../../assets/works/subterranea-1.jpg
     en: "Field recording during Tuan Mu’s residency."
@@ -36,3 +40,12 @@ gallery:
   - image: ../../assets/works/subterranea-4.jpg
     en: "A microphone in the forest during Yuchin Chen’s residency."
     zh: "陳瑜璟駐村期間，架在森林中的麥克風。"
+  - image: ../../assets/works/subterranea-5.jpg
+    en: "Ruined concrete structures on the Latvian coast, from ChiaYi Chen’s residency."
+    zh: "陳家翊駐村期間，拉脫維亞海岸的混凝土結構殘骸。"
+  - image: ../../assets/works/subterranea-6.jpg
+    en: "Dead trees in the bog, from ChiaYi Chen’s residency."
+    zh: "陳家翊駐村期間，沼澤中的枯木。"
+  - image: ../../assets/works/subterranea-7.jpg
+    en: "Fallen Landscapes, an augmented reality work by ChiaYi Chen."
+    zh: "陳家翊的擴增實境作品《枯景地景》。"

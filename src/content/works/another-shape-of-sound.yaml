@@ -1,6 +1,7 @@
 tags: [exhibition]
 start: "2024-11-16"
 date: "2024.11.16–12.1"
+place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/another-shape-of-sound.jpg
 poster: false
 partOf: place-making-music
@@ -14,6 +15,15 @@ zh:
   body:
     - "本次展覽於 2024年11月16日至12月1日展出，本次展覽以音樂為媒介，結合數位科技，探索聲音在促進文化平權與情感連結中的可能性。展覽透過兩個共創主題：「樂齡聲音創作：藝術平權計畫」與「地方創造音樂：聲響單車共創活動」，共同構成了一場融合個人、社會與空間的聲音旅程，讓每位參與者都能在聲音的世界中發現自己的位置。在「樂齡聲音創作：藝術平權計畫」中，我們邀請樂齡族群透過高齡友善音樂裝置與AI生成技術，與青年志願者跨世代協作，轉化生命故事為動人的聲音作品。而在「地方創造音樂：聲響單車共創活動」中，我們則帶領參與者踏上城市聲音探索之旅，運用定位系統與感測技術，將台北街頭聲響轉化為沉浸式聲音展演。"
 gallery:
+  - image: ../../assets/works/another-shape-1.jpg
+    en: "The sonic bike in the exhibition."
+    zh: "展場中的聲響單車。"
+  - image: ../../assets/works/another-shape-2.jpg
+    en: "A sound device visitors can touch."
+    zh: "可以觸碰的聲音裝置。"
+  - image: ../../assets/works/another-shape-3.jpg
+    en: "Opening at Sonic Sensory Lab."
+    zh: "聲化感官實驗室開幕現場。"
   - image: ../../assets/works/another-shape-of-sound-poster.jpg
     en: "Key visual."
     zh: "主視覺。"
