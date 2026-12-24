@@ -2,6 +2,7 @@
 import '@fontsource/sora/400.css';
 import '@fontsource/noto-sans-tc/400.css';
 import '../styles/site.css';
+import Fx from '../components/Fx.astro';
 import { ui, url, contact, type Lang } from '../i18n';
 interface Props { lang: Lang; path?: string; title?: string; description: string; image?: string; current?: 'work' | 'about'; home?: boolean }
 const { lang, path = '', title, description, image, current, home = false } = Astro.props;
@@ -44,5 +45,6 @@ const full = title ? `${title} | ${t.name}` : t.name;
       <span>{t.name}<br />{t.runBy} <a class="link" href={contact.site}>{t.company}</a></span>
       <span><a href={contact.instagram}>Instagram</a><br /><a href={`mailto:${contact.email}`}>{contact.email}</a></span>
     </footer>
+    <Fx lang={lang} />
   </body>
 </html>
