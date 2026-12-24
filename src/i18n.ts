@@ -11,7 +11,7 @@ export const ui = {
     filters: { project: 'Projects', residency: 'Residencies', exhibition: 'Exhibitions', event: 'Events' },
     partOf: 'Part of', parts: 'In this project', openPdf: 'Open the PDF', watch: 'Watch on YouTube', post: 'View on Instagram', runBy: 'Run by', company: 'Zone Sound Creative',
     founded: "Founded in 2023",
-    lead: "A non-profit platform for sound, technology and participation, based in Taiwan. Through projects, residencies, exhibitions and workshops, we explore sonification and sonic intervention, and open up more ways for people to take part in music.",
+    lead: "Sonic Sensory Lab is a Taiwan-based platform for artistic experimentation with sound and technology. Through sonification and sonic intervention, we explore how sound shapes our understanding of the world and our place in it.",
     intro: "Sonic Sensory Lab is a non-profit platform based in Taiwan and run by Zone Sound Creative. We focus on sonification and sonic intervention with emerging technology and participatory approaches, making music engagement and expression more inclusive and diverse.",
     aboutBody: [
       "Through this platform, we aim to reassess our connection with the world, using art as a bridge to foster dialogue between different groups of people and to explore the complex relationships between humans, artifacts, and surroundings.",
@@ -27,7 +27,7 @@ export const ui = {
     filters: { project: '計畫', residency: '駐村交流', exhibition: '展覽', event: '活動' },
     partOf: '所屬計畫', parts: '計畫中的展覽與活動', openPdf: '開啟 PDF', watch: '在 YouTube 觀看', post: '在 Instagram 觀看', runBy: '運營單位', company: '融聲創意',
     founded: "成立於 2023 年",
-    lead: "關於聲音、科技與群眾參與的非營利平台。我們透過計畫、駐村、展覽與工作坊，探索聲響化和聲音介入，讓更多人以不同的方式參與音樂。",
+    lead: "聲化感官實驗室是位於臺灣的藝術實驗平台，以聲音與科技為創作媒介。我們透過聲響化與聲音介入，探索聲音如何形塑我們對世界及自身所處位置的理解。",
     intro: "「聲化感官實驗室」是由融聲創意運營的非營利平台。我們專注於聲響化和聲音介入，透過圍繞著聲音、科技與群眾的實踐，讓參與及表達音樂的過程更加共融與多元。",
     aboutBody: [
       "透過這個平台，我們嘗試重新審視自身與世界的關係，讓藝術成為不同群體間對話的橋樑，探索人、物與環境之間錯綜複雜的聯繫。",
