@@ -16,7 +16,6 @@ en:
     - "*Culture Loop* is a kinetic sound installation by **Lythologies**. At its centre is a living culture of lactic acid bacteria involved in kimchi fermentation. A translucent, organ-like body slowly rises and falls in the gallery. Light passes through the vessel holding the culture and casts shifting refractions and shadows on the floor and walls, while the recorded voices of researchers and participants in the Gwangju Kimchi Festival circulate through the space."
     - "A computational model repeatedly predicts how fermentation will unfold. When the observed state later departs from the prediction, the intervals and overlaps between the voices change, and so does the movement of the suspended body. Heat produced by the computation is used to warm the culture again, so the machine that observes life also alters the conditions in which that life grows."
     - "The work begins with two meanings of the word “culture”: the cultivation of microbes, and the culture people pass on to one another as stories. It asks how predictive technologies change the stories we tell about living processes, and what new stories appear where life departs from the model."
-    - "Sonic Sensory Lab supported Hsu rae and Po-Hao Chi in developing the installation, a film for the façade of G.MAP and a booklet."
   credits:
     - "Project management: Sophie Chen"
     - "Living cultures: developed and maintained by Critical Biology, Independent Artistic Research Laboratory, Seoul"
@@ -29,7 +28,6 @@ zh:
     - "《培養迴路》是 **Lythologies** 的動態聲音裝置，以參與泡菜發酵的活體乳酸菌培養液為中心。半透明、宛如臟器的主體在展間中緩慢升降。光線穿過盛裝培養液的容器，在地面與牆上投下不斷變化的折射紋理與影子，研究者與光州泡菜節參與者的錄音人聲在空間中迴盪。"
     - "計算模型反覆預測發酵將如何進行。當一段時間後觀測到的狀態偏離預測，人聲之間的間隔與重疊、懸吊主體的動作也隨之改變。計算產生的熱再用來溫暖培養液，觀察生命的機器因此也改變了生命生長的條件。"
     - "作品從「culture」一詞的兩個意思出發：微生物的「培養」，以及人與人之間以故事相傳的「文化」。作品探問，預測技術如何改變我們講述生命過程的故事，而在生命偏離模型預測之處，又會出現什麼新的故事。"
-    - "聲化感官實驗室支持徐叡平與紀柏豪創作這件裝置、G.MAP 外牆影片與小冊。"
   credits:
     - "專案執行：陳世瑋"
     - "活菌培養：Critical Biology，Independent Artistic Research Laboratory（首爾）"
@@ -38,16 +36,16 @@ zh:
 clips:
   - file: culture-loop-sound.mp4
     poster: ../../assets/works/culture-loop-sound.jpg
-    en: "Sound design study · 0:47. As the gap between the forecast and the simulated pH widens, a sentence breaks into overlapping fragments. The diagram tracks each fragment across four speakers. The study uses synthesized Korean speech."
-    zh: "聲音設計示意 · 0:47。模擬的 pH 值與預測值相差越大，語句就被切得越碎，片段彼此重疊。圖中標出各片段在哪一支喇叭播放。示意使用韓語合成語音。"
-  - file: culture-loop-visit.mp4
-    poster: ../../assets/works/culture-loop-visit.jpg
-    en: "Approaching the vessel at G.MAP, with sound recorded in the gallery · 0:08."
-    zh: "走近培養槽，保留展場原音 · 0:08。"
+    en: "Sound design study. As the gap between the forecast and the simulated pH widens, a sentence breaks into overlapping fragments. The diagram tracks each fragment across four speakers. The study uses synthesized Korean speech."
+    zh: "聲音設計示意。模擬的 pH 值與預測值相差越大，語句就被切得越碎，片段彼此重疊。圖中標出各片段在哪一支喇叭播放。示意使用韓語合成語音。"
+  - file: culture-loop-sequence.mp4
+    poster: ../../assets/works/culture-loop-sequence.jpg
+    en: "Dicy2 rearranges fragments of synthesized Korean speech according to their final pitch. The blue line traces the order in which they play."
+    zh: "每個點代表一段韓語合成語音。Dicy2 依片段結尾的音高重新排序，藍線標出播放順序。"
   - file: culture-loop-model.mp4
     poster: ../../assets/works/culture-loop-model.jpg
-    en: "Installation footage with simulated fermentation data. The overlay shows how the model relates changes in sound to the height of the suspended work · 0:54."
-    zh: "展場影像疊上模擬的發酵數據，呈現聲音變化與裝置升降的關係 · 0:54。"
+    en: "Installation footage with simulated fermentation data. The overlay shows how the model relates changes in sound to the height of the suspended work."
+    zh: "展場實拍疊上模擬的發酵數據，對照聲音變化與裝置的升降。"
 pdf:
   file: "culture-loop-booklet.pdf"
   en: "Hsu rae and Po-Hao Chi wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
