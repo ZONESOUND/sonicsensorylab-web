@@ -103,7 +103,8 @@ const event = place && JSON.stringify({
                 sizes={g.wide ? '(max-width: 1400px) 165vw, 2100px' : '(max-width: 700px) 100vw, 600px'}
                 style={`width: ${10000 / g.frame.width}%; transform: translate(-${g.frame.x}%, -${g.frame.y}%)`} />
             </div>
-          ) : <Image src={g.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 700px) 100vw, 65vw" />}
+          ) : <Image src={g.image} alt="" widths={g.wide ? [640, 1000, 1400, g.image.width] : [640, 1000, 1600]}
+            quality={g.wide ? 91 : undefined} sizes={g.wide ? '(max-width: 1400px) 100vw, 1280px' : '(max-width: 700px) 100vw, 65vw'} />}
           <figcaption><Inline text={g[lang]} /></figcaption>
         </figure>)}
       </div>

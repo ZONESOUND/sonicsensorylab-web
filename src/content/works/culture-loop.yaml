@@ -51,14 +51,16 @@ pdf:
   en: "Hsu rae and Po-Hao Chi wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
   zh: "徐叡平與紀柏豪從和光州泡菜製作者、研究者的談話及網路資料中取材，寫成短篇小說〈The word for well is stomach〉。"
 gallery:
-  - image: ../../assets/works/culture-loop-facade.jpg
+  - image: ../../assets/works/culture-loop-facade-retouched.png
     wide: true
-    frame: { x: 24, y: 39, width: 61, height: 42 }
-    en: "*Culture Loop* on the media façade of G.MAP, Gwangju."
-    zh: "《培養迴路》在光州 G.MAP 外牆播放。"
+    en: "*Culture Loop* on the media façade of G.MAP, Gwangju. Photograph retouched with AI."
+    zh: "《培養迴路》在光州 G.MAP 外牆播放。照片經 AI 修圖。"
   - image: ../../assets/works/culture-loop-3.jpg
     en: "Visitors gather around the suspended work in the gallery."
     zh: "觀眾站在吊掛作品周圍觀看。"
+  - image: ../../assets/works/culture-loop-conversation.jpg
+    en: "A conversation beside *Culture Loop* on opening day."
+    zh: "開幕當天，觀眾在《培養迴路》旁交談。"
   - image: ../../assets/works/culture-loop-2.jpg
     en: "A view from directly beneath the installation, looking into its illuminated centre."
     zh: "從正下方仰望裝置中央與向外展開的外層。"

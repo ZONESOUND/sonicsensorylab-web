@@ -148,7 +148,7 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .photo-row:not(.panorama):has(> :only-child) { max-width: min(100%, 760px, calc(max(74svh, 500px) * var(--ratio))); }
 .gallery figure { flex: var(--share) 1 0px; min-width: 0; margin: 0; }
 .gallery figure:only-child { flex-grow: 1; }
-.photo-row.panorama { max-width: none; }
+.photo-row.panorama, .photo-row.panorama ~ .photo-row:has(> :nth-child(2)) { max-width: none; }
 .photo-frame { overflow: hidden; aspect-ratio: var(--share); }
 .gallery .photo-frame img { max-width: none; }
 .gallery img { display: block; width: 100%; height: auto; }
