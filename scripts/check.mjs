@@ -1,6 +1,8 @@
 // Checks the built site: links resolve, both languages pair up, English pages contain no stray Chinese.
 import { readFileSync, existsSync, globSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join } from 'node:path';
+import sharp from 'sharp';
+const thumbnails = new Set();
 const dist = 'dist', base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 const pages = globSync('**/*.html', { cwd: dist });
 const errors = pages.length ? [] : ['no pages: build first']; let links = 0;
@@ -17,6 +19,11 @@ for (const p of pages) {
     f = join(dist, f.slice(base.length)); if (f.endsWith('/')) f += 'index.html';
     if (!existsSync(f)) errors.push(`${p}: broken ${u}`);
   }
+  for (const [tag] of html.matchAll(/<span class="pic">\s*<img[^>]+>/g)) {
+    for (const [, src] of tag.matchAll(/(?:src|srcset)="([^"]+)"/g)) {
+      for (const variant of src.split(',')) thumbnails.add(variant.trim().split(/\s+/)[0]);
+    }
+  }
   const twin = p.startsWith('zh/') ? p.slice(3) : 'zh/' + p;
   if (!pages.includes(twin)) errors.push(`${p}: no counterpart ${twin}`);
   if (!p.startsWith('zh/')) {
@@ -25,5 +32,11 @@ for (const p of pages) {
     if (zh) errors.push(`${p}: Chinese in English page: ${zh.slice(0, 3)}`);
   }
 }
-console.log(`${pages.length} pages, ${links} links, ${errors.length} problems`);
+for (const url of thumbnails) {
+  const file = join(dist, decodeURIComponent(url.slice(base.length)));
+  if (!existsSync(file)) { errors.push(`Missing thumbnail ${url}`); continue; }
+  const { width, height } = await sharp(file).metadata();
+  if (width * 3 !== height * 4) errors.push(`Expected 4:3 thumbnail at ${url}, got ${width}x${height}`);
+}
+console.log(`${pages.length} pages, ${links} links, ${thumbnails.size} thumbnails, ${errors.length} problems`);
 if (errors.length) { console.log(errors.join('\n')); process.exit(1); }

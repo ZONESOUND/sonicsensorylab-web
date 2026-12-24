@@ -4,8 +4,8 @@ date: "2024.6.8"
 place: { en: "Online", zh: "線上" }
 time: "20:00–22:00"
 image: ../../assets/works/svalbard.jpg
+cardImage: ../../assets/works/svalbard-card.webp
 poster: true
-mat: "#446a8f"
 en:
   title: "Art and Sciences Practices on Svalbard"
   body:

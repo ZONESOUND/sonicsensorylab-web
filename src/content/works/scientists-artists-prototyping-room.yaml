@@ -4,9 +4,7 @@ date: "2024.7.20"
 place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
 time: "14:00–17:00"
 image: ../../assets/works/scientist-artist.jpg
-cardImage: ../../assets/works/scientists-artists-prototyping-room-poster.webp
-poster: true
-mat: "#0b1322"
+poster: false
 en:
   title: "Scientists × Artists Prototyping Room"
   body:

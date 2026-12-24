@@ -5,7 +5,6 @@ place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/another-shape-of-sound.jpg
 cardImage: ../../assets/works/another-shape-of-sound-poster.jpg
 poster: true
-mat: "#4f4e50"
 partOf: place-making-music
 en:
   title: "Another Shape of Sound"

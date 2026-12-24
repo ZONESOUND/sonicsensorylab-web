@@ -3,9 +3,7 @@ start: "2023-10-14"
 date: "2023.10.14–11.5"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/put-em-in-a-box.jpg
-cardImage: ../../assets/works/box-poster.jpg
-poster: true
-mat: "#ffffff"
+poster: false
 instagram: CyXPwgSvAkt
 en:
   title: "Put ’em in a Box"

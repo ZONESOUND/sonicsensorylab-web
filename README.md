@@ -7,4 +7,4 @@ Static site built with Astro. English at `/`, Traditional Chinese at `/zh/`, sam
 - `npm run dev` to preview, `npm run build && npm run check` before publishing.
 - Pushing to `main` publishes the test address, https://zonesound.github.io/sonicsensorylab-web/ (hidden from search engines).
 - Legacy links `/works` and `/contact` redirect to the work list and About.
-- Set `cardImage` and `poster: true` for exhibition artwork on the homepage. Keep `image` as the exhibition view on the detail page.
+- Cards are exported at 4:3. Choose a separate `cardImage` when the center crop would lose a title or subject. Use `cardPosition: top` for top-aligned artwork and `poster: true` for sharper type. Keep the full artwork and installation photos on the work page.

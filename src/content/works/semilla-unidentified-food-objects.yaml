@@ -5,7 +5,6 @@ place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/semilla-unidentified-food-objects.jpg
 cardImage: ../../assets/works/semilla-unidentified-food-objects-poster.jpg
 poster: true
-mat: "#292332"
 en:
   title: "Semilla × Unidentified Food Objects"
   body:

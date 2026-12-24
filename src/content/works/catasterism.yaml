@@ -3,9 +3,7 @@ start: "2025-06-04"
 date: "2025.6.4–6.29"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/catasterism.jpg
-cardImage: ../../assets/works/catasterism-poster.jpg
-poster: true
-mat: "#262321"
+poster: false
 instagram: DKeGPp0SooI
 en:
   title: "Catasterism"

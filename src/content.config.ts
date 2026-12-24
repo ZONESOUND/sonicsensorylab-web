@@ -24,9 +24,8 @@ const works = defineCollection({
     time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
     image: image(),
     cardImage: image().optional(), // keep the original hero on the work page
-    cardFocusY: z.number().min(0).max(100).optional(), // vertical object position (%)
-    poster: z.boolean(), // on the home page, posters are shown whole and photos are cropped to 4:3
-    mat: z.string().regex(/^#[0-9a-f]{6}$/).optional(), // a poster's own edge colour, shown either side of it
+    cardPosition: z.enum(['center', 'top', 'bottom', 'left', 'right']).default('center'),
+    poster: z.boolean(), // preserve small type and linework at higher export quality
     partOf: reference('works').optional(), // the larger project; that page lists this work in return
     instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
     en: text,

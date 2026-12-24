@@ -4,8 +4,8 @@ date: "2024.6.23"
 place: { en: "Online", zh: "線上" }
 time: "15:00–16:00"
 image: ../../assets/works/nodal-narratives-of-the-deep-sea.jpg
+cardImage: ../../assets/works/nodal-card.webp
 poster: true
-mat: "#b3b9bd"
 en:
   title: "The Ocean Politics in “Nodal Narratives of the Deep Sea”"
   body:

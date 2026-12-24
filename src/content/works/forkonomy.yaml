@@ -4,9 +4,7 @@ date: "2024.6.22"
 place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
 time: "16:00–19:00"
 image: ../../assets/works/forkonomy.jpg
-cardImage: ../../assets/works/forkonomy-poster.jpg
-poster: true
-mat: "#2e3a3d"
+poster: false
 en:
   title: "Starting from Forkonomy(): Queerness, South China Sea and Peer-to-Peer Networks"
   body:

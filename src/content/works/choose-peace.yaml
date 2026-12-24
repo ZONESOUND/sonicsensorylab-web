@@ -3,8 +3,8 @@ start: "2025-04-17"
 date: "2025.4.17–5.11"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/choose-peace.jpg
+cardImage: ../../assets/works/choose-peace-card.webp
 poster: true
-mat: "#fff8f0"
 en:
   title: "Fuck It All, Choose Peace."
   by: "Sara Chang"

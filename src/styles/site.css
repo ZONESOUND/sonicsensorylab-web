@@ -98,7 +98,6 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .wall { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px var(--gap); }
 .pic { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #d6d6d6; }
 .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.pic.poster img { object-fit: contain; }
 .over { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 22px; background: rgb(0 0 0 / 0.78); color: #fff; font-size: 14px; line-height: 1.65; opacity: 0; transition: opacity 0.25s; }
 .over > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; }
 @media (hover: hover) { .card:hover .over, .card:focus-visible .over { opacity: 1; } }

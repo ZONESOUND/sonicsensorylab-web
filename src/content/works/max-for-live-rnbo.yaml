@@ -5,7 +5,6 @@ place: { en: "Online", zh: "線上" }
 time: "10:00–12:00"
 image: ../../assets/works/max-for-live-rnbo.jpg
 poster: true
-mat: "#212120"
 en:
   title: "Max for Live + RNBO Workshop"
   body:

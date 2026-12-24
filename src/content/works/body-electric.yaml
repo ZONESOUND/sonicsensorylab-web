@@ -3,9 +3,8 @@ start: "2025-02-14"
 date: "2025.2.14–3.2"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/body-electric.jpg
-cardImage: ../../assets/works/body-electric-poster.jpg
+cardImage: ../../assets/works/body-electric-card.webp
 poster: true
-mat: "#ffffff"
 instagram: DF43zoiyZSR
 en:
   title: "Body Electric"

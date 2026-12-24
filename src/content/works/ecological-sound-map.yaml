@@ -3,9 +3,7 @@ start: "2024-04-28"
 date: "2024.4.28"
 place: { en: "University Café", zh: "相信世代 University Café" }
 image: ../../assets/works/ecological-sound-map.jpg
-cardImage: ../../assets/works/ecological-sound-map-poster.jpg
-poster: true
-mat: "#303328"
+poster: false
 en:
   title: "Ecological Sound Map Workshop"
   body:

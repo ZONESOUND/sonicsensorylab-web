@@ -3,7 +3,7 @@ start: "2026-12-04"
 date: "2026.12.4–12.20"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/dropped-my-keys.jpg
-cardFocusY: 63.5
+cardImage: ../../assets/works/dropped-my-keys-card.webp
 poster: false
 instagram: DgXXgSADKNR
 partOf: subterranea

@@ -3,9 +3,7 @@ start: "2024-03-23"
 date: "2024.3.23"
 place: { en: "University Café", zh: "相信世代 University Café" }
 image: ../../assets/works/community-sound-map.jpg
-cardImage: ../../assets/works/community-sound-map-poster.jpg
-poster: true
-mat: "#363529"
+poster: false
 en:
   title: "Community Sound Map Workshop"
   body:

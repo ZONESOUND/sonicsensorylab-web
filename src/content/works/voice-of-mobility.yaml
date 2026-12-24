@@ -6,7 +6,6 @@ time: "14:00–17:00"
 image: ../../assets/works/voice-of-mobility.jpg
 cardImage: ../../assets/works/voice-of-mobility-poster.jpg
 poster: true
-mat: "#1f221b"
 en:
   title: "Voice of Mobility: Data Sonification Workshop"
   body:

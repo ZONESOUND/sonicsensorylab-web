@@ -3,8 +3,8 @@ start: "2024-02-26"
 date: "2024.2.26"
 place: { en: "Online", zh: "線上" }
 image: ../../assets/works/ai-tools-and-music-generation.jpg
+cardImage: ../../assets/works/ai-tools-and-music-generation-card.webp
 poster: true
-mat: "#ffffff"
 en:
   title: "AI Tools and Music Generation"
   body:

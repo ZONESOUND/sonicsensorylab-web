@@ -4,8 +4,8 @@ date: "2024.9.21–10.13"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/cosmic-symbiosis.jpg
 cardImage: ../../assets/works/cosmic-symbiosis-poster.jpg
+cardPosition: top
 poster: true
-mat: "#0a0a0a"
 en:
   title: "Cosmic Symbiosis | Art-Science Synergy"
   body:

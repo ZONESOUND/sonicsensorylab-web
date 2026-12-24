@@ -4,8 +4,8 @@ date: "2024.4.20–5.12"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/the-notice.jpg
 cardImage: ../../assets/works/the-notice-poster.jpg
+cardPosition: top
 poster: true
-mat: "#59412e"
 en:
   title: "The Notice"
   body:

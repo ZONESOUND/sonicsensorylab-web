@@ -4,9 +4,7 @@ date: "2024.7.6"
 place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
 time: "15:00–16:30"
 image: ../../assets/works/deep-sensing.jpg
-cardImage: ../../assets/works/deep-sensing-talk-poster.webp
-poster: true
-mat: "#59828f"
+poster: false
 en:
   title: "“Deep Sensing” and the Technical Narrative of Radiotelescopes"
   by: "Rasa Smite, Raitis Smits"

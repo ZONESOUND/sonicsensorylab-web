@@ -4,8 +4,8 @@ date: "2024.10.19–11.10"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/sensorial-empowerment.jpg
 cardImage: ../../assets/works/sensorial-empowerment-poster.jpg
+cardPosition: top
 poster: true
-mat: "#0a0a0a"
 instagram: DBdjXf-yZJP
 en:
   title: "Sensorial Empowerment"

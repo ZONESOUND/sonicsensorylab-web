@@ -4,9 +4,7 @@ date: "2024.7.7"
 place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
 time: "15:00–16:30"
 image: ../../assets/works/diffusion-coupling.jpg
-cardImage: ../../assets/works/diffusion-couple-poster.webp
-poster: true
-mat: "#5b828f"
+poster: false
 en:
   title: "“Diffusion Couple”: From Cross-disciplinary Incubation to Curatorial Practice"
   by: "Ya-Ling Huang, Chen-An Lee, Yi-Li Liu"

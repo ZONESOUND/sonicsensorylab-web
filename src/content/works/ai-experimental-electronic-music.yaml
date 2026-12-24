@@ -4,7 +4,6 @@ date: "2023.5.10"
 place: { en: "Taipei Music Center", zh: "臺北流行音樂中心" }
 image: ../../assets/works/ai-experimental-electronic-music.jpg
 poster: true
-mat: "#1e2a30"
 en:
   title: "AI Experimental Electronic Music Workshop"
   body:
