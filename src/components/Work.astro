@@ -15,6 +15,7 @@ const parts = all.filter((w) => w.data.partOf?.id === work.id);
 const still = video && await getImage({ src: video.poster, width: 1600 });
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
+const side = image.width / image.height < 1.2; // square and upright pictures stand beside the text
 // Search engines read this as an event. The end date comes from the displayed range, e.g. "2024.11.16–12.1".
 const range = date.match(/^\d{4}\.\d+\.\d+–(?:(\d{4})\.)?(\d+)\.(\d+)$/);
 const end = range ? [range[1] ?? start.slice(0, 4), range[2].padStart(2, '0'), range[3].padStart(2, '0')].join('-') : start;
@@ -32,9 +33,10 @@ const event = place && JSON.stringify({
 <Base lang={lang} path={`works/${work.id}/`} title={text.title} description={text.body[0]} image={image.src}>
   {event && <script is:inline type="application/ld+json" set:html={event} />}
   <article>
-    <Image class="hero" src={image} alt={text.title} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />
-    <div class="cols">
-      <h1>{text.title}</h1>
+    {!side && <Image class="hero" src={image} alt={text.title} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />}
+    <div class:list={['cols', { side }]}>
+      {side && <Image class="hero" src={image} alt={text.title} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
+      <h1>{text.title.split(/(?<=[：｜])/).map((part) => <span>{part}</span>)}</h1>
       <p class="meta">{text.by && <>{text.by}<br /></>}{date}{time && ` ${time}`}<br />{place && <>{place[lang]}<br /></>}{tags.map((tag) => <><a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a><br /></>)}{parent && <>{t.partOf} <a class="link" href={url(lang, `works/${parent.id}/`)}>{parent.data[lang].title}</a><br /></>}{instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}</p>
       <div class="body">{text.body.map((p) => <p>{p}</p>)}
         {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p>{c}</p>)}</div>}

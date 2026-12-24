@@ -16,6 +16,18 @@ zh:
     - "「生物電聲」是聲化感官實驗室嘗試結合近期關注的聽覺多樣性（aural diversity）、聲音化（sonification）與資料轉譯的實驗項目，探索生理感測技術在音樂表達中的應用，開發將生物訊號（如肌電、呼吸與脈搏）轉化為音樂語言的原型介面。觀眾可透過這些互動裝置，將生理感測數據轉化為聲音，從而揭示隱藏於身體韻律中的模式與特質。"
     - "「生物電聲」作為一個實驗性平台，結合共融設計理念，探索不同身體條件下的音樂表達可能性。"
 gallery:
+  - image: ../../assets/works/body-electric-1.jpg
+    en: "Trying Force Encoder, which reads muscle tension in the arm to control how many notes a sequencer plays."
+    zh: "試用 Force Encoder，以手臂肌肉的緊繃程度控制音序器的音符密度。"
+  - image: ../../assets/works/body-electric-2.jpg
+    en: "Breath Luminer turns breathing into sound and light."
+    zh: "Breath Luminer 把呼吸轉換成聲音與燈光。"
+  - image: ../../assets/works/body-electric-3.jpg
+    en: "Pulse Drifter builds rhythm from the pulse. Tilting it changes the density."
+    zh: "Pulse Drifter 以脈搏觸發節奏，傾斜裝置可以改變節奏密度。"
+  - image: ../../assets/works/body-electric-4.jpg
+    en: "Visitors trying the prototypes at Sonic Sensory Lab."
+    zh: "觀眾在聲化感官實驗室試用裝置原型。"
   - image: ../../assets/works/body-electric-poster.jpg
     en: "Key visual."
     zh: "主視覺。"

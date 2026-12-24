@@ -72,6 +72,10 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .hero { display: block; width: 100%; height: auto; max-height: 78vh; margin-top: 12px; object-fit: contain; object-position: left; }
 .cols { display: grid; grid-template-columns: 1fr 2fr; gap: var(--gap); margin: 36px 0 90px; }
 .cols h1 { grid-column: 1 / -1; margin: 0; font-size: clamp(30px, 3.2vw, 46px); }
+.cols.side { grid-template-columns: 6fr 7fr; grid-template-rows: auto auto 1fr; margin-top: 12px; }
+.side .hero { grid-row: 1 / span 3; max-height: none; margin: 0; }
+.side h1 { grid-column: auto; }
+.cols h1 span { display: inline-block; text-wrap: balance; } /* a title breaks after its colon first */
 .meta { margin: 0; font-size: 15px; line-height: 1.8; color: var(--soft); }
 .body { max-width: 42em; font-size: 17px; line-height: 1.75; }
 :lang(zh-Hant) .body { line-height: 1.95; }
@@ -95,6 +99,7 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
   .gallery { columns: 1; }
   .wide iframe { display: none; } /* phones show only page one of an embedded PDF; the link opens it all */
   .publication img { width: 150px; }
-  .cols { grid-template-columns: 1fr; gap: 18px; }
+  .cols, .cols.side { grid-template-columns: 1fr; gap: 18px; }
+  .side .hero { grid-row: auto; margin-bottom: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { .over { transition: none; } }

@@ -5,6 +5,7 @@ place: { en: "Online", zh: "線上" }
 time: "20:00–22:00"
 image: ../../assets/works/svalbard.jpg
 poster: true
+mat: "#446a8f"
 en:
   title: "Art and Sciences Practices on Svalbard"
   body:
@@ -14,3 +15,7 @@ zh:
   title: "極地與太空：斯瓦巴群島上的科學與藝術實踐"
   body:
     - "圓桌論壇聚焦北歐挪威斯瓦巴群島的科學與藝術跨領域實踐；由於地處極圈、許多團隊都在島嶼上進行太空極端氣候的模擬研究。由藝術家 Maggie Coblentz 主持，與來自麻省理工學院太空探索計畫、並曾在島上進行跨領域計畫的Cody Paige主任與Patrick Chwalek，以及曾在島上發展藝術創作計畫的參展藝術家組合岩性合作社進行對談，在各自分享彼此的實踐後，共同探問跨域合作的可能。"
+gallery:
+  - image: ../../assets/works/convergence-poster.jpg
+    en: "Poster of the exhibition “Convergence.”"
+    zh: "《匯聚》國際交流展海報。"

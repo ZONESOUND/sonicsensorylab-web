@@ -23,7 +23,8 @@ const works = defineCollection({
     place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
     time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
     image: image(),
-    poster: z.boolean(), // posters are shown whole, photos are cropped to 4:3
+    poster: z.boolean(), // on the home page, posters are shown whole and photos are cropped to 4:3
+    mat: z.string().regex(/^#[0-9a-f]{6}$/).optional(), // a poster's own edge colour, shown either side of it
     partOf: reference('works').optional(), // the larger project; that page lists this work in return
     instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
     en: text,

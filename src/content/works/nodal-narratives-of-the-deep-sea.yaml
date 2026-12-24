@@ -5,6 +5,7 @@ place: { en: "Online", zh: "線上" }
 time: "15:00–16:00"
 image: ../../assets/works/nodal-narratives-of-the-deep-sea.jpg
 poster: true
+mat: "#b3b9bd"
 en:
   title: "The Ocean Politics in “Nodal Narratives of the Deep Sea”"
   body:
@@ -14,3 +15,7 @@ zh:
   title: "〈深海節點故事〉中的海洋政治"
   body:
     - "來自印度的藝術家 Aarti Sunder 分享跨領域作品〈深海節點故事〉。作品使用視覺化資訊，包含地圖、節點、插畫、模型等物件，試圖為圍繞著深海裡的人類基礎設施——「海底電纜」描繪出譜系圖並探討自然生態與地緣政治生態之間的關聯。線上講座中，藝術家完整分享作品的創作脈絡與過程中的思考，並討論藝術如何有效地呈現複雜又有機的當代世界的一種切面。活動後段由策展人紀柏豪加入討論，從他的策展與創作經驗中，延伸具體及虛構的網絡議題。"
+gallery:
+  - image: ../../assets/works/convergence-poster.jpg
+    en: "Poster of the exhibition “Convergence.”"
+    zh: "《匯聚》國際交流展海報。"

@@ -91,6 +91,7 @@ void main(){
     col = mix(PAPER, INK, a);
   }
   float faint = K == 0 ? .32 : K == 1 ? .1 : K == 2 ? .075 : .2;
+  if (R.x < 700.) faint = K == 0 ? .5 : K == 1 ? .2 : K == 2 ? .14 : .36;   // small screens need more contrast
   gl_FragColor = vec4(mix(PAPER, col, mix(1., faint, quiet)), 1.);
 }`;
   const pr = gl.createProgram();
@@ -152,17 +153,20 @@ void main(){
     raf = requestAnimationFrame(tick);
     const calm = below();
     if (now - last < (calm ? 64 : 31)) return;       // 30 frames a second for the opening, 15 for the ground
-    const dt = Math.min((now - last) / 1000, .1); last = now; if (calm && w < 700) return; t += dt * (calm ? .4 : 1); // phones: the ground holds still
+    const dt = Math.min((now - last) / 1000, .1); last = now; t += dt * (calm ? (w < 700 ? .7 : .4) : 1);
     near += ((hover ? 1 : 0) - near) * .07; mx += (tx - mx) * .16; my += (ty - my) * .16;
     draw();
   };
   const run = () => { cancelAnimationFrame(raf); if (on && !still.matches) raf = requestAnimationFrame(tick); else draw(); };
   addEventListener('pointermove', (e) => { const b = cv.getBoundingClientRect(); tx = e.clientX - b.left; ty = e.clientY - b.top; hover = !below(); }, { passive: true });
   document.documentElement.addEventListener('pointerleave', () => { hover = false; });
+  // A finger scrolls the page, which ends pointer events, so touches are followed separately.
+  for (const n of ['touchstart', 'touchmove']) addEventListener(n, (e) => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; if (near < .05) { mx = tx; my = ty; } hover = !below(); }, { passive: true });
+  for (const n of ['touchend', 'touchcancel']) addEventListener(n, () => { hover = false; }, { passive: true });
   size();
   if (top) { h1.className = 'sr-only'; document.fonts.load(font, h1.textContent).then(() => { type(); draw(); }); }
   let asked = false;
-  addEventListener('scroll', () => { if (asked || (!top && w < 700)) return; asked = true; requestAnimationFrame(() => { asked = false; draw(); }); }, { passive: true });
+  addEventListener('scroll', () => { if (asked) return; asked = true; requestAnimationFrame(() => { asked = false; draw(); }); }, { passive: true });
   new ResizeObserver(size).observe(cv);
   on = true; run();
   still.addEventListener('change', run);
