@@ -14,6 +14,15 @@ zh:
   body:
     - "與相信世代發展協會合作，聚焦於協會周遭的眷村社區，邀請來自各地的青年志工深入當地，探索與瞭解社區的人文精神與故事脈絡。參與者進行實地觀察，搜集社區的獨特聲音，共同創作一幅聲音地圖，呈現社區生活的多樣面貌。作品規劃在協會空間長期展示，以聲音結合視覺的形式保存並分享社區的文化記憶。"
 gallery:
+  - image: ../../assets/works/map-walk.jpg
+    en: "Exploring the neighbourhood on foot."
+    zh: "步行踏查社區。"
+  - image: ../../assets/works/map-table.jpg
+    en: "Participants mark locations on a shared map."
+    zh: "參與者在地圖上標記位置。"
+  - image: ../../assets/works/map-detail.jpg
+    en: "Detail of the map made in the workshop."
+    zh: "工作坊製作的地圖局部。"
   - image: ../../assets/works/community-sound-map-poster.jpg
     en: "Poster."
     zh: "海報。"

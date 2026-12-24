@@ -16,26 +16,29 @@ zh:
   by: "策展人：施雅恬"
   body:
     - "城市像是一個巨大的容器，容納著鳥鳴、狗叫、人語、交通與工程的噪音……交織著自然與人為的活動，無時無刻地發生與發聲。伴隨我們日常生活的這些聲響，統統成了拼湊一個地方現在與過去的小小碎片，在語言無法觸及之處默默累積、形塑了我們對於一座城市的認識。而各種發聲、留聲裝置的發明，用來紀錄、模擬、再現與播放這些資訊，它們本身亦如同一個個的容器，讓人們接收、傳達著這些複雜而瑣碎的秘密訊息。"
-    - "《我們把它都裝在一個盒子裡》邀請五位居住在不同城市的藝術家宋夏然、紀柏豪、林雨儂、鈴木英倫子、塞繆爾．畢爾比，分享彼此創作中對於聲音的獨到見解，進而交換彼此周遭的田野錄音等聲音資訊。這個計畫實驗著視覺與聽覺兩者的介面轉換、討論聲音如何被捕捉、詮釋與傳達，在聆聽的當下與現場、線上會議的視窗、文字對話框、郵寄紙箱、以及最後的白盒子裡，在五位藝術家層層的接收與轉譯之下，呈現台北、台南、東京、柏斯與赫爾辛基等城市的多重樣貌。"
+    - "「我們把它都裝在一個盒子裡」邀請五位居住在不同城市的藝術家宋夏然、紀柏豪、林雨儂、鈴木英倫子、塞繆爾．畢爾比，分享彼此創作中對於聲音的獨到見解，進而交換彼此周遭的田野錄音等聲音資訊。這個計畫實驗著視覺與聽覺兩者的介面轉換、討論聲音如何被捕捉、詮釋與傳達，在聆聽的當下與現場、線上會議的視窗、文字對話框、郵寄紙箱、以及最後的白盒子裡，在五位藝術家層層的接收與轉譯之下，呈現台北、台南、東京、柏斯與赫爾辛基等城市的多重樣貌。"
 gallery:
   - image: ../../assets/works/box-1.jpg
     en: "Exhibition view at Sonic Sensory Lab."
     zh: "聲化感官實驗室展出現場。"
   - image: ../../assets/works/box-2.jpg
-    en: "Machinic Paragenesis & H’, Samuel Beilby"
-    zh: "’Hz —— 太陽與汽車的交響曲，塞繆爾．畢爾比"
+    en: "Samuel Beilby, *Machinic Paragenesis & H’*."
+    zh: "塞繆爾．畢爾比，《’Hz —— 太陽與汽車的交響曲》。"
   - image: ../../assets/works/box-3.jpg
-    en: "Utsuro Bune, suzueri (Elico Suzuki)"
-    zh: "虛舟事件——科里奧利，2023 秋天，鈴木英倫子"
+    en: "suzueri (Elico Suzuki), *Utsuro Bune*."
+    zh: "鈴木英倫子，《虛舟事件——科里奧利》，2023 年秋。"
   - image: ../../assets/works/box-4.jpg
-    en: "Soundscapes of Broadcasting, Po-Hao Chi"
-    zh: "廣播聲景探索，紀柏豪"
+    en: "Po-Hao Chi, *Soundscapes of Broadcasting*."
+    zh: "紀柏豪，《廣播聲景探索》。"
   - image: ../../assets/works/box-5.jpg
-    en: "We Made Sounds in the Box, Chloe Yu Nong Lin"
-    zh: "我們在盒子裡發出聲音，林雨儂"
+    en: "Chloe Yu Nong Lin, *We Made Sounds in the Box*."
+    zh: "林雨儂，《我們在盒子裡發出聲音》。"
   - image: ../../assets/works/box-6.jpg
-    en: "You’ve been Sent a 30s Postcard – be Sure to Take a Look, Sarah Song"
-    zh: "你收到了一張 30 秒的明信片，請查收，宋夏然"
+    en: "Sarah Song, *You’ve been Sent a 30s Postcard – be Sure to Take a Look*."
+    zh: "宋夏然，《你收到了一張 30 秒的明信片，請查收》。"
+  - image: ../../assets/works/box-radio.jpg
+    en: "Adjusting a radio in the gallery."
+    zh: "在展場調整收音機。"
   - image: ../../assets/works/box-poster.jpg
     en: "Key visual."
     zh: "主視覺。"

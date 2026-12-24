@@ -4,15 +4,27 @@ import type { CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { filterOf } from '../tags';
 import Card from './Card.astro';
+import Inline from './Inline.astro';
+import { plain } from '../editorial';
 import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, tags, start, date, place, time, gallery, partOf, video, film, pdf, instagram } = work.data;
+const { image, tags, start, date, place, time, gallery, partOf, clips, exhibition, period, film, pdf, instagram } = work.data;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
-const still = video && await getImage({ src: video.poster, width: 1600 });
+const videos = await Promise.all(clips.map(async clip => ({
+  ...clip, still: await getImage({ src: clip.poster, width: Math.min(1280, clip.poster.width) }),
+})));
+// In a row the image widths are proportional to their aspect ratios.
+// Two or three pictures share a baseline without cropping the originals.
+const rows: (typeof gallery)[] = [];
+for (let i = 0; i < gallery.length;) {
+  const count = gallery.length - i === 3 ? 3 : 2;
+  rows.push(gallery.slice(i, i + count));
+  i += count;
+}
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
 const side = image.width / image.height < 1.2; // square and upright pictures stand beside the text
@@ -23,44 +35,70 @@ const [from, to] = time ? time.split('–').map((h) => `T${h}:00+08:00`) : ['', 
 const event = place && JSON.stringify({
   '@context': 'https://schema.org',
   '@type': tags.includes('exhibition') ? 'ExhibitionEvent' : 'Event',
-  name: text.title, description: text.body[0], startDate: start + from, endDate: end + to,
+  name: plain(text.title), description: plain(text.body[0]), startDate: start + from, endDate: end + to,
   image: new URL(image.src, Astro.site).href,
   location: place.en === 'Online'
     ? { '@type': 'VirtualLocation', url: new URL(url(lang, `works/${work.id}/`), Astro.site).href }
     : { '@type': 'Place', name: place[lang], address: place[lang] },
 }).replace(/</g, '\\u003c');
 ---
-<Base lang={lang} path={`works/${work.id}/`} title={text.title} description={text.body[0]} image={image.src}>
+<Base lang={lang} path={`works/${work.id}/`} title={plain(text.title)} description={plain(text.body[0])} image={image.src}>
   {event && <script is:inline type="application/ld+json" set:html={event} />}
   <article>
-    {!side && <Image class="hero" src={image} alt={text.title} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />}
+    {!side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />}
     <div class:list={['cols', { side }]}>
-      {side && <Image class="hero" src={image} alt={text.title} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
-      <h1>{text.title.split(/(?<=[：｜])/).map((part) => <span>{part}</span>)}</h1>
-      <p class="meta">{text.by && <>{text.by}<br /></>}{date}{time && ` ${time}`}<br />{place && <>{place[lang]}<br /></>}{tags.map((tag) => <><a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a><br /></>)}{parent && <>{t.partOf} <a class="link" href={url(lang, `works/${parent.id}/`)}>{parent.data[lang].title}</a><br /></>}{instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}</p>
-      <div class="body">{text.body.map((p) => <p>{p}</p>)}
-        {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p>{c}</p>)}</div>}
+      {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
+      <h1>{text.title.split(/(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
+      <div class="meta">
+        {exhibition && <dl class="details">
+          <dt>{lang === 'zh' ? '藝術家' : 'Artists'}</dt><dd>{text.by}</dd>
+          <dt>{lang === 'zh' ? '展覽' : 'Exhibition'}</dt><dd><Inline text={exhibition[lang]} /></dd>
+          <dt>{lang === 'zh' ? '場地' : 'Venue'}</dt><dd>{place?.[lang]}</dd>
+          <dt>{lang === 'zh' ? '展期' : 'Dates'}</dt><dd>{date}</dd>
+        </dl>}
+        {!exhibition && <>
+          {text.by && <>{text.by}<br /></>}
+          {period && <>{period}<br />{lang === 'zh' ? '展期 ' : 'Exhibition '}</>}
+          {date}{time && ` ${time}`}<br />
+          {place && <>{place[lang]}<br /></>}
+        </>}
+        {tags.map(tag => <><a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a><br /></>)}
+        {parent && <>{t.partOf} <a class="link" href={url(lang, `works/${parent.id}/`)}><Inline text={parent.data[lang].title} /></a><br /></>}
+        {instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}
+      </div>
+      <div class="body">{text.body.map((p) => <p><Inline text={p} /></p>)}
+        {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>
-    {video && <figure class="wide">
-      <video controls muted playsinline preload="none" poster={still!.src} src={file(video.file)} style={`aspect-ratio: ${video.poster.width} / ${video.poster.height}`}></video>
-      <figcaption>{video[lang]}</figcaption>
-    </figure>}
-    {film && <figure class="wide">
-      <a class="film" href={`https://www.youtube.com/watch?v=${film.youtube}`} aria-label={`${film[lang]} ${t.watch}`}><Image src={film.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 1400px) 100vw, 1280px" /></a>
-      <figcaption>{film[lang]} <a class="link" href={`https://www.youtube.com/watch?v=${film.youtube}`}>{t.watch}</a></figcaption>
-    </figure>}
-    {pdf && <figure class="wide">
-      <iframe src={file(pdf.file)} title={pdf[lang]} loading="lazy"></iframe>
-      <figcaption>{pdf[lang]} <a class="link" href={file(pdf.file)}>{t.openPdf}</a></figcaption>
-    </figure>}
-    {gallery.length > 0 && <div class="gallery">{gallery.map((g) => (
-      <figure><Image src={g.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 640px" /><figcaption>{g[lang]}</figcaption></figure>
+    {videos.length > 0 && <div class="clips">
+      {videos.map(v => <figure class:list={['wide', { landscape: v.poster.width >= v.poster.height }]}>
+        <video controls playsinline preload="none" poster={v.still.src} src={file(v.file)}
+          aria-label={plain(v[lang])} style={`aspect-ratio: ${v.poster.width} / ${v.poster.height}`}></video>
+        <figcaption><Inline text={v[lang]} /></figcaption>
+      </figure>)}
+    </div>}
+    {rows.length > 0 && <div class="gallery">{rows.map(row => (
+      <div class="photo-row" style={`--ratio: ${row.reduce((n, g) => n + g.image.width / g.image.height, 0)}`}>
+        {row.map(g => <figure style={`--share: ${g.image.width / g.image.height}`}>
+          <Image src={g.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 700px) 100vw, 65vw" />
+          <figcaption><Inline text={g[lang]} /></figcaption>
+        </figure>)}
+      </div>
     ))}</div>}
-    {parts.length > 0 && <section class="parts"><h2>{t.parts}</h2><div class="wall">{parts.map((w) => <Card work={w} lang={lang} />)}</div></section>}
+    {film && <figure class="wide">
+      <a class="film" href={`https://www.youtube.com/watch?v=${film.youtube}`} aria-label={`${plain(film[lang])} ${t.watch}`}><Image src={film.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 1400px) 100vw, 1280px" /></a>
+      <figcaption><Inline text={film[lang]} /> <a class="link" href={`https://www.youtube.com/watch?v=${film.youtube}`}>{t.watch}</a></figcaption>
+    </figure>}
+    {pdf && <p class="booklet">
+      <Inline text={pdf[lang]} /> <a class="link" href={file(pdf.file)}>{t.openPdf} ↗</a>
+    </p>}
+    {parts.length > 0 && <section class:list={['parts', { single: parts.length === 1 }]}>
+      <h2>{t.parts}</h2>
+      <div class="wall">{parts.map(w => <Card work={w} lang={lang} />)}</div>
+    </section>}
   </article>
   <nav class="next">
     <a href={url(lang)}>← {t.work}</a>
-    <a href={url(lang, `works/${next.id}/`)}>{next.data[lang].title} →</a>
+    <a href={url(lang, `works/${next.id}/`)}><Inline text={next.data[lang].title} /> →</a>
   </nav>
 </Base>

@@ -14,6 +14,15 @@ zh:
   body:
     - "與相信世代發展協會合作，延伸先前的社區生活地圖，帶領青年志工走入眷村開展生態踏查活動。參與者一同繪製地圖插畫，創作出一幅結合聲音裝置的生態聲音地圖，規劃在協會空間長期展示，與更多觀眾分享這份生態記錄。"
 gallery:
+  - image: ../../assets/works/ecology-walk.jpg
+    en: "Participants on a walk during the workshop."
+    zh: "工作坊參與者在戶外踏查。"
+  - image: ../../assets/works/ecology-tree.jpg
+    en: "Ferns growing on a tree along the route."
+    zh: "沿途樹幹上的蕨類。"
+  - image: ../../assets/works/ecology-bird.jpg
+    en: "A bird beside the path."
+    zh: "步道旁的鳥。"
   - image: ../../assets/works/ecological-sound-map-poster.jpg
     en: "Poster."
     zh: "海報。"

@@ -9,8 +9,8 @@ instagram: DF43zoiyZSR
 en:
   title: "Body Electric"
   body:
-    - "“Body Electric” explores physiological sensing for musical expression by developing prototypes that transform biological signals, such as electromyography, respiration, and pulse, into musical languages. Participants can use these prototypes to participate in the sonification process, which reveals patterns and qualities intrinsic to our internal rhythms and prompts reflection on how we interpret and express bio-states."
-    - "“Body Electric” is an experimental platform that embraces inclusivity. It facilitates alternative musical expression across various physical conditions."
+    - "Body Electric explores physiological sensing for musical expression by developing prototypes that transform biological signals, such as electromyography, respiration, and pulse, into musical languages. Participants can use these prototypes to participate in the sonification process, which reveals patterns and qualities intrinsic to our internal rhythms and prompts reflection on how we interpret and express bio-states."
+    - "Body Electric is an experimental platform that embraces inclusivity. It facilitates alternative musical expression across various physical conditions."
 zh:
   title: "生物電聲"
   body:
@@ -29,6 +29,9 @@ gallery:
   - image: ../../assets/works/body-electric-4.jpg
     en: "Visitors trying the prototypes at Sonic Sensory Lab."
     zh: "觀眾在聲化感官實驗室試用裝置原型。"
+  - image: ../../assets/works/body-electric-gallery.jpg
+    en: "The prototypes and research materials on display at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展出的裝置原型與研究資料。"
   - image: ../../assets/works/body-electric-poster.jpg
     en: "Key visual."
     zh: "主視覺。"

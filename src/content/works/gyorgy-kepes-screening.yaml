@@ -10,13 +10,13 @@ en:
   title: "György Kepes. Interthinking Art + Science"
   by: "Márton Orosz, Tamás Szvet"
   body:
-    - "The first public screening in Taiwan of this documentary about György Kepes, the Hungarian-born artist who founded the Center for Advanced Visual Studies (CAVS) at MIT in 1967."
+    - "The first public screening in Taiwan of this documentary about **György Kepes**, the Hungarian-born artist who founded the Center for Advanced Visual Studies (CAVS) at MIT in 1967."
     - "Artist and Kepes researcher Tamás Szvet introduced the film. Director Márton Orosz, a curator at the Museum of Fine Arts in Budapest, joined online afterwards to answer questions and talk about how the film was made."
 zh:
   title: "《喬治・凱普斯：在藝術與科學裡思考》放映會"
   by: "Márton Orosz、Tamás Szvet"
   body:
-    - "這部紀錄片首次在臺灣公開放映，主角是匈牙利藝術家喬治・凱普斯（György Kepes）。他於 1967 年在麻省理工學院創立先進視覺研究中心（CAVS）。"
+    - "這部紀錄片首次在臺灣公開放映，主角是匈牙利藝術家**喬治・凱普斯**（György Kepes）。他於 1967 年在麻省理工學院創立先進視覺研究中心（CAVS）。"
     - "映前由藝術家、凱普斯研究者 Tamás Szvet 導讀。映後，任職於匈牙利國家美術館的導演 Márton Orosz 以視訊與觀眾交流，分享拍攝歷程。"
 gallery:
   - image: ../../assets/works/kepes-1.jpg
@@ -26,5 +26,5 @@ gallery:
     en: "Director Márton Orosz joining online."
     zh: "導演 Márton Orosz 以視訊參與。"
   - image: ../../assets/works/convergence-poster.jpg
-    en: "Poster of the exhibition “Convergence.”"
-    zh: "《匯聚》國際交流展海報。"
+    en: "Poster of the exhibition *Convergence*."
+    zh: "「匯聚」國際交流展海報。"

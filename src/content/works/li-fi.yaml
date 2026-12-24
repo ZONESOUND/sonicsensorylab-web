@@ -13,6 +13,9 @@ zh:
   body:
     - "透過 Li-Fi 實作，課程連結早期科技藝術應用遠端通訊的脈絡，帶領青山國中的學生理解科技進程與藝術表達間相互影響的關係。學生學習結合 Li-Fi 技術與自然廣播概念，利用電子電路及數位構築設計，創造出自己的聲音裝置，並探索生活中不可見的層次。也更深入了解聲音的特性，嘗試以不同方式接觸和表達聲音。"
 gallery:
+  - image: ../../assets/works/li-fi-solder.jpg
+    en: "Soldering components during the Li-Fi workshop."
+    zh: "Li-Fi 工作坊的元件焊接過程。"
   - image: ../../assets/works/li-fi-poster.jpg
     en: "Poster."
     zh: "海報。"

@@ -6,16 +6,16 @@ time: "15:00–16:30"
 image: ../../assets/works/deep-sensing.jpg
 poster: false
 en:
-  title: "“Deep Sensing” and the Technical Narrative of Radiotelescopes"
+  title: "*Deep Sensing* and the Technical Narrative of Radiotelescopes"
   by: "Rasa Smite, Raitis Smits"
   body:
-    - "Rasa Smite and Raitis Smits, founders of the RIXC Center for New Media Culture in Latvia, came to Taipei to talk about their work “Deep Sensing.”"
+    - "Rasa Smite and Raitis Smits, founders of the RIXC Center for New Media Culture in Latvia, came to Taipei to talk about their work *Deep Sensing*."
     - "The project centres on the RT-32 radio telescope in Irbene, western Latvia, once a secret Soviet military facility and now used by scientists. The artists scanned the structure with LiDAR and combined it with data on the Sun, the ionosphere and the Earth’s atmosphere to build a virtual scene of image and sound."
 zh:
   title: "《深度感知》與電波望遠鏡的技術敘事"
   by: "Rasa Smite、Raitis Smits"
   body:
-    - "拉脫維亞 RIXC 新媒體文化中心創辦人 Rasa Smite 與 Raitis Smits 來到臺北，分享作品《深度感知 Deep Sensing》的創作過程。"
+    - "拉脫維亞 RIXC 新媒體文化中心創辦人 Rasa Smite 與 Raitis Smits 來到臺北，分享作品《深度感知》的創作過程。"
     - "計畫圍繞拉脫維亞西部伊爾本的 RT-32 電波望遠鏡。它曾是蘇聯的軍事機密設施，後來由科學家接手使用。藝術家以 LiDAR 掃描望遠鏡的結構，結合太陽、電離層與地球大氣層的資料，做成有影像與聲音的虛擬場景。"
 gallery:
   - image: ../../assets/works/deep-sensing-1.jpg
@@ -25,5 +25,5 @@ gallery:
     en: "The talk in the Technology Building, Taipei."
     zh: "講座現場，科技大樓。"
   - image: ../../assets/works/convergence-poster.jpg
-    en: "Poster of the exhibition “Convergence.”"
-    zh: "《匯聚》國際交流展海報。"
+    en: "Poster of the exhibition *Convergence*."
+    zh: "「匯聚」國際交流展海報。"

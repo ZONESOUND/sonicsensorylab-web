@@ -1,4 +1,5 @@
 ---
+import Inline from './Inline.astro';
 import Base from '../layouts/Base.astro';
 import Card from './Card.astro';
 import { ui, works, type Lang } from '../i18n';
@@ -10,7 +11,7 @@ const all = await works();
 <Base lang={lang} description={t.lead} image={all[0].data.image.src} current="work" home>
   <div class="top">
     <div class="art"><h1 class="big">{t.name}</h1></div>
-    <p class="intro">{t.lead}</p>
+    <p class="intro"><Inline text={t.lead.replace(t.name, '**'+t.name+'**')} /></p>
   </div>
   <nav class="filter" aria-label={t.filter}>
     <a href="#all" data-tag="">{t.all}</a>

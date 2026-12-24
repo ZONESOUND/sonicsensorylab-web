@@ -1,53 +1,73 @@
 tags: [project, exhibition]
 start: "2026-12-10"
 date: "2026.12.10–12.30"
-place: { en: "G.MAP (Gwangju Media Art Platform), South Korea", zh: "韓國光州媒體藝術平台 G.MAP" }
+place:
+  en: "G.MAP (Gwangju Media Art Platform), Gwangju, South Korea"
+  zh: "韓國光州媒體藝術平台 G.MAP"
 image: ../../assets/works/culture-loop.jpg
 poster: false
+exhibition:
+  en: "*OPEN LAB*"
+  zh: "「OPEN LAB」"
 en:
   title: "Culture Loop"
   by: "Lythologies (Hsu rae, Po-Hao Chi)"
   body:
-    - "Culture Loop is a kinetic sound installation built around a living culture of lactic acid bacteria involved in kimchi fermentation. A translucent, organ-like body slowly rises and falls in the gallery. Light passes through the vessel holding the culture and casts shifting refractions and shadows on the floor and walls, while the recorded voices of researchers and participants in the Gwangju Kimchi Festival circulate through the space."
+    - "*Culture Loop* is a kinetic sound installation by **Lythologies**. At its centre is a living culture of lactic acid bacteria involved in kimchi fermentation. A translucent, organ-like body slowly rises and falls in the gallery. Light passes through the vessel holding the culture and casts shifting refractions and shadows on the floor and walls, while the recorded voices of researchers and participants in the Gwangju Kimchi Festival circulate through the space."
     - "A computational model repeatedly predicts how fermentation will unfold. When the observed state later departs from the prediction, the intervals and overlaps between the voices change, and so does the movement of the suspended body. Heat produced by the computation is used to warm the culture again, so the machine that observes life also alters the conditions in which that life grows."
     - "The work begins with two meanings of the word “culture”: the cultivation of microbes, and the culture people pass on to one another as stories. It asks how predictive technologies change the stories we tell about living processes, and what new stories appear where life departs from the model."
-    - "Sonic Sensory Lab supports the artists Hsu rae and Po-Hao Chi in creating this work, with Sophie Chen managing the project. It includes the installation, a media wall film and a booklet."
+    - "Sonic Sensory Lab supported Hsu rae and Po-Hao Chi in developing the installation, a film for the façade of G.MAP and a booklet."
   credits:
     - "Project management: Sophie Chen"
     - "Living cultures: developed and maintained by Critical Biology, Independent Artistic Research Laboratory, Seoul"
-    - "Shown at G.MAP (Gwangju Media Art Platform), Gwangju, South Korea"
     - "Produced through the 2026 Digital Art Culture Lab (D-Lab), hosted and organized by Gwangju Media Art Platform (G.MAP), and supported by the Ministry of Culture, Sports and Tourism and Jeonnam-Gwangju Special Metropolitan City."
     - "Sponsors: National Culture and Arts Foundation; Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "培養迴路"
   by: "Lythologies（徐叡平、紀柏豪）"
   body:
-    - "《培養迴路》是一件動態聲音裝置，以參與泡菜發酵的活體乳酸菌培養液為中心。半透明、宛如臟器的主體在展間中緩慢升降。光線穿過盛裝培養液的容器，在地面與牆上投下不斷變化的折射紋理與影子，研究者與光州泡菜節參與者的錄音人聲在空間中迴盪。"
+    - "《培養迴路》是 **Lythologies** 的動態聲音裝置，以參與泡菜發酵的活體乳酸菌培養液為中心。半透明、宛如臟器的主體在展間中緩慢升降。光線穿過盛裝培養液的容器，在地面與牆上投下不斷變化的折射紋理與影子，研究者與光州泡菜節參與者的錄音人聲在空間中迴盪。"
     - "計算模型反覆預測發酵將如何進行。當一段時間後觀測到的狀態偏離預測，人聲之間的間隔與重疊、懸吊主體的動作也隨之改變。計算產生的熱再用來溫暖培養液，觀察生命的機器因此也改變了生命生長的條件。"
     - "作品從「culture」一詞的兩個意思出發：微生物的「培養」，以及人與人之間以故事相傳的「文化」。作品探問，預測技術如何改變我們講述生命過程的故事，而在生命偏離模型預測之處，又會出現什麼新的故事。"
-    - "聲化感官實驗室支持藝術家徐叡平、紀柏豪創作這件作品，由陳世瑋負責專案執行。計畫包含裝置、外牆影片與小冊。"
+    - "聲化感官實驗室支持徐叡平與紀柏豪創作這件裝置、G.MAP 外牆影片與小冊。"
   credits:
     - "專案執行：陳世瑋"
     - "活菌培養：Critical Biology，Independent Artistic Research Laboratory（首爾）"
-    - "展出地點：韓國光州 G.MAP（Gwangju Media Art Platform）"
     - "本作品透過 2026 Digital Art Culture Lab（D-Lab）製作，由 G.MAP 主辦與執行，韓國文化體育觀光部、全南光州特別市支持。"
     - "贊助單位：國家文化藝術基金會、臺北市政府文化局"
-video:
-  file: culture-loop-media-wall.mp4
-  poster: ../../assets/works/culture-loop-media-wall.jpg
-  en: "Media wall film. Lythologies, Culture Loop, 2026, data-driven animation, color, 2 min."
-  zh: "外牆影片。Lythologies，《培養迴路》，2026，資料驅動動畫，彩色，2 分鐘。"
+clips:
+  - file: culture-loop-sound.mp4
+    poster: ../../assets/works/culture-loop-sound.jpg
+    en: "Sound design study · 0:47. As the gap between the forecast and the simulated pH widens, a sentence breaks into overlapping fragments. The diagram tracks each fragment across four speakers. The study uses synthesized Korean speech."
+    zh: "聲音設計示意 · 0:47。模擬的 pH 值與預測值相差越大，語句就被切得越碎，片段彼此重疊。圖中標出各片段在哪一支喇叭播放。示意使用韓語合成語音。"
+  - file: culture-loop-visit.mp4
+    poster: ../../assets/works/culture-loop-visit.jpg
+    en: "Approaching the vessel at G.MAP, with sound recorded in the gallery · 0:08."
+    zh: "走近培養槽，保留展場原音 · 0:08。"
+  - file: culture-loop-model.mp4
+    poster: ../../assets/works/culture-loop-model.jpg
+    en: "Installation footage with simulated fermentation data. The overlay shows how the model relates changes in sound to the height of the suspended work · 0:54."
+    zh: "展場影像疊上模擬的發酵數據，呈現聲音變化與裝置升降的關係 · 0:54。"
 pdf:
-  file: culture-loop-booklet.pdf
-  en: "Booklet: The word for well is stomach, a short story by Hsu rae and Po-Hao Chi, in English and Korean. Fiction inspired by conversations with kimchi makers and researchers in Gwangju, and by online sources."
-  zh: "小冊：〈The word for well is stomach〉，徐叡平、紀柏豪撰寫的短篇小說，英文與韓文對照。靈感來自與光州泡菜製作者、研究者的談話，以及網路資料。"
+  file: "culture-loop-booklet.pdf"
+  en: "Hsu rae and Po-Hao Chi wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
+  zh: "徐叡平與紀柏豪從和光州泡菜製作者、研究者的談話及網路資料中取材，寫成短篇小說〈The word for well is stomach〉。"
 gallery:
+  - image: ../../assets/works/culture-loop-3.jpg
+    en: "Visitors gather around the suspended work in the gallery."
+    zh: "觀眾站在吊掛作品周圍觀看。"
+  - image: ../../assets/works/culture-loop-facade.jpg
+    en: "*Culture Loop* on the media façade of G.MAP, Gwangju."
+    zh: "《培養迴路》在光州 G.MAP 外牆播放。"
+  - image: ../../assets/works/culture-loop-mount.jpg
+    en: "Fitting the outer layers of the installation."
+    zh: "布展時安裝作品外層。"
   - image: ../../assets/works/culture-loop-1.jpg
     en: "Orange liquid and probes in the cultivation vessel, above the data display."
     zh: "裝置內部的橙色培養液、探頭與下方的資料螢幕。"
   - image: ../../assets/works/culture-loop-2.jpg
     en: "A view from directly beneath the installation, looking into its illuminated centre."
     zh: "從正下方仰望裝置中央與向外展開的外層。"
-  - image: ../../assets/works/culture-loop-3.jpg
-    en: "Visitors gather around the suspended work in the gallery."
-    zh: "觀眾站在吊掛作品周圍觀看。"
+  - image: ../../assets/works/culture-loop-book.jpg
+    en: "“The word for well is stomach” in English and Korean."
+    zh: "小冊內頁，〈The word for well is stomach〉英韓對照。"

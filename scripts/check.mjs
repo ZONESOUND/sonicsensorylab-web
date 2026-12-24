@@ -8,6 +8,12 @@ const pages = globSync('**/*.html', { cwd: dist });
 const errors = pages.length ? [] : ['no pages: build first']; let links = 0;
 for (const p of pages) {
   const html = readFileSync(join(dist, p), 'utf8');
+  const visibleText = html.replace(/<(style|script)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, '');
+  const metadata = [...html.matchAll(/<(?:img|meta|video)\b[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].map(m => m[0]).join('');
+  if (visibleText.includes('*') || metadata.includes('*')) errors.push(`${p}: unresolved editorial markup`);
+  for (const [paragraph] of html.matchAll(/<p>[\s\S]*?<\/p>/g)) {
+    if ((paragraph.match(/<b>/g) ?? []).length > 1) errors.push(`${p}: multiple bold names in one paragraph`);
+  }
   if (html.includes('<header ') && !/<style id="site-layout">[\s\S]+?\.site-header[^{]*\{/.test(html)) {
     errors.push(`${p}: missing inline layout`);
   }

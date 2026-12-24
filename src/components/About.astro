@@ -1,4 +1,5 @@
 ---
+import Inline from './Inline.astro';
 import { Image } from 'astro:assets';
 import undertone from '../assets/undertone.jpg';
 import rhythm from '../assets/rhythmic-entanglements.jpg';
@@ -27,7 +28,7 @@ const publications = [
     </div>
     <div class="body">
       <div>
-        <p>{t.intro}</p>
+        <p><Inline text={t.intro.replace(t.name, '**'+t.name+'**')} /></p>
         <p>{t.aboutBody[0]}</p>
       </div>
       <div>

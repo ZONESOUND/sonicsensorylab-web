@@ -16,6 +16,9 @@ zh:
     - "由聲化感官實驗室的紀柏豪與陳瑜璟帶領，介紹資料聲音化（data sonification）的案例與基礎知識，並示範如何使用現代工具和技術進行轉譯，讓學員以不同方式體驗數據。"
     - "學員使用圖像化開發工具 Max/MSP 把資料映射到聲音，學習聲音合成概念，透過內建功能創造不同聲響效果，再以台北捷運數據實作資料轉譯，討論如何以「聲音化」來激發情感和共鳴，使數據更加生動和易於記憶，填補視覺化帶來的訊息鴻溝。"
 gallery:
+  - image: ../../assets/works/mobility-talk.jpg
+    en: "Workshop at the Department of Geography, National Taiwan University."
+    zh: "臺灣大學地理系館工作坊現場。"
   - image: ../../assets/works/voice-of-mobility-poster.jpg
     en: "Poster."
     zh: "海報。"

@@ -1,0 +1,5 @@
+---
+import { inline } from '../editorial';
+interface Props { text: string }
+---
+{inline(Astro.props.text).map(({type, value}) => type === 'name' ? <b>{value}</b> : type === 'title' ? <cite>{value}</cite> : value)}

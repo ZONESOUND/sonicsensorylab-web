@@ -9,12 +9,15 @@ poster: true
 en:
   title: "Cosmic Symbiosis | Art-Science Synergy"
   body:
-    - "This exhibition presented two themes: “Cosmic Symbiosis” and “Art-Science Synergy.”"
-    - "“Cosmic Symbiosis” focuses on how technology shapes our understanding and perception of the universe. From microscopic life to celestial bodies, it pictures a range of alternative space futures, with Maggie Coblentz’s “Gravity Proof” and “Unidentified Food Objects” and Po-Hao Chi’s “Harmony in Precarity.” “Art-Science Synergy” presents archival material from MIT’s Center for Advanced Visual Studies (CAVS), together with a documentary, posters and publications, showing how art and science meet through technology and open up possibilities for innovation and collaboration."
+    - "This exhibition presented two themes: *Cosmic Symbiosis* and *Art-Science Synergy*."
+    - "*Cosmic Symbiosis* focuses on how technology shapes our understanding and perception of the universe. From microscopic life to celestial bodies, it pictures a range of alternative space futures, with Maggie Coblentz’s *Gravity Proof* and *Unidentified Food Objects* and Po-Hao Chi’s *Harmony in Precarity*."
+    - "*Art-Science Synergy* presents archival material from MIT’s Center for Advanced Visual Studies (CAVS), together with a documentary, posters and publications, showing how art and science meet through technology and open up possibilities for innovation and collaboration."
 zh:
   title: "宇宙共生｜科藝匯聚"
   body:
-    - "展覽以「宇宙共生 (Cosmic Symbiosis)」和「科藝匯聚 (Art-Science Synergy)」為雙主題呈現。「宇宙共生」主題聚焦於科技如何影響我們對宇宙的理解和感知，從微觀生物到宏觀星體，描繪出多種另類的太空未來，其中包括瑪姬・科布倫茨的《重力證明》和《未定義食物體》，以及紀柏豪的《浮游共鳴體 (Harmony in Precarity)》。「科藝匯聚」則透過展出麻省理工「前衛視覺研究中心 (CAVS)」的檔案資料，搭配紀錄片、海報及出版品，全面展示藝術與科學在科技領域的交融，激發創新與合作的無窮可能性。"
+    - "展覽以「宇宙共生」和「科藝匯聚」為雙主題呈現。"
+    - "「宇宙共生」主題聚焦於科技如何影響我們對宇宙的理解和感知，從微觀生物到宏觀星體，描繪出多種另類的太空未來，其中包括瑪姬・科布倫茨的《重力證明》和《未定義食物體》，以及紀柏豪的《浮游共鳴體》。"
+    - "「科藝匯聚」則透過展出麻省理工前衛視覺研究中心（CAVS）的檔案資料，搭配紀錄片、海報及出版品，全面展示藝術與科學在科技領域的交融，激發創新與合作的無窮可能性。"
 gallery:
   - image: ../../assets/works/cosmic-1.jpg
     en: "Exhibition view at Sonic Sensory Lab."

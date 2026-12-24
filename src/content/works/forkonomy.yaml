@@ -6,15 +6,18 @@ time: "16:00–19:00"
 image: ../../assets/works/forkonomy.jpg
 poster: false
 en:
-  title: "Starting from Forkonomy(): Queerness, South China Sea and Peer-to-Peer Networks"
+  title: "Starting from *Forkonomy()*: Queerness, South China Sea and Peer-to-Peer Networks"
   body:
-    - "Taking the work “Forkonomy()” as its subject, this discussion started from a question: how might we buy, or own, one milliliter of the South China Sea? Using the form of participatory art, it explored with the audience how the ocean relates to geopolitics, and how property relates to the state."
+    - "Taking the work *Forkonomy()* as its subject, this discussion started from a question: how might we buy, or own, one milliliter of the South China Sea? Using the form of participatory art, it explored with the audience how the ocean relates to geopolitics, and how property relates to the state."
     - "The panel brought together two artists with scholars and experts whose fields touch the work’s central questions, including peer-to-peer networks, Austronesian cultures, postcolonial and gender studies, and the geopolitics of the South China Sea. Organizing the forum was itself another creative method for moving the work forward."
 zh:
-  title: "從岔經濟（）開始：酷兒、南海與對等網路"
+  title: "從《岔經濟（）》開始：酷兒、南海與對等網路"
   body:
-    - "座談以作品〈岔經濟（）〉為題，從「我們要如何購買／擁有一毫升的南海？」的提問出發，以參與式藝術的形式與觀眾一同探討海洋與地緣政治以及財產與國家的關係。論壇邀請到兩位藝術家，以及與作品核心議題相關的專家學者，包含：對等網路研究者、南島文化研究者、後殖民與性別研究者、南海地緣政治專家。籌辦論壇本身，也是推動作品演進的另一種創作方法。"
+    - "座談以作品《岔經濟（）》為題，從「我們要如何購買／擁有一毫升的南海？」的提問出發，以參與式藝術的形式與觀眾一同探討海洋與地緣政治以及財產與國家的關係。論壇邀請到兩位藝術家，以及與作品核心議題相關的專家學者，包含：對等網路研究者、南島文化研究者、後殖民與性別研究者、南海地緣政治專家。籌辦論壇本身，也是推動作品演進的另一種創作方法。"
 gallery:
+  - image: ../../assets/works/forkonomy-panel.jpg
+    en: "Panel discussion on *Forkonomy()*."
+    zh: "《岔經濟（）》座談現場。"
   - image: ../../assets/works/forkonomy-poster.jpg
     en: "Poster."
     zh: "海報。"

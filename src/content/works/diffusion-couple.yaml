@@ -6,10 +6,10 @@ time: "15:00–16:30"
 image: ../../assets/works/diffusion-coupling.jpg
 poster: false
 en:
-  title: "“Diffusion Couple”: From Cross-disciplinary Incubation to Curatorial Practice"
+  title: "*Diffusion Couple*: From Cross-disciplinary Incubation to Curatorial Practice"
   by: "Ya-Ling Huang, Chen-An Lee, Yi-Li Liu"
   body:
-    - "This talk looked at “Diffusion Couple,” an exhibition held at the Kaohsiung Museum of Fine Arts in 2023. It grew out of a national programme that supported nine teams working across art and technology for two years."
+    - "This talk looked at *Diffusion Couple*, an exhibition held at the Kaohsiung Museum of Fine Arts in 2023. It grew out of a national programme that supported nine teams working across art and technology for two years."
     - "Curator Ya-Ling Huang described how research from different fields was brought into one exhibition. Artist Chen-An Lee spoke about a project on the natural and the artificial, and Yi-Li Liu about one that pairs dancers with a robotic arm."
 zh:
   title: "科技藝術跨域專案與「擴散耦」：從跨領域培力到策展實踐"
@@ -25,5 +25,5 @@ gallery:
     en: "A presentation during the talk."
     zh: "講座現場。"
   - image: ../../assets/works/convergence-poster.jpg
-    en: "Poster of the exhibition “Convergence.”"
-    zh: "《匯聚》國際交流展海報。"
+    en: "Poster of the exhibition *Convergence*."
+    zh: "「匯聚」國際交流展海報。"

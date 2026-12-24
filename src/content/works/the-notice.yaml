@@ -9,14 +9,17 @@ poster: true
 en:
   title: "The Notice"
   body:
-    - "“The Notice” was first shown in Design for Taipei 2021 and returned to the public at Sonic Sensory Lab in 2024."
-    - "This site-specific sound installation was created using Wang Wen-Hsing’s novel Family Catastrophe as the prologue and the workshop co-creation as the body. The visual and acoustic elements are transformed into puzzles, piecing together a cross-section of times as the audience travels through the corridor. The ambient recordings, neighborhood images, and personal experiences of “lost” things collected by the workshop participants are like unconscious fragments of everyday life intertwined with the frequently published notice on old newspapers, embodying the poetic repetition and rhythm of the narrative."
+    - "*The Notice* was first shown in Design for Taipei 2021 and returned to the public at Sonic Sensory Lab in 2024."
+    - "This site-specific sound installation was created using Wang Wen-Hsing’s novel *Family Catastrophe* as the prologue and the workshop co-creation as the body. The visual and acoustic elements are transformed into puzzles, piecing together a cross-section of times as the audience travels through the corridor. The ambient recordings, neighborhood images, and personal experiences of “lost” things collected by the workshop participants are like unconscious fragments of everyday life intertwined with the frequently published notice on old newspapers, embodying the poetic repetition and rhythm of the narrative."
 zh:
   title: "啟事"
   body:
-    - "《啟事｜The Notice》為2021年由設計臺北主辦的「臺北街角遇見設計｜厚臺北」展出作品，2024 年移至聲化感官實驗室再次展出。"
+    - "《啟事》為 2021 年由設計臺北主辦的「臺北街角遇見設計｜厚臺北」展出作品，2024 年移至聲化感官實驗室再次展出。"
     - "作品以昔居紀州庵的作家王文興的小說《家變》為楔子，並以街角共創工作坊成果為骨幹，創作出這件現地製作、如一片片拼圖的聲音裝置，讓觀眾在穿越長廊時拼湊出一個時代的截面。而工作坊參與者所搜集的環境錄音、街坊影像與「遺失」某一事物的個人經驗，則像是日常不經意的碎片，與舊報紙上頻繁刊登的啟事交織，體現了小說中如詩歌般的重複句與雙線交錯倒敘節奏。"
 gallery:
+  - image: ../../assets/works/notice-screen.jpg
+    en: "*The Notice* at Sonic Sensory Lab."
+    zh: "《啟事》在聲化感官實驗室的展出現場。"
   - image: ../../assets/works/the-notice-poster.jpg
     en: "Poster."
     zh: "海報。"

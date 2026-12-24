@@ -1,20 +1,27 @@
-tags: [residency, workshop]
+tags: [workshop]
 start: "2023-07-12"
 date: "2023.7.12–8.6"
 place: { en: "CHU Resort, Hualien; Fablab Taipei", zh: "花蓮丘丘森旅、台北自造實驗室" }
-image: ../../assets/works/modular-aeolian-harp-workshop.jpg
+image: ../../assets/works/harp-hualien.jpg
 poster: false
+partOf: scale-signal-spectrum
 en:
   title: "Modular Aeolian Harp Workshop"
   body:
     - "The Aeolian harp, named after the Greek wind god Aeolus, is an instrument that produces sound as the wind blows across its strings. Its sound, influenced by factors like device design, string type, wind characteristics, and resonating materials, varies and creates fluctuating harmonies without human intervention."
-    - "In collaboration with artist Chucho Ocampo, we conducted workshops at Fablab Taipei and Chu Resort in Hualien, guiding participants to create modular Aeolian harps from accessible materials. Participants sensed wind direction and changes in the environment through sound, and explored responsive installations using these self-made instruments."
+    - "In collaboration with artist **Chucho Ocampo**, we conducted workshops at Fablab Taipei and CHU Resort in Hualien, guiding participants to create modular Aeolian harps from accessible materials. Participants sensed wind direction and changes in the environment through sound, and explored responsive installations using these self-made instruments."
 zh:
   title: "模組風弦琴工作坊"
   body:
-    - "風弦琴（Aeolian harp）是種隨風演奏的樂器，以古希臘風神Aeolus命名，當風吹過琴弦便會產生聲音。此樂器的聲音質地取決於許多因素，包括裝置規格和琴弦類型、風的特性及共鳴體材料等。其聲音不似風鈴敲擊聲；而是隨風影響諧波頻率的漸強漸弱。由於風弦琴在沒有人為干預的情況下演奏，它們產生的聲音是機遇音樂的一例。"
-    - "我們與藝術家 Chucho Ocampo 於Fablab Taipei 台北自造實驗室，以及花蓮丘丘森旅 Chu Resort，攜手帶領參與者以隨手可得的材料製作模組化風弦琴，藉由雙耳感知風向、觀察周遭變化，去感受環境中的氣流，一起開發以自製樂器及身體去回應環境變化的原型裝置。"
+    - "風弦琴（Aeolian harp）是種隨風演奏的樂器，以古希臘風神 Aeolus 命名，當風吹過琴弦便會產生聲音。此樂器的聲音質地取決於許多因素，包括裝置規格和琴弦類型、風的特性及共鳴體材料等。其聲音不似風鈴敲擊聲；而是隨風影響諧波頻率的漸強漸弱。由於風弦琴在沒有人為干預的情況下演奏，它們產生的聲音是機遇音樂的一例。"
+    - "我們與藝術家 **Chucho Ocampo** 於 Fablab Taipei 台北自造實驗室，以及花蓮丘丘森旅 CHU Resort，攜手帶領參與者以隨手可得的材料製作模組化風弦琴，藉由雙耳感知風向、觀察周遭變化，去感受環境中的氣流，一起開發以自製樂器及身體去回應環境變化的原型裝置。"
 gallery:
+  - image: ../../assets/works/harp-taipei.jpg
+    en: "Strings and laser-cut parts at Fablab Taipei."
+    zh: "台北自造實驗室的琴弦與雷射切割零件。"
+  - image: ../../assets/works/modular-aeolian-harp-workshop.jpg
+    en: "Workshop at CHU Resort in Hualien."
+    zh: "花蓮丘丘森旅工作坊現場。"
   - image: ../../assets/works/modular-aeolian-harp-workshop-poster.jpg
     en: "Poster."
     zh: "海報。"

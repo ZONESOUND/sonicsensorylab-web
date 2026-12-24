@@ -19,6 +19,8 @@ const works = defineCollection({
   schema: ({ image }) => z.object({
     tags: z.array(z.enum(tags)).min(1),
     start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
+    period: z.string().optional(), // overall project period if date refers to its exhibition
+    exhibition: z.object(caption).strict().optional(),
     date: z.string(), // shown on the page
     place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
     time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
@@ -30,7 +32,7 @@ const works = defineCollection({
     instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
     en: text,
     zh: text,
-    video: z.object({ file, poster: image(), ...caption }).strict().optional(),
+    clips: z.array(z.object({ file, poster: image(), ...caption }).strict()).default([]),
     film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
     pdf: z.object({ file, ...caption }).strict().optional(),
     gallery: z.array(z.object({ image: image(), ...caption }).strict()).default([]),
