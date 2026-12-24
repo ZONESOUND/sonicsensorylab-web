@@ -9,6 +9,10 @@ export default defineConfig({
   base,
   trailingSlash: 'always',
   redirects: {
+    '/works': `${prefix}/#all`,
+    '/zh/works': `${prefix}/zh/#all`,
+    '/contact': `${prefix}/about/`,
+    '/zh/contact': `${prefix}/zh/about/`,
     '/works/interfaces-of-the-invisible': `${prefix}/works/scale-signal-spectrum/`,
     '/zh/works/interfaces-of-the-invisible': `${prefix}/zh/works/scale-signal-spectrum/`,
   },
