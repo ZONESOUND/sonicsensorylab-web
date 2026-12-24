@@ -23,6 +23,8 @@ const works = defineCollection({
     place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
     time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
     image: image(),
+    cardImage: image().optional(), // keep the original hero on the work page
+    cardFocusY: z.number().min(0).max(100).optional(), // vertical object position (%)
     poster: z.boolean(), // on the home page, posters are shown whole and photos are cropped to 4:3
     mat: z.string().regex(/^#[0-9a-f]{6}$/).optional(), // a poster's own edge colour, shown either side of it
     partOf: reference('works').optional(), // the larger project; that page lists this work in return

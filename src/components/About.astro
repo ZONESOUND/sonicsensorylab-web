@@ -1,10 +1,15 @@
 ---
 import { Image } from 'astro:assets';
-import cover from '../assets/undertone.jpg';
+import undertone from '../assets/undertone.jpg';
+import rhythm from '../assets/rhythmic-entanglements.jpg';
 import Base from '../layouts/Base.astro';
 import { ui, url, contact, type Lang } from '../i18n';
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
+const publications = [
+  { cover: rhythm, title: lang === 'zh' ? '節奏繞纏' : 'Rhythmic Entanglements', year: 2026, file: 'rhythmic-entanglements.pdf' },
+  { cover: undertone, title: 'UNDERTONE Vol.1', year: 2024, file: 'undertone-vol1.pdf' },
+];
 ---
 <Base lang={lang} path="about/" title={t.about} description={t.intro} current="about">
   <div class="cols">
@@ -16,11 +21,22 @@ const t = ui[lang];
       <a href={contact.instagram}>Instagram</a><br />
       {t.runBy} <a class="link" href={contact.site}>{t.company}</a>
     </p>
-    <div class="body"><p>{t.intro}</p>{t.aboutBody.map((p) => <p>{p}</p>)}</div>
+    <div class="body">
+      <p>{t.intro}</p>
+      {t.aboutBody.map((p) => <p>{p}</p>)}
+      <p>{t.exchange.map((part) => typeof part === 'string' ? part :
+        <a class="link" href={url(lang, `works/${part.slug}/`)}>{part.title}</a>
+      )}</p>
+    </div>
   </div>
-  <h2>{t.publication}</h2>
-  <a class="publication" href={`${url('en')}undertone-vol1.pdf`}>
-    <Image src={cover} alt="" widths={[260, 520]} sizes="260px" />
-    <span>UNDERTONE Vol.1<br /><span class="date">2024, PDF</span></span>
-  </a>
+  <section class="publications" aria-labelledby="publications">
+    <h2 id="publications">{t.publication}</h2>
+    {publications.map(({ cover, title, year, file }) => (
+      <a class="publication" href={url('en', file)} type="application/pdf">
+        <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 700px) 42vw, 260px" />
+        <span>{title}</span>
+        <span class="date">{year} · <span class="link">PDF <span aria-hidden="true">↗</span></span></span>
+      </a>
+    ))}
+  </section>
 </Base>

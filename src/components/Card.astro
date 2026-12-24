@@ -5,13 +5,13 @@ import { filterOf } from '../tags';
 import { ui, url, type Lang } from '../i18n';
 interface Props { work: CollectionEntry<'works'>; lang: Lang; eager?: boolean }
 const { work, lang, eager = false } = Astro.props;
-const { image, poster, mat, date, tags } = work.data;
+const { image, cardImage, cardFocusY, poster, mat, date, tags } = work.data;
 const text = work.data[lang];
-const sizes = '(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 420px';
+const sizes = '(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 420px';
 ---
 <a class="card" data-tags={tags.map(filterOf).join(' ')} href={url(lang, `works/${work.id}/`)}>
   <span class:list={['pic', { poster }]} style={mat && `background:${mat}`}>
-    <Image src={image} alt="" widths={[420, 720, 1000]} sizes={sizes} loading={eager ? 'eager' : 'lazy'} />
+    <Image src={cardImage ?? image} style={cardFocusY == null ? undefined : `object-position: 50% ${cardFocusY}%`} alt="" widths={[420, 720, 1000]} sizes={sizes} loading={eager ? 'eager' : 'lazy'} />
     <span class="squares" aria-hidden="true">{[...new Set(tags.map(filterOf))].map((f) => <i class={`sq ${f}`}></i>)}</span>
     <span class="over" aria-hidden="true"><span>{text.body[0]}</span></span>
   </span>

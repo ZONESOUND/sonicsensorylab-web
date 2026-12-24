@@ -127,9 +127,12 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .gallery figure { break-inside: avoid; margin: 0 0 32px; }
 .gallery img { display: block; width: 100%; height: auto; }
 .gallery figcaption, .wide figcaption { margin-top: 10px; font-size: 14px; line-height: 1.6; color: var(--soft); }
-.publication { display: inline-flex; align-items: flex-end; gap: 24px; }
-.publication img { display: block; width: 260px; height: auto; }
-.publication:hover { text-decoration: underline; text-underline-offset: 6px; }
+.publications { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); border-top: 1px solid #aaa; padding-top: 28px; }
+.publications h2 { margin: 0; }
+.publication { display: flex; flex-direction: column; line-height: 1.4; max-width: 260px; }
+.publication img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.414; object-fit: contain; object-position: bottom left; margin-bottom: 14px; }
+.publication .date { margin-top: auto; padding-top: 6px; }
+.publication:hover .link, .body .link:hover { text-decoration-thickness: 2px; }
 .cap { display: flex; justify-content: space-between; gap: 18px; margin-top: 12px; line-height: 1.4; }
 .date { flex: none; padding-top: 2px; font-size: 14px; color: var(--soft); }
 
@@ -199,7 +202,9 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
   .wall { grid-template-columns: 1fr; gap: 32px; }
   .gallery { columns: 1; }
   .wide iframe { display: none; } /* phones show only page one of an embedded PDF; the link opens it all */
-  .publication img { width: 150px; }
+  .publications { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding-top: 18px; }
+  .publications h2 { grid-column: 1 / -1; }
+  .publication { font-size: clamp(13px, 3.75vw, 16px); overflow-wrap: anywhere; }
   .cols, .cols.side { grid-template-columns: 1fr; gap: 18px; }
   .side .hero { grid-row: auto; margin-bottom: 6px; }
 }

@@ -3,7 +3,9 @@ start: "2024-07-19"
 date: "2024.7.19–8.11"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/interwoven-networks.jpg
-poster: false
+cardImage: ../../assets/works/interwoven-networks-poster.jpg
+poster: true
+mat: "#1c1c20"
 instagram: C9PNVaCSkKw
 en:
   title: "Interwoven Networks"
