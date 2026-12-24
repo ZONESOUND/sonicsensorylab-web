@@ -38,14 +38,14 @@ clips:
     poster: ../../assets/works/culture-loop-sound.jpg
     en: "Sound design study. As the gap between the forecast and the simulated pH widens, a sentence breaks into overlapping fragments. The diagram tracks each fragment across four speakers. The study uses synthesized Korean speech."
     zh: "聲音設計示意。模擬的 pH 值與預測值相差越大，語句就被切得越碎，片段彼此重疊。圖中標出各片段在哪一支喇叭播放。示意使用韓語合成語音。"
-  - file: culture-loop-sequence.mp4
-    poster: ../../assets/works/culture-loop-sequence.jpg
-    en: "Dicy2 rearranges fragments of synthesized Korean speech according to their final pitch. The blue line traces the order in which they play."
-    zh: "每個點代表一段韓語合成語音。Dicy2 依片段結尾的音高重新排序，藍線標出播放順序。"
   - file: culture-loop-model.mp4
     poster: ../../assets/works/culture-loop-model.jpg
     en: "Installation footage with simulated fermentation data. The overlay shows how the model relates changes in sound to the height of the suspended work."
     zh: "展場實拍疊上模擬的發酵數據，對照聲音變化與裝置的升降。"
+    beside:
+      image: ../../assets/works/culture-loop-1.jpg
+      en: "Orange liquid and probes in the cultivation vessel, above the data display."
+      zh: "裝置內部的橙色培養液、探頭與下方的資料螢幕。"
 pdf:
   file: "culture-loop-booklet.pdf"
   en: "Hsu rae and Po-Hao Chi wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
@@ -57,12 +57,6 @@ gallery:
   - image: ../../assets/works/culture-loop-facade.jpg
     en: "*Culture Loop* on the media façade of G.MAP, Gwangju."
     zh: "《培養迴路》在光州 G.MAP 外牆播放。"
-  - image: ../../assets/works/culture-loop-mount.jpg
-    en: "Fitting the outer layers of the installation."
-    zh: "布展時安裝作品外層。"
-  - image: ../../assets/works/culture-loop-1.jpg
-    en: "Orange liquid and probes in the cultivation vessel, above the data display."
-    zh: "裝置內部的橙色培養液、探頭與下方的資料螢幕。"
   - image: ../../assets/works/culture-loop-2.jpg
     en: "A view from directly beneath the installation, looking into its illuminated centre."
     zh: "從正下方仰望裝置中央與向外展開的外層。"

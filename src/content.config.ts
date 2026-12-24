@@ -32,7 +32,10 @@ const works = defineCollection({
     instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
     en: text,
     zh: text,
-    clips: z.array(z.object({ file, poster: image(), ...caption }).strict()).default([]),
+    clips: z.array(z.object({
+      file, poster: image(), ...caption,
+      beside: z.object({ image: image(), ...caption }).strict().optional(),
+    }).strict()).default([]),
     film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
     pdf: z.object({ file, ...caption }).strict().optional(),
     gallery: z.array(z.object({ image: image(), ...caption }).strict()).default([]),

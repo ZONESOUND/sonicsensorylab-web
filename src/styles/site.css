@@ -136,7 +136,13 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .details dd { margin: 0 0 .85em; color: var(--ink); }
 .clips { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 36px var(--gap); max-width: min(100%, max(680px, 88svh)); margin: 0 auto 60px; }
 .clips figure { margin: 0; }
-.clips .landscape { grid-column: 1 / -1; }
+.clips .landscape, .clips .paired { grid-column: 1 / -1; }
+.clip.paired {
+  display: grid;
+  grid-template-columns: minmax(0, var(--photo-ratio)) minmax(0, var(--video-ratio));
+  gap: clamp(12px, 3vw, var(--gap));
+}
+.clip.paired img { display: block; width: 100%; height: auto; }
 .gallery { margin-bottom: 60px; }
 .photo-row { display: flex; gap: var(--gap); margin: 0 auto 36px; max-width: min(100%, calc(max(64svh, 520px) * var(--ratio) + var(--gap))); }
 .photo-row:has(> :only-child) { max-width: min(100%, 760px, calc(max(74svh, 500px) * var(--ratio))); }
@@ -214,6 +220,7 @@ article:lang(zh-Hant) .body { max-width: 38em; line-height: 1.95; }
   .wall { grid-template-columns: 1fr; gap: 32px; }
   .gallery .photo-row, .clips { display: block; max-width: none; margin: 0; }
   .gallery figure, .clips figure { margin: 0 auto 28px; }
+  .clip.paired figure { width: 100%; }
   .booklet { margin-top: 0; }
   .wide iframe { display: none; } /* phones show only page one of an embedded PDF; the link opens it all */
   .cols, .cols.side { grid-template-columns: 1fr; gap: 18px; }

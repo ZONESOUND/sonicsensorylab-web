@@ -71,11 +71,20 @@ const event = place && JSON.stringify({
       </div>
     </div>
     {videos.length > 0 && <div class="clips">
-      {videos.map(v => <figure class:list={['wide', { landscape: v.poster.width >= v.poster.height }]}>
-        <video controls playsinline preload="none" poster={v.still.src} src={file(v.file)}
-          aria-label={plain(v[lang])} style={`aspect-ratio: ${v.poster.width} / ${v.poster.height}`}></video>
-        <figcaption><Inline text={v[lang]} /></figcaption>
-      </figure>)}
+      {videos.map(v => (
+        <div class:list={['clip', { landscape: v.poster.width >= v.poster.height, paired: v.beside }]}
+          style={v.beside && `--photo-ratio: ${v.beside.image.width / v.beside.image.height}fr; --video-ratio: ${v.poster.width / v.poster.height}fr`}>
+          {v.beside && <figure class="wide">
+            <Image src={v.beside.image} alt="" widths={[420, 720, 1080, 1500]} sizes="(max-width: 700px) 54vw, 560px" />
+            <figcaption><Inline text={v.beside[lang]} /></figcaption>
+          </figure>}
+          <figure class="wide">
+            <video controls playsinline preload="none" poster={v.still.src} src={file(v.file)}
+              aria-label={plain(v[lang])} style={`aspect-ratio: ${v.poster.width} / ${v.poster.height}`}></video>
+            <figcaption><Inline text={v[lang]} /></figcaption>
+          </figure>
+        </div>
+      ))}
     </div>}
     {rows.length > 0 && <div class="gallery">{rows.map(row => (
       <div class="photo-row" style={`--ratio: ${row.reduce((n, g) => n + g.image.width / g.image.height, 0)}`}>
