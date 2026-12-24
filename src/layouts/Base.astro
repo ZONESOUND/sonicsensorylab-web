@@ -32,6 +32,20 @@ const full = title ? `${title} | ${t.name}` : t.name;
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body class:list={{ home }}>
+    {home ? (
+      <button type="button" class="fx-control" hidden data-next={t.nextEffect} data-up={t.topEffect}>
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path class="cycle" d="M4 11a8 8 0 0 1 14.6-3.5L20 10m-5-1 5 1 1-5 M20 13a8 8 0 0 1-14.6 3.5L4 14m5 1-5-1-1 5" />
+          <path class="up" d="M12 20V4m-7 7 7-7 7 7" />
+        </svg>
+      </button>
+    ) : (
+      <a class="fx-control" href={url(lang)} aria-label={t.home} title={t.home} hidden>
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M3 11 12 3l9 8m-16-1v10h5v-6h4v6h5V10" />
+        </svg>
+      </a>
+    )}
     <header class="wrap site-header">
       {!home && <a class="brand" href={url(lang)}>{t.name}</a>}
       <nav>

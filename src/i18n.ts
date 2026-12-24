@@ -5,6 +5,7 @@ export type Lang = 'en' | 'zh';
 export const ui = {
   en: {
     htmlLang: 'en', name: 'Sonic Sensory Lab', work: 'Work', about: 'About', other: '中文', otherLang: 'zh-Hant',
+    nextEffect: 'Next effect', topEffect: 'Back to top and switch effect', home: 'Back to home',
     all: 'All', filter: 'Categories', publication: 'Publication',
     tags: { project: 'Project', residency: 'Residency', exhibition: 'Exhibition', workshop: 'Workshop', talk: 'Talk' },
     filters: { project: 'Projects', residency: 'Residencies', exhibition: 'Exhibitions', event: 'Events' },
@@ -18,6 +19,7 @@ export const ui = {
   },
   zh: {
     htmlLang: 'zh-Hant', name: '聲化感官實驗室', work: '作品與活動', about: '關於', other: 'English', otherLang: 'en',
+    nextEffect: '切換特效', topEffect: '回到頂端並切換特效', home: '回首頁',
     all: '全部', filter: '分類', publication: '出版',
     tags: { project: '計畫', residency: '駐村交流', exhibition: '展覽', workshop: '工作坊', talk: '對談' },
     filters: { project: '計畫', residency: '駐村交流', exhibition: '展覽', event: '活動' },

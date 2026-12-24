@@ -133,9 +133,12 @@ void main(){
   const rest = modes.map((_, i) => i).filter((k) => k !== before), pick = rest[Math.floor(Math.random() * rest.length)];
   // Share a particular effect without changing how the regular homepage rotates.
   const requested = modes.indexOf(new URLSearchParams(location.search).get('fx'));
-  const kind = requested >= 0 ? requested : (!top && modes[before] ? before : pick);
-  try { localStorage.setItem('fx', kind); } catch {}
-  cv.dataset.kind = kind;
+  let kind = requested >= 0 ? requested : (!top && modes[before] ? before : pick);
+  const remember = () => {
+    try { localStorage.setItem('fx', kind); } catch {}
+    cv.dataset.kind = kind;
+  };
+  remember();
   // Two counterposed bundles of open curves. Only the narrow strokes are shaded.
   const makeTraces = () => {
     const lines = program(`
@@ -216,7 +219,10 @@ void main(){
       gl.bindBuffer(gl.ARRAY_BUFFER, screen); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
     };
   };
-  const traces = kind === 1 && makeTraces();
+  // Compile the extra pass only on the first visit to Whitney, and reuse it.
+  let whitney;
+  const activeTraces = () => kind === 1 && (whitney ??= makeTraces());
+  let traces = activeTraces();
   let traceTime = 0;
   const type = () => {
     if (!top) return;                 // set the name as large as the free area allows
@@ -296,7 +302,9 @@ void main(){
     near = Math.max(.58, near);
     if (still.matches) { touch = false; near = 0; draw(); }
   };
+  const control = document.querySelector('.fx-control');
   const track = (e) => {
+    if (control.contains(e.target)) return;
     if (e.touches.length !== 1) return release();
     const start = e.type === 'touchstart';
     if (!start && !held) return;
@@ -328,5 +336,33 @@ void main(){
   new ResizeObserver(size).observe(cv);
   run();
   still.addEventListener('change', run);
+
+  // One control follows the reader. Scrolling alone never changes the effect.
+  const positionControl = () => {
+    const away = scrollY > 72;
+    if (!top) { control.hidden = scrollY <= 144; return; }
+    if (control.classList.contains('away') === away && !control.hidden) return;
+    control.hidden = false;
+    control.classList.toggle('away', away);
+    control.title = away ? control.dataset.up : control.dataset.next;
+    control.setAttribute('aria-label', control.title);
+  };
+  positionControl();
+  addEventListener('scroll', positionControl, { passive: true });
+  if (top) control.addEventListener('click', () => {
+    kind = (kind + 1) % modes.length;
+    traces = activeTraces();
+    touch = held = hover = false;
+    near = 0;
+    remember();
+    // Keep shared effect links accurate and preserve the selected category.
+    const url = new URL(location.href);
+    if (url.searchParams.has('fx') && url.protocol !== 'file:') {
+      url.searchParams.set('fx', modes[kind]);
+      history.replaceState(history.state, '', url);
+    }
+    window.scrollTo({ top: 0, behavior: still.matches ? 'instant' : 'smooth' });
+    draw();
+  });
 })();
 </script>
