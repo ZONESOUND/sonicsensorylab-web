@@ -1,22 +1,24 @@
-tags: [residency, exhibition]
+tags: [project, residency, exhibition]
 start: "2023-08-12"
 date: "2023.8.12–8.28"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
-image: ../../assets/works/scale-signal-spectrum.jpg
+image: ../../assets/works/scale-3.jpg
 poster: false
 en:
   title: "Scale, Signal, Spectrum"
   body:
-    - "Scale, Signal, Spectrum is a collaboration between dériveLAB in Mexico and Zone Sound Creative in Taiwan. Mexican artist Chucho Ocampo visited Taiwan from July to August 2023, where he collaborated with Taiwanese artist Po-Hao Chi to explore atmospheric phenomena in Taiwan. Together, they created innovative walking interfaces, such as aeolian harps and kites, designed to sonify and respond to different environmental and weather conditions. These interfaces convert air fluctuations into radio signals, allowing participants to interact with a modular system that amplifies and records the wind’s subtle rhythms and flow patterns."
-    - "The project involved in-depth field research across Taiwan, from Taipei to Hualien. The team conducted kite-flying experiments and workshops to explore how natural forces influence sensory perceptions and stimulate new reflections on the environment. In addition to presenting a work-in-progress at Sonic Sensory Lab, the project was featured at the 2023 Taiwan STS Annual Meeting, Rescaling the World."
-    - "With a background in art and architecture, Ocampo co-founded dériveLAB and BEMA in Mexico. During the residency the team also hosted a series of public workshops on making aeolian harps and sensory walks, where participants could observe subtle environmental changes and consider the connection between humans and nature."
+    - "In July and August 2023, Mexican artist Chucho Ocampo joined Taiwanese artist Po-Hao Chi in Taiwan for Scale, Signal, Spectrum. They carried aeolian harps through the streets of Taipei and flew kites in Hualien to listen to how the wind changed from one place to another."
+    - "The project grew out of Interfaces of the Invisible, a collaboration between Zone Sound Creative and Mexico’s dériveLAB in Querétaro. In Taiwan, the artists continued their experiments with wind-driven strings, building a modular system that converted fluctuations in airflow into radio signals to amplify and record the sound of the wind."
+    - "Ocampo, a co-founder of dériveLAB and BEMA, has a background in art and architecture. At Treasure Hill Artist Village, he and Chi met with residents and artists to discuss urban renewal and public art. They also tested 3D-printed acoustic structures attached to kites."
+    - "The artists led workshops on building aeolian harps and taking sensory walks. They presented the work in progress at Sonic Sensory Lab and at Rescaling the World, an exhibition at the 2023 Taiwan STS Annual Meeting."
     - "The National Culture and Arts Foundation, UNAM Geosciences Center, Taiwan STS Association, National Taiwan University’s Department of Geography, and Fablab Taipei co-supported this project."
 zh:
   title: "尺度・訊號・光譜"
   body:
-    - "《尺度・訊號・光譜》源自墨西哥 dériveLAB 與融聲創意的長期合作。2023 年 7 至 8 月，墨西哥藝術家 Chucho Ocampo 來台駐留，並與台灣藝術家紀柏豪合作，通過創建風弦琴與風箏等行走界面，來理解台灣的氣象現象，並探索都市形態與氣候模式之間的關聯。這些界面設計用來聲音化及回應不同地點的環境與氣候條件，將氣流擾動轉化為無線電訊號，放大風的聲響，讓參與者能夠透過模組系統與風進行互動，感受並記錄風的流動模式與節奏。"
-    - "創作過程中，團隊從台北至花蓮進行田野調查，並在不同地點進行風箏飛行實驗和工作坊活動，探詢自然力量如何影響我們的感官認知，並引發對環境的再思考。計畫階段成果除了在聲化感官實驗室展出，也參與了 2023 年台灣 STS 年會《重置世界的尺度》展覽。"
-    - "Ocampo 具有藝術與建築的背景，並共同創辦了 dériveLAB 和 BEMA。團隊進駐寶藏巖國際藝術村期間，與當地居民和藝術家進行交流，探討城市更新與公共藝術的可能性，並持續測試與開發創作原型，包括聲學結構 3D 列印，將其安裝在風箏上進行實驗。"
+    - "2023 年 7 至 8 月，墨西哥藝術家 Chucho Ocampo 來臺駐村，與紀柏豪共同展開《尺度・訊號・光譜》。兩人帶著風弦琴走上臺北街頭，到花蓮放風箏，聽風聲如何隨地點改變。"
+    - "計畫的前身是融聲創意與墨西哥 dériveLAB 在克雷塔羅合作的《無形介面》。當時，團隊帶著自製的風弦琴行走，讓沿途的氣流吹動琴弦。這次在臺灣，兩人進一步用模組化裝置將氣流的變化轉為無線電訊號，放大並記錄風聲。"
+    - "Ocampo 具有藝術與建築背景，是 dériveLAB 和 BEMA 的共同創辦人。在寶藏巖國際藝術村駐村期間，兩人與當地居民和藝術家討論都市更新與公共藝術，也將 3D 列印的聲學結構裝上風箏，進行飛行測試。"
+    - "兩人舉辦了風弦琴製作與感官漫步工作坊，並在聲化感官實驗室及 2023 年臺灣科技與社會年會的《重置世界的尺度》展覽中呈現階段成果。"
     - "此計畫由台灣國家文化藝術基金會、UNAM 地球科學中心、台灣 STS 學會、臺大地理系、台北自造實驗室等單位共同支持。"
 gallery:
   - image: ../../assets/works/scale-1.jpg
@@ -25,9 +27,9 @@ gallery:
   - image: ../../assets/works/scale-2.jpg
     en: "Testing kites in Hualien as experimental tools for exploring wind and sound."
     zh: "在花蓮進行風箏測試，作為風力與聲音的實驗性探索工具。"
-  - image: ../../assets/works/scale-3.jpg
-    en: "Using custom-made aeolian harps on the streets of Taipei to explore invisible airflow patterns."
-    zh: "在臺北街頭使用自製風弦琴探索不可見的氣流模式。"
+  - image: ../../assets/works/scale-signal-spectrum.jpg
+    en: "Aeolian harps on display at Sonic Sensory Lab."
+    zh: "聲化感官實驗室展場中的風弦琴。"
   - image: ../../assets/works/scale-4.jpg
     en: "A family-oriented DIY aeolian harp workshop at CHU Resort in Hualien."
     zh: "在花蓮丘丘森旅舉辦面向親子的風弦琴 DIY 工作坊。"
