@@ -3,7 +3,9 @@ start: "2024-09-07"
 date: "2024.9.7–9.15"
 place: { en: "Taiwan Contemporary Culture Lab (C-LAB), Taipei", zh: "臺灣當代文化實驗場 C-LAB" }
 image: ../../assets/works/place-making-music.jpg
-poster: false
+cardImage: ../../assets/works/place-making-music-poster.png
+poster: true
+mat: "#396fb1"
 en:
   title: "Place Making Music"
   by: "Po-Hao Chi, Kaffe Matthews"

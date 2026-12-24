@@ -3,9 +3,9 @@ start: "2024-09-04"
 date: "2024.9.4–9.15"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/the-heart-clock-ticks-soft-and-mild.jpg
-cardImage: ../../assets/works/heart-clock-umbrella.webp
-cardFocusY: 39
-poster: false
+cardImage: ../../assets/works/the-heart-clock-ticks-soft-and-mild-poster.jpg
+poster: true
+mat: "#ffffff"
 instagram: C_fGlgoyPTB
 en:
   title: "the heart clock ticks soft and mild"

@@ -4,7 +4,9 @@ date: "2024.7.28"
 place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
 time: "15:00–17:00"
 image: ../../assets/works/kepes.jpg
-poster: false
+cardImage: ../../assets/works/gyorgy-kepes-screening-poster.webp
+poster: true
+mat: "#120c19"
 en:
   title: "György Kepes. Interthinking Art + Science"
   by: "Márton Orosz, Tamás Szvet"

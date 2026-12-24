@@ -3,7 +3,8 @@ start: "2023-09-08"
 date: "2023.9.8"
 place: { en: "National University of Tainan", zh: "臺南大學榮譽校區" }
 image: ../../assets/works/concrete-music-symbol-perception.jpg
-poster: false
+poster: true
+mat: "#b689aa"
 en:
   title: "Concrete Music & Symbol Perception Practice"
   body:

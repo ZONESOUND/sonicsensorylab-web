@@ -4,7 +4,9 @@ date: "2024.6.9"
 place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
 time: "15:00–16:30"
 image: ../../assets/works/messages.jpg
-poster: false
+cardImage: ../../assets/works/messages-poster.jpg
+poster: true
+mat: "#44698e"
 en:
   title: "“Messages”: Concert Selection and Discussion"
   body:

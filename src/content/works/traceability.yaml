@@ -3,7 +3,9 @@ start: "2023-07-06"
 date: "2023.7.6–8.6"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/traceability.jpg
-poster: false
+cardImage: ../../assets/works/traceability-poster.jpg
+poster: true
+mat: "#e7e8ed"
 en:
   title: "Traceability"
   body:

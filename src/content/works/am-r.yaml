@@ -3,7 +3,9 @@ start: "2025-07-09"
 date: "2025.7.9–7.27"
 place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
 image: ../../assets/works/am-r.jpg
-poster: false
+cardImage: ../../assets/works/am-r-poster.jpg
+poster: true
+mat: "#292426"
 instagram: DL-XoHGSlvN
 en:
   title: "AM:R"
