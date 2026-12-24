@@ -141,6 +141,7 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .photo-row { display: flex; gap: var(--gap); margin: 0 auto 36px; max-width: min(100%, calc(max(64svh, 520px) * var(--ratio) + var(--gap))); }
 .photo-row:has(> :only-child) { max-width: min(100%, 760px, calc(max(74svh, 500px) * var(--ratio))); }
 .gallery figure { flex: var(--share) 1 0px; min-width: 0; margin: 0; }
+.gallery figure:only-child { flex-grow: 1; }
 .gallery img { display: block; width: 100%; height: auto; }
 .gallery figcaption, .wide figcaption { margin-top: 10px; font-size: 14px; line-height: 1.6; color: var(--soft); }
 .publication:hover .link, .body .link:hover { text-decoration-thickness: 2px; }
