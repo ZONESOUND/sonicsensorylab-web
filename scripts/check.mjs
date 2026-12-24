@@ -6,8 +6,11 @@ const pages = globSync('**/*.html', { cwd: dist });
 const errors = pages.length ? [] : ['no pages: build first']; let links = 0;
 for (const p of pages) {
   const html = readFileSync(join(dist, p), 'utf8');
+  if (html.includes('<header ') && !/<style id="site-layout">[\s\S]+?\.site-header[^{]*\{/.test(html)) {
+    errors.push(`${p}: missing inline layout`);
+  }
   for (const [, u] of html.matchAll(/(?:href|src|poster)="([^"#]+)"/g)) {
-    if (/^(https?:|mailto:|data:)/.test(u)) continue;
+    if (/^(https?:|mailto:|tel:|data:)/.test(u)) continue;
     links++;
     let f = decodeURIComponent(u);
     if (!f.startsWith(base + '/')) { errors.push(`${p}: outside base ${u}`); continue; }

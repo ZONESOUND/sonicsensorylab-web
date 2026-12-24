@@ -1,7 +1,8 @@
 ---
 import '@fontsource/sora/400.css';
 import '@fontsource/noto-sans-tc/400.css';
-import '../styles/site.css';
+// Keep page layout in the HTML so cached pages survive a change of asset hashes.
+import layout from '../styles/site.css?inline';
 import Fx from '../components/Fx.astro';
 import { ui, url, contact, type Lang } from '../i18n';
 interface Props { lang: Lang; path?: string; title?: string; description: string; image?: string; current?: 'work' | 'about'; home?: boolean }
@@ -17,6 +18,7 @@ const full = title ? `${title} | ${t.name}` : t.name;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{full}</title>
+    <style is:inline id="site-layout" set:html={layout}></style>
     <meta name="description" content={description} />
     {import.meta.env.BASE_URL !== '/' && <meta name="robots" content="noindex" />}
     <link rel="icon" href={`${url('en')}favicon.svg`} type="image/svg+xml" />
@@ -31,7 +33,7 @@ const full = title ? `${title} | ${t.name}` : t.name;
     {image && <meta property="og:image" content={abs(image)} />}
     <meta name="twitter:card" content="summary_large_image" />
   </head>
-  <body class:list={{ home }}>
+  <body class:list={{ home, 'about-page': current === 'about' }}>
     {home ? (
       <button type="button" class="fx-control" hidden data-next={t.nextEffect} data-up={t.topEffect}>
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
@@ -55,10 +57,10 @@ const full = title ? `${title} | ${t.name}` : t.name;
       </nav>
     </header>
     <main class="wrap"><slot /></main>
-    <footer class="wrap site-footer">
+    {current !== 'about' && <footer class="wrap site-footer">
       <span>{t.name}<br />{t.runBy} <a class="link" href={contact.site}>{t.company}</a></span>
       <span><a href={contact.instagram}>Instagram</a><br /><a href={`mailto:${contact.email}`}>{contact.email}</a></span>
-    </footer>
+    </footer>}
     <Fx lang={lang} />
   </body>
 </html>

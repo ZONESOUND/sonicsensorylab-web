@@ -12,28 +12,37 @@ const publications = [
 ];
 ---
 <Base lang={lang} path="about/" title={t.about} description={t.intro} current="about">
-  <div class="cols">
-    <h1>{t.about}</h1>
-    <p class="meta">
-      {t.founded}<br />
-      <a href={`mailto:${contact.email}`}>{contact.email}</a><br />
-      {contact.phone}<br />
-      <a href={contact.instagram}>Instagram</a><br />
-      {t.runBy} <a class="link" href={contact.site}>{t.company}</a>
-    </p>
+  <div class="about-grid">
+    <div class="about-info">
+      <h1>{t.about}</h1>
+      <p class="meta">
+        {t.founded}<br />
+        {t.runBy} <a class="link" href={contact.site}>{t.company}</a>
+      </p>
+      <p class="meta">
+        <a href={`mailto:${contact.email}`}>{contact.email}</a><br />
+        <a href={`tel:${contact.phone.replaceAll(' ', '')}`}>{contact.phone}</a><br />
+        <a href={contact.instagram}>Instagram</a>
+      </p>
+    </div>
     <div class="body">
-      <p>{t.intro}</p>
-      {t.aboutBody.map((p) => <p>{p}</p>)}
-      <p>{t.exchange.map((part) => typeof part === 'string' ? part :
-        <a class="link" href={url(lang, `works/${part.slug}/`)}>{part.title}</a>
-      )}</p>
+      <div>
+        <p>{t.intro}</p>
+        <p>{t.aboutBody[0]}</p>
+      </div>
+      <div>
+        {t.aboutBody.slice(1).map((p) => <p>{p}</p>)}
+        <p>{t.exchange.map((part) => typeof part === 'string' ? part :
+          <a class="link" href={url(lang, `works/${part.slug}/`)}>{part.title}</a>
+        )}</p>
+      </div>
     </div>
   </div>
   <section class="publications" aria-labelledby="publications">
     <h2 id="publications">{t.publication}</h2>
     {publications.map(({ cover, title, year, file }) => (
       <a class="publication" href={url('en', file)} type="application/pdf">
-        <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 700px) 42vw, 260px" />
+        <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 760px) 46vw, 160px" />
         <span>{title}</span>
         <span class="date">{year} · <span class="link">PDF <span aria-hidden="true">↗</span></span></span>
       </a>
