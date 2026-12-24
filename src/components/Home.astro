@@ -7,7 +7,7 @@ const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const all = await works();
 ---
-<Base lang={lang} description={t.intro} image={all[0].data.image.src} current="work" home>
+<Base lang={lang} description={t.lead} image={all[0].data.image.src} current="work" home>
   <div class="top">
     <p class="intro">{t.lead}</p>
     <h1 class="big">{t.name}</h1>
