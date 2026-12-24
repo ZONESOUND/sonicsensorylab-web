@@ -38,7 +38,15 @@ const works = defineCollection({
     }).strict()).default([]),
     film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
     pdf: z.object({ file, ...caption }).strict().optional(),
-    gallery: z.array(z.object({ image: image(), ...caption }).strict()).default([]),
+    gallery: z.array(z.object({
+      image: image(), ...caption,
+      wide: z.boolean().optional(),
+      // Visible rect in percentages of the source, measured from top left.
+      frame: z.object({
+        x: z.number().nonnegative(), y: z.number().nonnegative(),
+        width: z.number().positive(), height: z.number().positive(),
+      }).strict().refine(r => r.x + r.width <= 100 && r.y + r.height <= 100).optional(),
+    }).strict()).default([]),
   }).strict(),
 });
 
