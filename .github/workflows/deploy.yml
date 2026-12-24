@@ -1,4 +1,4 @@
-# Test address: https://zonesound.github.io/sonicsensorylab-web/
+# https://sonicsensorylab.art/
 name: Deploy
 on:
   push:
@@ -18,8 +18,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     env:
-      BASE_PATH: /sonicsensorylab-web
-      SITE_URL: https://zonesound.github.io
+      BASE_PATH: /
+      SITE_URL: https://sonicsensorylab.art
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
