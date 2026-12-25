@@ -19,8 +19,9 @@ const videos = await Promise.all(clips.map(async clip => ({
 })));
 // Size each frame from its original image. Only explicitly framed photos are cropped.
 type Photo = (typeof gallery)[number];
-const ratio = ({ image, frame }: Photo) =>
-  (image.width / image.height) * (frame ? frame.width / frame.height : 1);
+const ratio = ({ image, frame, sequence }: Photo) => sequence
+  ? [image, ...sequence].reduce((sum, still) => sum + still.width / still.height, 0)
+  : (image.width / image.height) * (frame ? frame.width / frame.height : 1);
 const rows: Photo[][] = [];
 function addRows(group: Photo[]) {
   while (group.length) rows.push(group.splice(0, group.length === 3 ? 3 : 2));
@@ -103,7 +104,13 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
     {rows.length > 0 && <div class="gallery">{rows.map(row => (
       <div class:list={['photo-row', { panorama: row[0].wide }]} style={`--ratio: ${row.reduce((n, g) => n + ratio(g), 0)}`}>
         {row.map(g => <figure style={`--share: ${ratio(g)}`}>
-          {g.frame ? (
+          {g.sequence ? (
+            <div class="still-sequence">
+              {[g.image, ...g.sequence].map(still => (
+                <Image src={still} alt="" quality={93} style={`flex: ${still.width / still.height} 1 0px`} />
+              ))}
+            </div>
+          ) : g.frame ? (
             <div class="photo-frame">
               <Image src={g.image} alt="" widths={[...[640, 1000, 1600].filter(w => w < g.image.width), Math.min(2200, g.image.width)]}
                 sizes={g.wide ? '(max-width: 1400px) 165vw, 2100px' : '(max-width: 700px) 100vw, 600px'}

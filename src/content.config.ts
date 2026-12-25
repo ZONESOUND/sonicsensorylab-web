@@ -46,6 +46,7 @@ const works = defineCollection({
     gallery: z.array(z.object({
       image: image(), ...caption,
       wide: z.boolean().optional(),
+      sequence: z.array(image()).min(1).optional(), // extra stills sharing one caption
       // Visible rect in percentages of the source, measured from top left.
       frame: z.object({
         x: z.number().nonnegative(), y: z.number().nonnegative(),

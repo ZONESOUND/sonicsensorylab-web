@@ -158,6 +158,8 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .photo-frame { overflow: hidden; aspect-ratio: var(--share); }
 .gallery .photo-frame img { max-width: none; }
 .gallery img { display: block; width: 100%; height: auto; }
+.still-sequence { display: flex; }
+.gallery .still-sequence img { min-width: 0; width: auto; }
 .gallery figcaption, .wide figcaption { margin-top: 10px; font-size: 14px; line-height: 1.6; color: var(--soft); }
 .publication:hover .link, .body .link:hover { text-decoration-thickness: 2px; }
 .cap { display: flex; justify-content: space-between; gap: 18px; margin-top: 12px; line-height: 1.4; }

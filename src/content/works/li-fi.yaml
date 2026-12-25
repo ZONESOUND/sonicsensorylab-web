@@ -8,10 +8,8 @@ poster: false
 en:
   title: "Li-Fi: Broadcasting Sound with Light"
   body:
-    - "Li-Fi stands for Light Fidelity, a way of sending information wirelessly using light. At Qingshan Elementary and Junior High School, students built a receiver that let them hear a sound transmitted by a lamp."
-    - "The students wired a sound source to a lamp so that its brightness varied with the sound. A small solar panel picked up the light and converted those changes into an electrical signal. A speaker turned the signal back into sound."
-    - "This workshop was the first session of a three-week course. By pointing their receivers at different lights, students could hear variations in brightness too fast for the eye to detect. They used these sounds to make their own installations."
-    - "The team later redesigned the kit and wrote a guide for teachers. Ming Ching Chen led teacher training sessions at Fablab Taipei on June 11, 2024, and at Sonic Sensory Lab on July 17, 2024."
+    - "This workshop introduces students to Li-Fi (Light Fidelity), a way to send information wirelessly using light. Students learn how to transmit sound by varying the brightness of a lamp."
+    - "Using a small solar panel and a speaker, students build a receiver that turns changes in brightness back into sound. They experiment with different light sources to create their own sound installations."
   credits:
     - "2023 Northern Taiwan Cultural Experience Education Programme, Ministry of Culture and National Hsinchu Living Arts Center"
     - "Course design and teaching: Zone Sound Creative"
@@ -19,10 +17,8 @@ en:
 zh:
   title: "Li-Fi 實作：用光源廣播聲音的創作探索"
   body:
-    - "Li-Fi 是 Light Fidelity 的簡稱，指的是用光傳送資料的無線通訊技術。青山國中小的學生動手做了一台接收器，用它來聽一盞燈傳來的聲音。"
-    - "學生把音源接上電路，讓燈光的亮度隨聲音起伏。另一端的小型太陽能板接收到光，產生強弱不同的電流，再透過喇叭把聲音播放出來。"
-    - "這是三週課程的第一堂課。學生把接收器對準不同的光源，從喇叭傳出的聲音分辨肉眼看不出的明暗變化，再用這些聲音製作裝置。"
-    - "隔年，團隊重新設計教具包，編寫教學手冊，讓老師可以自行開課。陳旻靖分別於 2024 年 6 月 11 日在台北自造實驗室、7 月 17 日在聲化感官實驗室帶領教師實作。"
+    - "這堂工作坊帶學生了解如何用一盞燈傳送聲音。Li-Fi（Light Fidelity）是一種利用光線的明暗變化傳遞訊息的無線通訊技術。"
+    - "學生會用小型太陽能板和喇叭組裝接收器，把光線的變化轉成聲音。接著，他們會比較不同光源產生的聲音，設計自己的聲音裝置。"
   credits:
     - "所屬計畫：文化部、國立新竹生活美學館「112 年北區文化體驗教育計畫」研發類"
     - "教案研發與授課：融聲創意"

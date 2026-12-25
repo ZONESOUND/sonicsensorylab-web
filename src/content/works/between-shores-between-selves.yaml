@@ -2,8 +2,9 @@ tags: [exhibition]
 start: "2025-11-29"
 date: "2025.11.29–12.28"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
-image: ../../assets/works/between-shores-between-selves.jpg
-poster: false
+image: ../../assets/works/between-shores-cover.jpg
+cardPosition: bottom
+poster: true
 instagram: DRpBc53CQmj
 en:
   title: "Between Shores, Between Selves"
@@ -22,6 +23,19 @@ zh:
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
+  - image: ../../assets/works/between-shores-visitors.jpg
+    frame: { x: 0, y: 31, width: 100, height: 42.2 }
+    en: "Visitors watching the installation at Sonic Sensory Lab."
+    zh: "觀眾在聲化感官實驗室觀看作品。"
+  - image: ../../assets/works/between-shores-scan.jpg
+    en: "A 3D scan of a model made by a participant."
+    zh: "參與者製作的模型經過立體掃描後，在展場螢幕上呈現。"
+  - image: ../../assets/works/between-shores-leaves.jpg
+    sequence:
+      - ../../assets/works/between-shores-tunnel.jpg
+      - ../../assets/works/between-shores-stream.jpg
+    en: "Three stills from **Hu Yi-Fei**’s animation."
+    zh: "**胡貽斐**的動畫截圖。"
   - image: ../../assets/works/between-shores-between-selves-poster.jpg
     en: "Poster."
     zh: "海報。"
