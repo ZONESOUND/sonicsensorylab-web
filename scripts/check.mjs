@@ -48,6 +48,26 @@ for (const p of pages) {
       if (seen.has(name)) errors.push(`${p}: name emphasised twice: ${name}`);
       seen.add(name);
     }
+    // Credits and event metadata alone do not introduce the artists.
+    if (html.includes('"@type":"ExhibitionEvent"')) {
+      const prose = body.split('<div class="credits">')[0].split('<dl')[0];
+      const profiles = html.match(/<section class="profiles" id="artists">([\s\S]*?)<\/section>/)?.[1];
+      if (!prose.includes('<b>') && !profiles) errors.push(p + ': introduce the exhibiting artist or team');
+      // Match the displayed name or an alias, without counting a name in a photo caption.
+      const names = [...prose.matchAll(/<b>([^<]+)<\/b>/g)].map(m => m[1]);
+      const byline = html.match(/<dt>(?:Artists?|藝術家)<\/dt><dd class="byline">([\s\S]*?)<\/dd>/)?.[1];
+      if (byline && !profiles) {
+        const artists = byline.replace(/<\/?span>/g, '').split(/, |、| × /);
+        for (const artist of artists) {
+          if (!names.some(name => artist.includes(name))) {
+            errors.push(p + ': check artist introduction for ' + artist);
+          }
+        }
+      }
+      if (profiles && (!html.includes('href="#artists"') || !profiles.includes('<dd>'))) {
+        errors.push(p + ': check artist profiles and their link');
+      }
+    }
   }
   if (html.includes('<header ') && !/<style id="site-layout">[\s\S]+?\.site-header[^{]*\{/.test(html)) {
     errors.push(`${p}: missing inline layout`);

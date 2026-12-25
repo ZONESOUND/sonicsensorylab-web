@@ -11,20 +11,18 @@ en:
   by: "Ya-Tien Shih"
   summary: "Curator Ya-Tien Shih invited five artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki."
   body:
-    - "Curator **Ya-Tien Shih** invited five artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki. *Put ’em in a Box* asks how the sounds of one city travel to listeners in another."
-    - "The boxes of the title ranged from video call windows and parcels to the gallery at Sonic Sensory Lab. **Sarah Song** invited people to send thirty seconds of city sounds as a postcard. **Po-Hao Chi** wrote instructions for tuning a radio, letting participants in different places compose with local broadcasts by following the same score."
+    - "Independent curator and arts editor **Ya-Tien Shih** explores how the natural environment shapes what happens in a gallery. For *Put ’em in a Box*, she invited five artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki. How do people in one city interpret the sounds of another?"
+    - "Each artist wrote instructions for others to make a sound or video recording where they lived. The “boxes” of the title ranged from video call windows and postal parcels to the gallery at Sonic Sensory Lab."
   credits:
-    - "Artists: Sarah Song, Po-Hao Chi, Chloe Yu Nong Lin, suzueri (Elico Suzuki) and Samuel Beilby"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "我們把它都裝在一個盒子裡"
   by: "施雅恬"
   summary: "施雅恬邀請五位藝術家交換五座城市的田野錄音，探討聲音在錄製、傳送與重播之間如何被另一個地方的人理解。"
   body:
-    - "策展人**施雅恬**邀請五位藝術家交換來自臺北、臺南、東京、柏斯與赫爾辛基的田野錄音。「我們把它都裝在一個盒子裡」探討一座城市的聲音在錄製、傳送與重播之間，如何被另一個地方的人理解。"
-    - "從線上會議的視窗、郵寄的紙箱到聲化感官實驗室的展間，這些「盒子」也改變了聲音傳遞的方式。**宋夏然**邀請人們錄下三十秒的城市聲響，寄給他人作為明信片。**紀柏豪**則寫下操作收音機的指引，讓各地的參與者依照同一套規則，從當地電臺的訊號中組成不同的聲景。"
+    - "獨立策展人與藝文編輯**施雅恬**關注自然環境與展覽空間的關係。在「我們把它都裝在一個盒子裡」中，她邀請五位藝術家交換臺北、臺南、東京、柏斯與赫爾辛基的田野錄音，探討一座城市的聲音如何被另一個地方的人理解。"
+    - "五位藝術家各自寫下錄音或拍攝的指引，交由不同城市的人詮釋。從線上會議的視窗、郵寄的紙箱到聲化感官實驗室的展間，展名裡的「盒子」指的是這些聲音與影像在傳遞途中經過的空間。"
   credits:
-    - "參展藝術家：宋夏然、紀柏豪、林雨儂、鈴木英倫子、塞繆爾．畢爾比"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/box-1.jpg
@@ -55,3 +53,24 @@ reading:
   - href: https://zonesoundcreative.com/blog/putem-in-a-box
     en: "Exhibition text and individual works · Zone Sound Creative"
     zh: "策展論述與展出作品 · 融聲創意"
+artists:
+  - name: { zh: "宋夏然", en: "Sarah Song" }
+    bio:
+      zh: "新媒體藝術家，透過互動作品探索自然環境中的聲音與影像。她邀請參與者在自己居住的城市挑一處地點，錄下三十秒的聲音，寄出一張聲音明信片。"
+      en: "Song makes interactive works with sounds and images from the natural world. She invited participants to choose a place in their city and send thirty seconds of sound as a postcard."
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家，常把操作日常設備的動作編成樂譜。他請參與者從收音機的最低頻率一路往上調，聽見節目時就放慢速度，讓當地的廣播節目決定演奏的節奏。"
+      en: "A sound artist, Chi turns everyday uses of technology into performance scores. He asked participants to tune a radio from the lowest to the highest frequency, slowing down whenever a broadcast came into focus."
+  - name: { zh: "林雨儂", en: "Chloe Yu Nong Lin" }
+    bio:
+      zh: "琵琶演奏家與實驗作曲家，透過即興演奏探索動作與音色的關係。她請參與者選出五個擬聲詞或語氣詞，變換音高、速度和情緒，用說或唱的方式錄下來。"
+      en: "A pipa player and experimental composer, Lin explores how a performer’s movements shape the sound of the instrument. She asked participants to speak or sing five imitations of sounds or expressions such as “oh” and “hmm”, varying their pitch, pace and expression."
+  - name: { zh: "鈴木英倫子", en: "suzueri (Elico Suzuki)" }
+    bio:
+      zh: "活躍於東京的聲音與視覺藝術家，常用鋼琴、現成物與自製樂器即興演出。她請參與者拍下水槽裡的水流光的過程，等水流盡後繼續拍攝十秒。"
+      en: "Based in Tokyo, suzueri improvises with pianos, found objects and handmade instruments. She asked participants to film a full sink as it drained and keep the camera running for another ten seconds."
+  - name: { zh: "塞繆爾．畢爾比", en: "Samuel Beilby" }
+    bio:
+      zh: "西澳柏斯的藝術家與研究者，關注機械、自動化與勞動。他請參與者拍攝太陽、錄下汽車聲，再將接觸式麥克風貼在喉嚨上，低聲模仿車聲。"
+      en: "An artist and researcher from Perth, Beilby studies machinery, automation and labour. He asked participants to film the sun, record a car and imitate its sound by humming into a contact microphone held against the throat."

@@ -15,11 +15,11 @@ exhibition:
 en:
   title: "Culture Loop"
   by: "Lythologies (Hsu rae, Po-Hao Chi)"
-  summary: "At G.MAP in Gwangju, Lythologies uses differences between predicted and observed fermentation to compose with recorded voices and movement."
+  summary: "At G.MAP in Gwangju, Lythologies uses the gap between predicted and measured acidity to shape the movement of a suspended sculpture and the sound of synthesized voices."
   body:
-    - "The title of **Lythologies**’ kinetic sound installation *Culture Loop* refers both to the bacterial culture that ferments kimchi and to the food traditions people pass on through stories."
-    - "At G.MAP in Gwangju, a translucent structure surrounding a vessel of live bacteria rises and falls amid the recorded voices of researchers and visitors to the *Gwangju Kimchi Festival*. A computer predicts how fermentation will progress. Differences between its predictions and the readings from the vessel change the movement of the installation and the way the voices overlap."
-    - "Heat from the computer warms the culture, altering the very conditions the model tries to predict."
+    - "**Hsu rae** and **Po-Hao Chi** work together as **Lythologies**. The title of their kinetic sound installation *Culture Loop* refers both to the bacterial cultures that ferment kimchi and to the traditions passed down by the people who make it."
+    - "At the *Gwangju Kimchi Festival* and the World Institute of Kimchi, the artists asked kimchi makers and researchers, “How can you tell what stage of fermentation the kimchi has reached?” They adapted the interviews into short Korean phrases voiced by a speech synthesizer."
+    - "At G.MAP in Gwangju, a translucent, stomach-shaped sculpture hangs from the ceiling, enclosing a vessel of live bacteria. The further the measured pH strays from the computer’s prediction, the shorter the fragments of speech become. As the two values converge, the sculpture descends. Heat from the computer warms the vessel, changing the conditions in which the bacteria grow."
   credits:
     - "Project management: Sophie Chen"
     - "Living cultures: developed and maintained by Critical Biology, Independent Artistic Research Laboratory, Seoul"
@@ -28,11 +28,11 @@ en:
 zh:
   title: "培養迴路"
   by: "Lythologies（徐叡平、紀柏豪）"
-  summary: "光州 G.MAP 展出的《培養迴路》將泡菜發酵的觀測值與電腦預測之間的差距，轉為人聲與懸吊裝置的動作。"
+  summary: "《培養迴路》取材自光州的泡菜田野調查。培養液的酸鹼值與電腦預測之間的差距，影響合成人聲的節奏與雕塑的升降。"
   body:
-    - "**Lythologies** 的動態聲音裝置《培養迴路》從英文 culture 的雙重涵義出發，將微生物的「培養」與人們口耳相傳的飲食「文化」連繫起來。"
-    - "在光州媒體藝術平台 G.MAP，環繞乳酸菌培養槽的半透明裝置緩緩升降。研究者與「光州泡菜節」參與者的錄音在展間播放。發酵狀態與電腦預測之間的差距，決定了人聲如何交疊，也改變裝置的動作。"
-    - "電腦運算產生的熱又回到培養槽，改變了模型試圖預測的生長條件。"
+    - "**徐叡平**與**紀柏豪**以 **Lythologies** 的名義合作，創作動態聲音裝置《培養迴路》。英文的 culture 既指微生物的「培養」，也指人們世代傳承的「文化」。"
+    - "「你怎麼知道泡菜發酵到什麼程度了？」兩人走訪「光州泡菜節」與世界泡菜研究所，向泡菜製作者和研究人員提出同一個問題。他們將訪談內容改寫成韓語短句，以合成語音作為作品的聲音素材。"
+    - "光州媒體藝術平台 G.MAP 的展間裡，形似胃囊的半透明雕塑包覆著乳酸菌培養槽。培養液的酸鹼值與電腦預測相差越大，人聲就被切得越碎。兩者逐漸接近時，懸吊的雕塑隨之下降。電腦運算產生的熱又回到培養槽，改變了細菌的生長環境。"
   credits:
     - "專案執行：陳世瑋"
     - "活菌培養：Critical Biology，Independent Artistic Research Laboratory（首爾）"
@@ -54,7 +54,7 @@ clips:
 pdf:
   file: "culture-loop-booklet.pdf"
   en: "Hsu rae and Po-Hao Chi wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
-  zh: "徐叡平與紀柏豪從和光州泡菜製作者、研究者的談話及網路資料中取材，寫成短篇小說〈The word for well is stomach〉。"
+  zh: "徐叡平與紀柏豪以光州的訪談與網路資料為素材，寫成短篇小說〈The word for well is stomach〉。"
 gallery:
   - image: ../../assets/works/culture-loop-facade-retouched.png
     wide: true
@@ -73,3 +73,9 @@ gallery:
     frame: { x: 4, y: 3, width: 94, height: 63 }
     en: "“The word for well is stomach” in English and Korean."
     zh: "小冊內頁，〈The word for well is stomach〉英韓對照。"
+  - image: ../../assets/works/culture-loop-research.jpg
+    en: "Fieldwork in Gwangju, October 2026. The team visits the exhibition area at the World Institute of Kimchi."
+    zh: "2026 年 10 月，團隊在光州世界泡菜研究所參觀展示區。"
+  - image: ../../assets/works/culture-loop-wikim.jpg
+    en: "A conversation with researchers at the institute about how they assess fermentation."
+    zh: "團隊與研究人員討論如何判斷泡菜的發酵程度。"
