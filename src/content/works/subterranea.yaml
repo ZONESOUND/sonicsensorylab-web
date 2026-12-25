@@ -1,6 +1,7 @@
 tags: [project, residency]
 start: "2026-12-26"
 date: "2025–2026"
+place: { en: "Latvia (Riga, Ķemeri and Liepāja) and Taiwan (Taipei)", zh: "拉脫維亞里加、Ķemeri、Liepāja 及臺北" }
 image: ../../assets/works/subterranea.jpg
 cardImage: ../../assets/works/subterranea-poster.jpg
 poster: true

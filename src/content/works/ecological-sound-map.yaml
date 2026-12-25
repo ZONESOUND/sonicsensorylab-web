@@ -1,18 +1,25 @@
 tags: [workshop]
 start: "2024-04-28"
 date: "2024.4.28"
-place: { en: "University Café", zh: "相信世代 University Café" }
+place: { en: "University Café and the neighbourhood near Taipei Songshan Airport, Taipei", zh: "臺北市，相信世代 University Café 及松山機場附近眷村" }
 image: ../../assets/works/ecological-sound-map.jpg
 poster: false
 en:
   title: "Ecological Sound Map Workshop"
   body:
-    - "Organized with the Believe in Next Generation Association, this workshop extended the earlier map of community life and took young volunteers into the military dependents’ village for an ecological field survey."
-    - "Participants drew the map illustrations together and created an ecological sound map that incorporates a sound installation. It was planned for long-term display at the association, sharing this ecological record with a wider audience."
+    - "In April, young volunteers returned to the neighbourhood near Taipei Songshan Airport where the March sound map workshop had taken place. On a guided walk, they listened for sounds around them and learned to identify local plants and animals."
+    - "They drew a map and connected it to a Touch Board, a small circuit board that plays recordings when someone touches a drawing. Visitors could explore the finished map at University Café."
+  credits:
+    - "In collaboration with the Believe in Next Generation Association"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "有聲生態地圖工作坊"
   body:
-    - "與相信世代發展協會合作，延伸先前的社區生活地圖，帶領青年志工走入眷村開展生態踏查活動。參與者一同繪製地圖插畫，創作出一幅結合聲音裝置的生態聲音地圖，規劃在協會空間長期展示，與更多觀眾分享這份生態記錄。"
+    - "延續 3 月的「聲音化社區生活地圖工作坊」，青年志工這次跟著生態導覽老師走訪臺北松山機場附近的眷村，練習分辨周遭的聲音，認識沿途的動植物。"
+    - "大家把觀察到的景物畫成地圖，再接上一塊可以感應觸碰的電路板。地圖完成後在相信世代 University Café 展出，觀眾用手觸摸圖案，就能聽見相應的錄音。"
+  credits:
+    - "合作單位：相信世代發展協會"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/ecology-walk.jpg
     en: "Participants on a walk during the workshop."

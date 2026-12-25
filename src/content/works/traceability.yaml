@@ -1,19 +1,27 @@
 tags: [project, exhibition]
 start: "2023-07-06"
 date: "2023.7.6–8.6"
-place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
+place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
 image: ../../assets/works/traceability.jpg
 poster: false
 en:
   title: "Traceability"
   body:
-    - "Traceability: A Hydrological Study of Xizhi explores the complex relationship between Xizhi and water through collaborative learning events, water investigations, and artistic translations. In collaboration with the local cultural and historical team Rexizhi, this project involved a comprehensive study along the Keelung River. The study examined water-related facilities such as pumping stations, ecological trails, ditches, and flood storage areas. Community residents were invited to observe and document local narratives, particularly their experiences with past floods and evolving water management strategies. These activities not only gathered rich audio materials and environmental data but also captured the hydrological characteristics of Xizhi through various recording and sensing techniques."
-    - "The exhibition integrates research, observations, and creative work through interactive soundscapes, video, and installation to investigate how Xizhi’s flood history has shaped the landscape and the community’s relationship with water. It showcases the journey from the origins of hydrological systems to the urban environment, reconstructing the dynamic changes in local hydrology and reflecting the ongoing search for balance between nature and urban life."
+    - "In Xizhi, New Taipei City, Zone Sound Creative and local group Rexizhi followed the Keelung River to find out how residents live with changing water levels. They visited pumping stations, culverts and detention ponds with people from the area."
+    - "On February 4 and 11, workshop participants built waterproof microphones and recorded sounds along the riverbank. In May and June, two pottery workshops used soil from places that had flooded."
+    - "The exhibition opened at Sonic Sensory Lab on July 6 at 16:00. Visitors could hear the field recordings in an interactive sound installation and see videos from the walks."
+  credits:
+    - "Production: Zone Sound Creative and Rexizhi"
+    - "Sponsor: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "溯源計畫"
   body:
-    - "「溯源計畫」探索了汐止地區與水之間的複雜關係，透過共學現場、尋水查訪及藝術轉譯，展開一系列深入的田野調查。此計畫由融聲創意與汐止在地團隊返腳咖合作，沿著基隆河流域，考察了與水文相關的設施，如抽水站、生態步道、涵洞及蓄洪池，並邀請社區居民共同觀察、記錄地方故事。這些活動不僅收集了豐富的聲音素材和環境數據，也透過多樣的錄音和感測技術捕捉了汐止地區的水文特徵。"
-    - "成果展覽整合了研究、觀察與創作，以互動聲景、錄像及裝置藝術的形式呈現，展示了從水文系統源頭到城市環境的探尋過程。展覽重現了在地水文的動態變化，並反映人們在自然與都市之間尋求平衡的過程。"
+    - "融聲創意和汐止在地團隊返腳咖沿著新北市基隆河岸走訪抽水站、涵洞與蓄洪池，邀請居民分享河水漲落如何影響日常生活。"
+    - "2 月 4 日和 11 日的「汐止水岸聲音探索」工作坊裡，參與者自製防水麥克風，沿著河堤收音。5 月和 6 月又辦了兩場「冒煙小屋」工作坊，大家從淹過水的地方採集泥土，用來製陶。"
+    - "成果展於 7 月 6 日下午 4 點在聲化感官實驗室開幕，展出走讀影像、互動聲景與裝置。"
+  credits:
+    - "製作單位：融聲創意工作室、返腳咖"
+    - "贊助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/traceability-2.jpg
     en: "Exhibition view at Sonic Sensory Lab."
@@ -27,3 +35,7 @@ gallery:
   - image: ../../assets/works/traceability-poster.jpg
     en: "Key visual."
     zh: "主視覺。"
+reading:
+  - href: https://zonesoundcreative.com/blog/listen-to-tsui-tng-kha
+    en: Field recording along the Keelung River (in Chinese)
+    zh: 融聲創意，〈汐止水岸聲音探索工作坊〉

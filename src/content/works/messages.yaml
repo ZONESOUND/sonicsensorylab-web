@@ -1,7 +1,7 @@
 tags: [talk]
 start: "2024-06-09"
 date: "2024.6.9"
-place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+place: { en: "Briefing Room, 1F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 1 樓簡報室" }
 time: "15:00–16:30"
 image: ../../assets/works/messages.jpg
 poster: false
@@ -10,10 +10,18 @@ en:
   body:
     - "This session centered on a short film released by the Taiwan Space Agency in 2019. For the project, the agency commissioned Professor Ching-Wen Chao of the Department of Music at National Taiwan Normal University to write *Messages*, an orchestral work based on the science and imagery of space and satellites, which premiered publicly in the Formosat concert series."
     - "The screening presented highlights from that concert. Composer Ching-Wen Chao and Vicky Chu, Deputy Director General of the Taiwan Space Agency, gave an introduction beforehand and joined a discussion afterwards, so that the audience could hear the details of the piece with its background in mind and talk with the people behind the project about the challenges and pleasures of working across fields."
+  credits:
+    - "Exhibition organizer: National Applied Research Laboratories"
+    - "Exhibition advisor: National Science and Technology Council"
+    - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "《來自遙遠的訊息》音樂會選粹＋演前導聆與演後座談"
   body:
     - "座談聚焦國家太空中心於 2019 年發行的短片《獻給遠行的孩子》，當時中心委託臺師大音樂系趙菁文教授以太空與衛星的科學知識及形象為主題，創作管絃樂曲《來自遙遠的訊息》並於「福爾摩沙衛星系列音樂會」上首次對外公演。現場播放當時音樂會的精華片段，由趙菁文與國家太空中心副主任朱崇惠進行演前導聆與演後座談。觀眾在了解創作脈絡後欣賞樂曲的細節，並與實際執行計畫的講者交流跨領域合作的挑戰與趣味。"
+  credits:
+    - "展覽主辦單位：國家實驗研究院"
+    - "展覽指導單位：國家科學及技術委員會"
+    - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/messages-talk.jpg
     en: "Introduction to the concert screening."
@@ -21,3 +29,7 @@ gallery:
   - image: ../../assets/works/messages-poster.jpg
     en: "Poster."
     zh: "海報。"
+reading:
+  - href: https://zonesoundcreative.com/blog/convergence-events
+    en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
+    zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

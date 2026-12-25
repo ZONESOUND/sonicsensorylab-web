@@ -10,7 +10,7 @@ import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, tags, start, date, place, time, gallery, partOf, clips, exhibition, period, film, pdf, instagram } = work.data;
+const { image, tags, start, date, place, time, gallery, partOf, clips, exhibition, period, film, pdf, instagram, sessions, reading } = work.data;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
@@ -40,7 +40,7 @@ const side = image.width / image.height < 1.2; // square and upright pictures st
 const range = date.match(/^\d{4}\.\d+\.\d+–(?:(\d{4})\.)?(\d+)\.(\d+)$/);
 const end = range ? [range[1] ?? start.slice(0, 4), range[2].padStart(2, '0'), range[3].padStart(2, '0')].join('-') : start;
 const [from, to] = time ? time.split('–').map((h) => `T${h}:00+08:00`) : ['', ''];
-const event = place && JSON.stringify({
+const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
   '@context': 'https://schema.org',
   '@type': tags.includes('exhibition') ? 'ExhibitionEvent' : 'Event',
   name: plain(text.title), description: plain(text.body[0]), startDate: start + from, endDate: end + to,
@@ -75,6 +75,12 @@ const event = place && JSON.stringify({
         {instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}
       </div>
       <div class="body">{text.body.map((p) => <p><Inline text={p} /></p>)}
+        {sessions.length > 0 && <dl class="sessions">{sessions.map(item =>
+          <><dt>{item.when}</dt><dd><Inline text={item[lang]} /></dd></>)}</dl>}
+        {reading.length > 0 && <section class="reading">
+          <h2>{lang === 'zh' ? '延伸閱讀' : 'Further reading'}</h2>
+          <ul>{reading.map(item => <li><a class="link" href={item.href}><Inline text={item[lang]} /></a></li>)}</ul>
+        </section>}
         {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>

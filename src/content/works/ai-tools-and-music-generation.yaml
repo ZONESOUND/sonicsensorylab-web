@@ -8,8 +8,14 @@ poster: true
 en:
   title: "AI Tools and Music Generation"
   body:
-    - "Led by **Po-Hao Chi**, this workshop introduced ways of using AI to create ambient music. In a hands-on session, participants with no background in music production tried new creative tools and made music that keeps the listener company. Music labels and specialists were invited to respond to the results."
+    - "**Po-Hao Chi** led an online workshop on making ambient music with artificial intelligence. Participants described the music they wanted in words and tried tools including MusicGen to turn those descriptions into short pieces."
+    - "The group listened to how each tool handled rhythm, melody and harmony. Participants then made music to accompany an everyday activity and shared it with invited musicians and record labels for feedback."
+  credits:
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "AI 工具與音樂生成"
   body:
-    - "由**紀柏豪**主持，介紹如何使用 AI 技術創造氛圍音樂。在實作環節中，沒有音樂製作基礎的參與者也親手用 AI 製作具有陪伴功能的音樂，並由受邀的音樂廠牌與專家給予回應。"
+    - "**紀柏豪**帶領學員用人工智慧製作氛圍音樂。學員先用文字描述想要的聲音，再試用 MusicGen 等工具，把描述變成一段音樂。"
+    - "大家一起聽不同工具如何處理節奏、旋律與和聲，再各自為日常生活中的一個情境製作配樂。受邀的音樂廠牌代表與業界工作者聽完作品後，和學員討論製作上的選擇。"
+  credits:
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"

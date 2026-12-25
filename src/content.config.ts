@@ -26,12 +26,17 @@ const works = defineCollection({
     time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
     image: image(),
     cardImage: image().optional(), // keep the original hero on the work page
+    cardCrop: z.object({
+      zoom: z.number().min(1).max(2), x: z.number(), y: z.number(),
+    }).strict().refine(({ zoom, x, y }) => Math.max(Math.abs(x), Math.abs(y)) <= 50 * (zoom - 1)).optional(),
     cardPosition: z.enum(['center', 'top', 'bottom', 'left', 'right']).default('center'),
     poster: z.boolean(), // preserve small type and linework at higher export quality
     partOf: reference('works').optional(), // the larger project; that page lists this work in return
     instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
     en: text,
     zh: text,
+    reading: z.array(z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict()).default([]),
+    sessions: z.array(z.object({ when: z.string().min(1), ...caption }).strict()).default([]),
     clips: z.array(z.object({
       file, poster: image(), ...caption,
       beside: z.object({ image: image(), ...caption }).strict().optional(),

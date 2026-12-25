@@ -1,7 +1,7 @@
 tags: [exhibition]
 start: "2024-09-04"
 date: "2024.9.4–9.15"
-place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
+place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
 image: ../../assets/works/the-heart-clock-ticks-soft-and-mild.jpg
 cardImage: ../../assets/works/heart-clock-card.webp
 poster: false
@@ -9,12 +9,13 @@ instagram: C_fGlgoyPTB
 en:
   title: "the heart clock ticks soft and mild"
   body:
-    - "Centered on perception that crosses time and space, this exhibition explored how, in the subtle moment when night meets day, a person can feel the world leap and become clear."
-    - "Through image, sound and text, the works trace bodily sensations and footprints of consciousness that cannot be put into words. Visitors encounter birdsong, wind and the whisper of leaves, and the steps of those who come home late and those who are alone. The artists are Lilac Red, Yuchin Chen, Hisako Nakaoka, Hayato Itakura, Lishu Lee and Francis Chiang. Together their works form a walk through the senses and memory, leading visitors along a new path to look at, listen to and think about the world again."
+    - "Curated by **Lilac Red**, *the heart clock ticks soft and mild* brought together work by six artists who recorded the hours around dawn and dusk in sound, images and text. Birdsong, wind in the leaves and footsteps on the way home marked the passage of time."
+    - "The exhibition featured Lilac Red, Yuchin Chen, Hisako Nakaoka, Hayato Itakura, Lishu Lee and Francis Chiang."
 zh:
   title: "the heart clock ticks soft and mild"
   body:
-    - "展覽以跨越時間與空間的感知體驗為核心，探索人在黑夜與白晝交會的微妙時刻中，如何感受到世界的跳躍與清晰。透過影像、聲音與文字等媒材，描繪那些無法被言說的身體感知與意識足跡，觀者聽見鳥鳴、風聲、樹葉的細語，體會晚歸者與孤獨者的足跡。參展藝術家包括 Lilac Red、陳瑜璟 (Yuchin Chen)、Hisako Nakaoka、Hayato Itakura、李莉姝 (Lishu Lee)、江守恩 (Francis Chiang)，他們的創作共同構築了一場感官與記憶的漫遊，帶領觀者踏上一條全新的道路，重新觀看、聆聽並思考這個世界。"
+    - "**賈梨**策劃的展覽「the heart clock ticks soft and mild」從白晝與黑夜交替的時刻出發。六位藝術家用影像、聲音與文字，記下清晨的鳥鳴、風吹過樹葉的細響，以及晚歸的腳步聲。"
+    - "參展藝術家為賈梨、陳瑜璟、Hisako Nakaoka、Hayato Itakura、李莉姝與江守恩。"
 gallery:
   - image: ../../assets/works/the-heart-clock-ticks-soft-and-mild-poster.jpg
     en: "Poster."

@@ -5,6 +5,7 @@ place:
   en: "G.MAP (Gwangju Media Art Platform), Gwangju, South Korea"
   zh: "韓國光州媒體藝術平台 G.MAP"
 image: ../../assets/works/culture-loop.jpg
+cardCrop: { zoom: 1.22, x: -2.8, y: -5.5 }
 poster: false
 exhibition:
   en: "*OPEN LAB*"

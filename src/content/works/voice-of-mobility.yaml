@@ -1,7 +1,7 @@
 tags: [workshop]
 start: "2023-05-13"
 date: "2023.5.13"
-place: { en: "Department of Geography, National Taiwan University", zh: "臺灣大學地理系館" }
+place: { en: "Room 306, Department of Geography, National Taiwan University, Taipei", zh: "臺北市大安區，國立臺灣大學地理系館 306 教室" }
 time: "14:00–17:00"
 image: ../../assets/works/voice-of-mobility.jpg
 cardImage: ../../assets/works/voice-of-mobility-poster.jpg
@@ -9,12 +9,24 @@ poster: true
 en:
   title: "Voice of Mobility: Data Sonification Workshop"
   body:
-    - "Led by Po-Hao Chi and Yuchin Chen of Sonic Sensory Lab, this workshop introduced the concept and applications of data sonification, using modern tools and techniques to turn data into something people can hear. Participants used Max/MSP to map data to sound, learned about sound synthesis and tried out different audio effects. They then worked with Taipei Metro data and discussed how sonification can make data more moving and easier to remember, complementing visualization."
+    - "Data sonification means using sound to represent changes in data. For example, a higher note might stand for a larger number. Once the rule is set, listening to a sequence of notes can reveal where values rise or fall."
+    - "Before the workshop, Professor Tzai-Hung Wen joined the artists and curator Ya-Tien Shih to discuss how geographers study movement and what listening can add to a map."
+    - "At National Taiwan University, participants used Taipei Metro data to try out this idea. In Max, a visual programming tool for sound, they connected numbers to the controls of a synthesizer and listened to how different choices changed what they could hear in the data."
+  credits:
+    - "Instructors: Po-Hao Chi, Yuchin Chen and Hui-Chun Yang"
+    - "Hosted by Professor Tzai-Hung Wen in collaboration with the Department of Geography and the Spatial Information Research Center, National Taiwan University"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Voice of Mobility 資料聲音化工作坊"
   body:
-    - "由聲化感官實驗室的紀柏豪與陳瑜璟帶領，介紹資料聲音化（data sonification）的案例與基礎知識，並示範如何使用現代工具和技術進行轉譯，讓學員以不同方式體驗數據。"
-    - "學員使用圖像化開發工具 Max/MSP 把資料映射到聲音，學習聲音合成概念，透過內建功能創造不同聲響效果，再以台北捷運數據實作資料轉譯，討論如何以「聲音化」來激發情感和共鳴，使數據更加生動和易於記憶，填補視覺化帶來的訊息鴻溝。"
+    - "資料聲音化是用聲音來呈現數值的變化。舉例來說，可以讓數字愈大，音就愈高。依照這個規則把一串數字依序播放，就能從旋律的起伏聽出數值在哪裡上升或下降。"
+    - "工作坊前，臺大地理系溫在弘教授與創作者及策展人施雅恬在「為什麼要資料聲音化？」座談裡，從地理學如何研究人的移動，談到聲音可以怎麼呈現這些資料。"
+    - "工作坊以臺北捷運資料為例。學員用 Max 軟體把數值接到合成器的不同控制項，試著改變數字與聲音之間的對應方式，再比較哪一種做法容易聽出資料裡的變化。"
+  credits:
+    - "講師：紀柏豪、陳瑜璟、楊惠鈞"
+    - "主持人：國立臺灣大學地理系溫在弘教授"
+    - "學術合作：臺大地理系、臺大空間資訊中心"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/mobility-talk.jpg
     en: "Workshop at the Department of Geography, National Taiwan University."
@@ -22,3 +34,7 @@ gallery:
   - image: ../../assets/works/voice-of-mobility-poster.jpg
     en: "Poster."
     zh: "海報。"
+reading:
+  - href: https://zonesoundcreative.com/blog/workshop-sonification
+    en: Workshop notes and examples (in Chinese)
+    zh: 融聲創意，〈臺大地理系《Voice of Mobility》資料聲音化實作側記〉

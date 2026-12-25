@@ -115,6 +115,12 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .tags { display: block; margin-top: 2px; font-size: 14px; color: var(--soft); }
 .link { text-decoration: underline; text-underline-offset: 4px; }
 .credits { margin-top: 2.4em; font-size: 14px; line-height: 1.7; color: var(--soft); }
+.sessions, .reading { margin: 1.7em 0; font-size: 0.93em; line-height: 1.6; }
+.sessions dt, .reading h2 { font: inherit; font-size: 14px; color: var(--soft); margin: 0 0 .25em; }
+.sessions dd { margin: 0 0 1em; }
+.reading ul { list-style: none; margin: 0; padding: 0; }
+.reading li + li { margin-top: .5em; }
+.reading .link { text-underline-offset: .2em; text-decoration-color: #888; }
 .body .credits p { margin: 0 0 0.35em; }
 .parts { margin-bottom: 72px; }
 .wide { margin: 0 0 56px; }

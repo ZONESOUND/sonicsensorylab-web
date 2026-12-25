@@ -1,7 +1,7 @@
 tags: [exhibition]
 start: "2025-07-09"
 date: "2025.7.9–7.27"
-place: { en: "Sonic Sensory Lab, Taipei", zh: "聲化感官實驗室" }
+place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
 image: ../../assets/works/am-r.jpg
 cardImage: ../../assets/works/am-r-poster.jpg
 poster: true
@@ -10,13 +10,20 @@ en:
   title: "AM:R"
   by: "ODd (Yu-Te Chou)"
   body:
-    - "Sound artist **ODd** (Yu-Te Chou) draws inspiration from his travels in Berlin in 2024. The journey begins at a fictional terminal in Istanbul, passes through a former power plant in Berlin, and arrives at Warschauer Street Station at night. Three sites trigger musical fragments that trace uncertain movement and lingering reverberations."
-    - "Through the presentation of everyday field recordings, creative materials, and black-and-white photographs developed from film, the exhibition invites viewers to glimpse the early inspirations and conceptual origins behind *AM:R*."
+    - "Sound artist **ODd** (Yu-Te Chou) drew on his 2024 trip to Berlin for the recordings on *AM:R*. The music follows an imagined journey from an airport terminal in Istanbul to a former power station in Berlin and finally to Warschauer Straße station at night."
+    - "Chou passed through the station every day on his way to and from his hostel. He recalled a woman singing and a street performer making techno rhythms by beatboxing. Alongside his field recordings, the exhibition included black-and-white film that had gone through a washing machine, hung up with clothes pegs so visitors could see the water marks."
+  credits:
+    - "Organizer: Zone Sound Creative"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "《AM：R》 EP 創作概念展"
   by: "ODd（周育德）"
   body:
-    - "聲音藝術家 **ODd**（周育德）以 2024 年柏林的旅行經驗為發想。從虛構的伊斯坦堡航廈出發，經過柏林舊電廠，抵達夜晚的華沙大街車站。由三個場域觸發音樂片段，紀錄不確定的移動與殘響。展覽展示取材於日常的環境音、創作素材以及底片沖洗的黑白照片，讓觀眾一窺《AM：R》的前期靈感與發想。"
+    - "聲音藝術家**周育德**（ODd）把 2024 年在柏林旅行的經驗寫進迷你專輯《AM：R》。三段音樂從想像中的伊斯坦堡航廈出發，經過柏林的舊電廠，最後抵達夜裡的華沙大街車站。"
+    - "周育德住的青年旅舍就在車站旁。他每天進出車站，記得一位婦人的吟唱，也記得街頭藝人用口技模仿電子舞曲的節奏。展覽除了播放環境錄音，也展出《洗衣機裡的底片》。觀眾可以從曬衣夾晾起的底片上看到水洗後留下的痕跡。"
+  credits:
+    - "主辦單位：融聲創意"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/am-r-poster.jpg
     en: "Key visual."

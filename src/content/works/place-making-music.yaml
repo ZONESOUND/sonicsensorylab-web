@@ -1,7 +1,7 @@
 tags: [project, workshop]
 start: "2024-09-07"
 date: "2024.9.7–9.15"
-place: { en: "Taiwan Contemporary Culture Lab (C-LAB), Taipei", zh: "臺灣當代文化實驗場 C-LAB" }
+place: { en: "Taiwan Contemporary Culture Lab (C-LAB), Taipei", zh: "臺北市大安區，空總臺灣當代文化實驗場 C-LAB" }
 image: ../../assets/works/place-making-music.jpg
 poster: false
 en:
@@ -18,8 +18,9 @@ en:
     - "Sponsors: Department of Cultural Affairs, Taipei City Government; TSMC Education and Culture Foundation; Cycling Life-Style Foundation"
     - "Partners: Goethe-Institut Taipei; Berlin Senate"
     - "Technical consultant: Chen Bo-Yu"
-    - "AI application development: Lai Zhu-Yuan"
+    - "Artificial intelligence tools: Lai Zhu-Yuan"
     - "Film: Lin Ting-Hui"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "地方創造音樂"
   by: "紀柏豪、Kaffe Matthews"
@@ -34,9 +35,10 @@ zh:
     - "贊助單位：臺北市政府文化局、台積電文教基金會、自行車新文化基金會"
     - "合作單位：歌德學院（台北）德國文化中心、柏林參議院"
     - "技術顧問：陳柏昱"
-    - "AI 應用開發：賴竹原"
+    - "人工智慧應用開發：賴竹原"
     - "活動協力：胡貽斐、陳旻靖、侯思屹、林庭慧"
     - "拍攝剪輯：林庭慧"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 film:
   youtube: jqYcazS07es
   image: ../../assets/works/place-making-music-film.jpg

@@ -1,18 +1,25 @@
 tags: [workshop]
 start: "2024-03-23"
 date: "2024.3.23"
-place: { en: "University Café", zh: "相信世代 University Café" }
+place: { en: "University Café and the neighbourhood near Taipei Songshan Airport, Taipei", zh: "臺北市，相信世代 University Café 及松山機場附近眷村" }
 image: ../../assets/works/community-sound-map.jpg
 poster: false
 en:
   title: "Community Sound Map Workshop"
   body:
-    - "Organized with the Believe in Next Generation Association, this workshop focused on the military dependents’ village around the association. Young volunteers from different places were invited into the neighborhood to explore its character and its stories."
-    - "Through on-site observation, participants collected the sounds particular to the community and created a sound map together, showing the many sides of life there. The work was planned for long-term display at the association, preserving and sharing the community’s cultural memory through sound and image."
+    - "Young volunteers walked through a former military dependents’ village near Taipei Songshan Airport. They recorded everyday sounds and made notes about the places where they heard them."
+    - "Back at University Café, the group listened to the recordings together and placed them on a map. They discussed which sounds were familiar to residents and what had changed in the neighbourhood over time."
+  credits:
+    - "In collaboration with the Believe in Next Generation Association"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "聲音化社區生活地圖工作坊"
   body:
-    - "與相信世代發展協會合作，聚焦於協會周遭的眷村社區，邀請來自各地的青年志工深入當地，探索與瞭解社區的人文精神與故事脈絡。參與者進行實地觀察，搜集社區的獨特聲音，共同創作一幅聲音地圖，呈現社區生活的多樣面貌。作品規劃在協會空間長期展示，以聲音結合視覺的形式保存並分享社區的文化記憶。"
+    - "青年志工走進臺北松山機場附近的眷村，沿途錄下日常生活的聲音，記下各段錄音所在的位置。"
+    - "回到相信世代 University Café，大家一起聽錄音，把聲音放回地圖上對應的街道和巷弄，討論哪些聲音是居民熟悉的，以及這一帶的生活如何隨時間改變。"
+  credits:
+    - "合作單位：相信世代發展協會"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/map-walk.jpg
     en: "Exploring the neighbourhood on foot."

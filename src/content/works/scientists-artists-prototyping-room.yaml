@@ -1,7 +1,7 @@
 tags: [talk]
 start: "2024-07-20"
 date: "2024.7.20"
-place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+place: { en: "Conference Room 13, 2F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 2 樓第 13 會議室" }
 time: "14:00–17:00"
 image: ../../assets/works/scientist-artist.jpg
 poster: false
@@ -10,12 +10,20 @@ en:
   body:
     - "In this panel, organised with the Coevolution Research Assembly, two scientists and two artists shared their work and looked for ways to collaborate."
     - "The scientists came from the National Center for High-performance Computing and the National Laboratory Animal Center. They spoke about computing and cloud rendering for the stage, and about gene modification in biomedical research. Performing artist Su Wen-Chi talked about technology and the body, and visual artist Yao Jui-Lan about working with scientists and local communities."
+  credits:
+    - "Exhibition organizer: National Applied Research Laboratories"
+    - "Exhibition advisor: National Science and Technology Council"
+    - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "科學家✕藝術家提案室"
   by: "郭嘉真、張小慧、蘇文琪、姚睿蘭"
   body:
     - "這場圓桌論壇與共演化研究隊合作，邀請兩位科學家與兩位藝術家分享各自的工作，一起尋找合作的可能。"
     - "國家高速網路與計算中心的郭嘉真介紹計算科學與雲端算圖在舞台上的應用，國家實驗動物中心的張小慧介紹生物醫學研究中的基因改造。表演藝術家蘇文琪談科技與身體，視覺藝術家姚睿蘭分享與科學家及在地社群合作的經驗。"
+  credits:
+    - "展覽主辦單位：國家實驗研究院"
+    - "展覽指導單位：國家科學及技術委員會"
+    - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/scientist-artist-1.jpg
     en: "The panel in the Technology Building, Taipei."
@@ -26,3 +34,7 @@ gallery:
   - image: ../../assets/works/convergence-poster.jpg
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"
+reading:
+  - href: https://zonesoundcreative.com/blog/convergence-events
+    en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
+    zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

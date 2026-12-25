@@ -1,7 +1,7 @@
 tags: [talk]
 start: "2024-07-07"
 date: "2024.7.7"
-place: { en: "Science and Technology Building, Taipei", zh: "科技大樓" }
+place: { en: "Briefing Room, 1F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 1 樓簡報室" }
 time: "15:00–16:30"
 image: ../../assets/works/diffusion-coupling.jpg
 poster: false
@@ -11,12 +11,20 @@ en:
   body:
     - "This talk looked at *Diffusion Couple*, an exhibition held at the Kaohsiung Museum of Fine Arts in 2023. It grew out of a national programme that supported nine teams working across art and technology for two years."
     - "Curator Ya-Ling Huang described how research from different fields was brought into one exhibition. Artist Chen-An Lee spoke about a project on the natural and the artificial, and Yi-Li Liu about one that pairs dancers with a robotic arm."
+  credits:
+    - "Exhibition organizer: National Applied Research Laboratories"
+    - "Exhibition advisor: National Science and Technology Council"
+    - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "科技藝術跨域專案與「擴散耦」：從跨領域培力到策展實踐"
   by: "黃雅玲、李宸安、劉以立"
   body:
     - "講座以 2023 年在高雄市立美術館展出的「擴散耦」為題。展覽來自國科會的科技藝術跨域計畫，該計畫支持九組團隊進行為期兩年的研究。"
     - "策展人黃雅玲分享如何把不同領域的研究放進同一個展覽。藝術家李宸安介紹探討自然與人為關係的「異自然」，劉以立介紹讓舞者與機械手臂共舞的「島嶼演繹」。"
+  credits:
+    - "展覽主辦單位：國家實驗研究院"
+    - "展覽指導單位：國家科學及技術委員會"
+    - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/diffusion-coupling-1.jpg
     en: "A presentation during the talk."
@@ -27,3 +35,7 @@ gallery:
   - image: ../../assets/works/convergence-poster.jpg
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"
+reading:
+  - href: https://zonesoundcreative.com/blog/convergence-events
+    en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
+    zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

@@ -1,14 +1,20 @@
 tags: [workshop]
 start: "2024-06-15"
 date: "2024.6.15"
-place: { en: "National Taipei University of Technology", zh: "臺北科技大學" }
+place: { en: "Design Building, National Taipei University of Technology, Taipei", zh: "臺北市大安區，國立臺北科技大學設計館" }
 image: ../../assets/works/3d-scanning.jpg
 poster: true
 en:
   title: "3D Scanning Workshop"
   body:
-    - "Po-Hao Chi and Fifi Hu of Zone Sound Creative led this workshop on how 3D scanning is used in art, and participants tried it for themselves. It was held in the Design Building with Liu Jen-Chieh of Rexizhi, our local partner in Xizhi, bringing technology and local culture together."
+    - "A 3D scan records the shape of an object or a space as a digital model. Po-Hao Chi and Fifi Hu of Zone Sound Creative showed participants how to make a scan, inspect the model from different angles and adjust it afterwards."
+    - "Liu Jen-Chieh of Rexizhi joined the workshop to discuss changes in Xizhi, New Taipei City. The group considered what a model could tell future visitors about a place after its buildings or familiar objects had disappeared."
+  credits:
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
-  title: "科技跨域工作坊"
+  title: "科技跨域工作坊：3D 掃描"
   body:
-    - "由融聲創意的紀柏豪與胡貽斐主講，介紹 3D 掃描技術在藝術創作中的應用，參與者也實際動手操作。活動在設計館舉行，與深耕汐止的地方夥伴返腳咖劉人傑合作，讓技術與地方文化相遇。"
+    - "立體掃描可以把物件或空間的形狀記錄成數位模型。融聲創意的紀柏豪與胡貽斐帶領學員操作掃描軟體，從不同角度檢視模型，再調整掃描結果。"
+    - "返腳咖的劉人傑帶來新北市汐止區的地方經驗。大家討論，當街上的建築或熟悉的物件消失後，留下來的模型能讓後來的人看到哪些細節。"
+  credits:
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"

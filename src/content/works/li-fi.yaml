@@ -1,17 +1,32 @@
 tags: [workshop]
 start: "2023-06-20"
 date: "2023.6.20"
-place: { en: "Qingshan Elementary and Junior High School, New Taipei City", zh: "新北市青山國中小" }
+place: { en: "Qingshan Elementary and Junior High School, Xizhi District, New Taipei City", zh: "新北市汐止區青山國民中小學國中部" }
+time: "09:00–12:00"
 image: ../../assets/works/li-fi.jpg
 poster: false
 en:
   title: "Li-Fi: Broadcasting Sound with Light"
   body:
-    - "This workshop with students at Qingshan Junior High School linked Li-Fi technology with the context of early technological art applications in remote communication. It led them to understand the interplay between technological progress and artistic expression. They learned to combine Li-Fi technology with the concept of natural broadcasting, using electronic circuits and digital design to create their own sound installations, exploring the unseen layers of everyday life. Through this lesson plan, participants gained a deeper understanding of sound properties and experimented with various ways of interacting with and expressing sound."
+    - "Li-Fi stands for Light Fidelity, a way of sending information wirelessly using light. At Qingshan Elementary and Junior High School, students built a receiver that let them hear a sound transmitted by a lamp."
+    - "The students wired a sound source to a lamp so that its brightness varied with the sound. A small solar panel picked up the light and converted those changes into an electrical signal. A speaker turned the signal back into sound."
+    - "This workshop was the first session of a three-week course. By pointing their receivers at different lights, students could hear variations in brightness too fast for the eye to detect. They used these sounds to make their own installations."
+    - "The team later redesigned the kit and wrote a guide for teachers. Ming Ching Chen led teacher training sessions at Fablab Taipei on June 11, 2024, and at Sonic Sensory Lab on July 17, 2024."
+  credits:
+    - "2023 Northern Taiwan Cultural Experience Education Programme, Ministry of Culture and National Hsinchu Living Arts Center"
+    - "Course design and teaching: Zone Sound Creative"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Li-Fi 實作：用光源廣播聲音的創作探索"
   body:
-    - "透過 Li-Fi 實作，課程連結早期科技藝術應用遠端通訊的脈絡，帶領青山國中的學生理解科技進程與藝術表達間相互影響的關係。學生學習結合 Li-Fi 技術與自然廣播概念，利用電子電路及數位構築設計，創造出自己的聲音裝置，並探索生活中不可見的層次。也更深入了解聲音的特性，嘗試以不同方式接觸和表達聲音。"
+    - "Li-Fi 是 Light Fidelity 的簡稱，指的是用光傳送資料的無線通訊技術。青山國中小的學生動手做了一台接收器，用它來聽一盞燈傳來的聲音。"
+    - "學生把音源接上電路，讓燈光的亮度隨聲音起伏。另一端的小型太陽能板接收到光，產生強弱不同的電流，再透過喇叭把聲音播放出來。"
+    - "這是三週課程的第一堂課。學生把接收器對準不同的光源，從喇叭傳出的聲音分辨肉眼看不出的明暗變化，再用這些聲音製作裝置。"
+    - "隔年，團隊重新設計教具包，編寫教學手冊，讓老師可以自行開課。陳旻靖分別於 2024 年 6 月 11 日在台北自造實驗室、7 月 17 日在聲化感官實驗室帶領教師實作。"
+  credits:
+    - "所屬計畫：文化部、國立新竹生活美學館「112 年北區文化體驗教育計畫」研發類"
+    - "教案研發與授課：融聲創意"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/li-fi-solder.jpg
     en: "Soldering components during the Li-Fi workshop."
@@ -19,3 +34,10 @@ gallery:
   - image: ../../assets/works/li-fi-poster.jpg
     en: "Poster."
     zh: "海報。"
+reading:
+  - href: https://zonesoundcreative.com/portfolio/lifi-project
+    en: Building a light transmitter and a solar receiver · Zone Sound Creative
+    zh: 融聲創意，〈用光源廣播聲音的創作探索〉
+  - href: https://imedia.culture.tw/channel/nhclac/zh_tw/media/139519
+    en: Workshop film · National Hsinchu Living Arts Center (in Chinese)
+    zh: 國立新竹生活美學館，Li-Fi 實作課程紀錄影片

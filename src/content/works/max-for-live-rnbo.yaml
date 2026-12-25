@@ -8,8 +8,16 @@ poster: true
 en:
   title: "Max for Live + RNBO Workshop"
   body:
-    - "This workshop covered recent applications of Max for Live and the RNBO suite. Participants learned how Max for Live brings the capabilities of Max/MSP into Ableton Live as a platform for music production and performance, and were introduced to the basics of RNBO and its uses in music production. Working through practical examples, they used RNBO themselves and learned to upload a Max patch as a simple synthesizer web page."
+    - "Participants built a simple synthesizer that anyone could play in a web browser. They used Max, a program in which musicians connect objects on screen to generate and process sound."
+    - "**Po-Hao Chi** demonstrated two ways to use a Max instrument. Max for Live lets musicians play it inside the music software Ableton Live. RNBO, an add-on for Max, lets them export it to a website so visitors can try it without installing either program."
+  credits:
+    - "Teaching assistant: Fifi Hu"
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Max for Live + RNBO 實作"
   body:
-    - "工作坊介紹 Max for Live 與 RNBO 套件的應用。參與者了解 Max for Live 如何把 Max/MSP 的功能融入 Ableton Live，成為音樂製作和表演的平台，也認識 RNBO 的基礎及其在音樂製作中的應用。透過實際案例，參與者親手操作 RNBO，學習把 Max Patch 上傳成一個簡易的合成器網頁。"
+    - "學員用音樂軟體 Max 製作一台可以在網頁上演奏的合成器。在 Max 裡，只要把螢幕上負責產生聲音、改變音色等功能的元件接起來，就能設計自己的樂器。"
+    - "**紀柏豪**示範了兩種使用這件樂器的方法。透過 Max for Live，可以在編曲軟體 Ableton Live 裡演奏。用 Max 的擴充工具 RNBO 把樂器輸出成網頁後，其他人打開瀏覽器就能試玩。"
+  credits:
+    - "助教：胡貽斐"
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"

@@ -1,14 +1,20 @@
 tags: [workshop]
 start: "2023-05-10"
 date: "2023.5.10"
-place: { en: "Taipei Music Center", zh: "臺北流行音樂中心" }
+place: { en: "Taipei Music Center, Nangang District, Taipei", zh: "臺北市南港區，臺北流行音樂中心" }
 image: ../../assets/works/ai-experimental-electronic-music.jpg
 poster: true
 en:
   title: "AI Experimental Electronic Music Workshop"
   body:
-    - "As technology rapidly evolves, AI has become one of the hallmark technologies of modernization. This workshop, guided by artist **Shang-Yun Wu**, introduced participants to the integration of AI technology with electronic music. The course covered everything from the application of generative software to model training, as well as the operation of MaxMSP software and an introduction to IRCAM models. Participants learned to use AI to generate music, combining traditional music production methods to develop their own styles, opening new doors in the innovative intersection of music and technology."
+    - "Electronic musician **Shang-Yun Wu** showed how she uses artificial intelligence to generate new sounds and separate individual parts of a recording. Participants tried both techniques, then edited the results to fit their own music."
+    - "Wu also demonstrated Max, a program that lets musicians build audio tools by connecting objects on screen. She introduced a model developed at the Institute for Research and Coordination in Acoustics and Music in Paris and explained how training material shapes the sounds a model produces."
+  credits:
+    - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "AI 實驗電子音樂課程"
   body:
-    - "科技發展日新月異，AI 儼然成為現代化的代表技術之一。課程由藝術家**吳尚芸**引導，帶學員認識 AI 技術與電子音樂的結合。內容涵蓋從生成軟體的應用到模型訓練，以及 MaxMSP 軟體操作和 IRCAM 模型的介紹。學員學習用 AI 生成音樂，結合傳統音樂製作方法，發展個人風格。"
+    - "電子音樂家**吳尚芸**示範如何用人工智慧生成聲音，也介紹怎麼把一段錄音裡的不同聲部分開。學員試用這兩類工具，再依照自己的編曲需要，剪輯和組合取得的聲音。"
+    - "吳尚芸也示範如何用 Max 在螢幕上連接不同的聲音處理工具，並以法國聲學與音樂研究協調中心開發的模型為例，說明訓練素材如何影響生成的聲音。"
+  credits:
+    - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
