@@ -12,12 +12,13 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Scientists × Artists Prototyping Room"
   by: "Chia-Chen Kuo, Hsiao-Hui Chang"
-  summary: "A roundtable pairing scientists with artists led to a collaboration between Hsiao-Hui Chang and Yao Jui-Lan on the video installation Mole-Ancestors."
+  summary: "Sonic Sensory Lab and the Coevolution Research Assembly invited audiences to sit in on the first conversations between two pairs of scientists and artists."
   body:
-    - "For the *Convergence* exhibition, Sonic Sensory Lab and the Coevolution Research Assembly invited two scientists and two artists to meet in pairs and propose joint projects."
-    - "**Chia-Chen Kuo**, a researcher at the National Center for High-performance Computing, described how her team used cloud computing to render smoke in real time for a performance by choreographer **Huang Yi**. **Su Wen-Chi**, choreographer and founder of YILAB, explored how performing alongside a digital double changes a dancer’s sense of their own body."
-    - "**Hsiao-Hui Chang**, who bred mice for biomedical research at the National Laboratory Animal Center, discussed alternatives to animal testing. Visual artist **Yao Jui-Lan** drew on her fieldwork in the mining town of Jinguashi to describe how she works with scientists and local communities."
-    - "After meeting Chang at the forum, Yao visited her at the centre to discuss the script for *Mole-Ancestors*. In this two-channel video, shown at the Museum of Contemporary Art, Taipei, in 2025, Yao juxtaposes her mother’s experience of cancer treatment with the lives of mother mice in the laboratory."
+    - "For *Borders Topography*, the Coevolution Research Assembly brought three pairs of scientists and artists together for a year to explore touch, astrophysics and human relationships with animals. As we prepared to show their work at *Convergence*, we wondered how each pair had settled on a question they wanted to pursue together."
+    - "Sonic Sensory Lab and the Assembly invited the public to sit in on two such first meetings. We adapted a workshop format the Assembly had used in 2021 and 2022. Taiwan’s National Science and Technology Council recommended two scientists, and the Assembly invited two artists. At the roundtable, each scientist paired up with an artist to discuss ideas for a joint project."
+    - "**Chia-Chen Kuo**, a researcher in high-performance computing, explained how her team generated images in real time to keep a dancer’s digital double in sync with the dancer on stage. Choreographer **Su Wen-Chi** described how watching your double dance alongside you can change your sense of your own body."
+    - "In the second conversation, media artist **Yao Jui-Lan** spoke about working with scientists and residents in the mining town of Jinguashi. **Hsiao-Hui Chang** drew on her experience caring for laboratory mice to discuss the ethics of animal research and the search for alternatives. All four speakers shared their impressions at the end of the session."
+    - "Su recalled how conversations with physicists during her residency at CERN, the European particle physics laboratory, changed the way she imagined time and space. Her account made us think about how we turn data into sound at the lab. If we began by asking researchers which changes they wanted to hear in the data, would we choose to collect different data?"
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -25,12 +26,13 @@ en:
 zh:
   title: "科學家✕藝術家提案室"
   by: "郭嘉真、張小慧"
-  summary: "兩位科學家與兩位藝術家在圓桌論壇上分組對談，張小慧與姚睿蘭的交流促成了後來的錄像作品《分子祖母》。"
+  summary: "科學家和藝術家第一次見面，如何找到想一起研究的題目？聲化感官實驗室與共演化研究隊邀請觀眾旁聽兩組講者的提案過程。"
   body:
-    - "「匯聚」展覽期間，聲化感官實驗室與共演化研究隊邀請兩位科學家和兩位藝術家，在圓桌論壇上分組討論合作提案。"
-    - "國家高速網路與計算中心研究員**郭嘉真**以團隊和編舞家**黃翊**的合作為例，介紹如何透過雲端運算即時生成舞臺上的煙霧影像。一當代舞團創辦人、編舞家**蘇文琪**則談到舞者與數位分身同臺演出時，對自己身體的感受會有什麼變化。"
-    - "國家實驗動物中心的**張小慧**從實驗鼠育種的工作談起，介紹生物醫學研究中可替代動物實驗的方法。視覺藝術家**姚睿蘭**則以在金瓜石的田野調查為例，分享與科學家及在地社群合作的經驗。"
-    - "兩人在論壇上相識後，姚睿蘭到中心拜訪張小慧，與她討論錄像腳本。2025 年，姚睿蘭在台北當代藝術館展出雙頻道錄像《分子祖母》，將母親接受癌症治療的經歷與實驗室裡母鼠的生命歷程並置。"
+    - "「匯聚」展出了共演化研究隊「邊界測繪學」計畫的成果。三組科學家與藝術家用了一年的時間，分別探索皮膚的觸覺、天文物理和人與動物的關係。籌備展覽時，我們很好奇，來自不同領域的兩個人，最初是怎麼找到想一起研究的題目？"
+    - "聲化感官實驗室與共演化研究隊因此合辦了這場圓桌論壇，邀請觀眾旁聽兩組講者的初次對談。論壇沿用研究隊在 2021、2022 年舉辦提案工作坊的方式，由國科會推薦兩位科學家，研究隊邀請兩位藝術家，現場配對討論合作構想。"
+    - "**郭嘉真**分享了她將高速運算應用於舞蹈演出的經驗。為了讓舞者和螢幕上的分身同步演出，團隊必須即時算出每一格影像。編舞家**蘇文琪**則談起與數位分身同臺的經驗，以及在臺上看見另一個自己時，身體感受的變化。"
+    - "在另一組對談裡，媒體藝術家**姚睿蘭**分享她在金瓜石做田野調查時，與科學家和當地居民合作的經驗。**張小慧**從照顧實驗鼠的日常工作談到動物實驗的倫理，以及有哪些方法可以減少對實驗動物的依賴。最後，四位講者一起回顧了這次提案的過程。"
+    - "蘇文琪提到，她在歐洲核子研究組織駐村時，與物理學家的交談改變了她對時間和空間的想像。這讓我們想到實驗室的聲響化計畫。如果在蒐集資料之前，就和研究者談談彼此想從聲音裡聽出哪些變化，我們會選擇記錄不同的資料嗎？"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -45,16 +47,27 @@ gallery:
   - image: ../../assets/works/convergence-poster.jpg
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"
+speakers:
+  - name: { zh: "郭嘉真", en: "Chia-Chen Kuo" }
+    bio:
+      zh: "國家高速網路與計算中心研究員。2011 年建置臺灣首座雲端算圖農場，讓動畫團隊能將算圖工作分配給多臺電腦同時處理。她曾與黃翊工作室合作，在雲門劇場結合機械手臂運鏡與即時生成的煙霧影像。"
+      en: "A researcher at the National Center for High-Performance Computing, Kuo set up Taiwan’s first cloud render farm in 2011, allowing animators to split rendering tasks across multiple computers. At Cloud Gate Theater, she worked with Huang Yi Studio to combine robotic camera movements with smoke effects generated in real time."
+  - name: { zh: "蘇文琪", en: "Su Wen-Chi" }
+    bio:
+      zh: "編舞家、新媒體藝術家，2005 年創立一當代舞團。她邀請舞者、藝術家與科學家一起實驗，探索影像與數位技術如何改變舞者的表演方式。2024 年參與雲門「春鬥」演出。"
+      en: "Su is a choreographer and new media artist. She founded YILAB in 2005 to explore how dancers work with moving images and digital technology. She brings artists and scientists together in workshops and performances and was a featured artist in Cloud Gate’s *Spring Riot* in 2024."
+  - name: { zh: "張小慧", en: "Hsiao-Hui Chang" }
+    bio:
+      zh: "國家實驗動物中心動物試驗組副技術員，帶領團隊為研究人員照養基因改造鼠。論壇舉辦時，她已在實驗動物領域工作超過 25 年。對她而言，將照護經驗傳授給同事，也是尊重實驗動物的方式。"
+      en: "At the time of the forum, Chang had worked with laboratory animals for over 25 years. As a deputy technician at the National Laboratory Animal Center, she led a team caring for genetically modified mice on behalf of researchers. For Chang, passing on her experience to colleagues is one way of showing respect for the animals in her care."
+  - name: { zh: "姚睿蘭", en: "Yao Jui-Lan" }
+    bio:
+      zh: "居住於臺北的媒體藝術家，發起「導體大系」計畫。她從日常電子產品裡的銅出發，循著材料的來源走訪礦區，研究採礦如何改變地方環境。她也曾與海洋科學家合作，帶領參與者在金門潮間帶觀察鱟。"
+      en: "Yao is a Taipei-based media artist who initiated *System of Conductors*. She traces the copper in everyday electronics back to the mines to study how extraction changes local environments. She has also worked with a marine scientist to lead a field trip to observe horseshoe crabs on the tidal flats of Kinmen."
 reading:
   - href: https://zonesoundcreative.com/blog/prototyping-room
     en: "Roundtable report · Zone Sound Creative (in Chinese)"
     zh: "科學家✕藝術家提案室活動回顧 · 融聲創意"
-  - href: https://www.moca.taipei/tw/ExhibitionAndEvent/Info/_1279
-    en: "Yao and Chang on the making of *Mole-Ancestors* · MoCA Taipei (in Chinese)"
-    zh: "科學家✕藝術家再聚首—《分子祖母》的科藝合作後日談 · 台北當代藝術館"
-  - href: https://www.moca.taipei/en/Artwork/3263
-    en: "*Mole-Ancestors* · Artist statement and credits, MoCA Taipei"
-    zh: "《分子祖母》作品介紹與創作名單 · 台北當代藝術館（英文）"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

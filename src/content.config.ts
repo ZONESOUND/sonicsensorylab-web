@@ -17,6 +17,9 @@ const text = z.object({
 }).strict();
 
 const caption = { en: z.string().min(1), zh: z.string().min(1) };
+const profile = z.object({
+  name: z.object(caption).strict(), bio: z.object(caption).strict(),
+}).strict();
 const file = z.string().regex(/^[\w.-]+$/); // a file in public/
 
 const works = defineCollection({
@@ -58,9 +61,8 @@ const works = defineCollection({
       instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
       en: text,
       zh: text,
-      artists: z.array(z.object({
-        name: z.object(caption).strict(), bio: z.object(caption).strict(),
-      }).strict()).default([]),
+      artists: z.array(profile).default([]),
+      speakers: z.array(profile).default([]),
       reading: z.array(z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict()).default([]),
       sessions: z.array(z.object({ when: z.string().min(1), ...caption }).strict()).default([]),
       clips: z.array(z.object({

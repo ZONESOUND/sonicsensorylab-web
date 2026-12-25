@@ -4,7 +4,7 @@ interface Props { text: string; prose?: boolean }
 const { text, prose } = Astro.props;
 // Keep the last Chinese phrase or a short English word with its neighbour.
 // Split only plain text so title and name markup stays intact.
-const chineseEnd = /(?:[「《〈]\p{Script=Han}{1,6}[」》〉]\p{Script=Han}{0,3}|\p{Script=Han}{3,4})[」』》）】。，！？、]*$/u;
+const chineseEnd = /(?:[「《〈]\p{Script=Han}{1,6}[」》〉]\p{Script=Han}{0,3}|\p{Script=Han}{3,4})[」』》〉）】。，！？、]*$/u;
 const englishEnd = /(?<= )[a-zA-Z’'-]{1,10} [a-zA-Z’'-]{1,6}[.!?,”]*$/u;
 const tail = prose && (text.match(chineseEnd) ?? text.match(englishEnd))?.[0];
 const content = tail ? text.slice(0, -tail.length) : text;
