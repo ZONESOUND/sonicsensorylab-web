@@ -56,8 +56,8 @@ clips:
       zh: "裝置內部的橙色培養液、探頭與下方的資料螢幕。"
 pdf:
   file: "culture-loop-booklet.pdf"
-  en: "Po-Hao Chi and Rae Hsu wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
-  zh: "紀柏豪與徐叡平以光州的訪談與網路資料為素材，寫成短篇小說〈The word for well is stomach〉。"
+  en: "We drew on interviews in Gwangju to write a short story about two wells. When Kimmy was a child, families lowered jars of kimchi into an old well for the winter. Years later, she hears her late mother’s voice coming from the second well, a machine she built with a researcher."
+  zh: "我們以光州的訪談為素材，寫了一篇關於兩口井的短篇小說。Kimmy 小時候，家家戶戶把泡菜甕吊進井裡過冬。多年後，她和一位研究員造了「第二口井」，從井裡聽見已故母親的聲音。"
 gallery:
   - image: ../../assets/works/culture-loop-facade-retouched.png
     wide: true
@@ -76,9 +76,15 @@ gallery:
     frame: { x: 4, y: 3, width: 94, height: 63 }
     en: "“The word for well is stomach” in English and Korean."
     zh: "小冊內頁，〈The word for well is stomach〉英韓對照。"
+  - image: ../../assets/works/culture-loop-festival.jpg
+    en: "At the entrance to the Gwangju Kimchi Festival, October 2026."
+    zh: "2026 年 10 月，團隊在光州泡菜節入口合影。"
   - image: ../../assets/works/culture-loop-research.jpg
-    en: "Fieldwork in Gwangju, October 2026. The team visits the exhibition area at the World Institute of Kimchi."
-    zh: "2026 年 10 月，團隊在光州世界泡菜研究所參觀展示區。"
-  - image: ../../assets/works/culture-loop-wikim.jpg
-    en: "A conversation with researchers at the institute about how they assess fermentation."
-    zh: "團隊與研究人員討論如何判斷泡菜的發酵程度。"
+    en: "Visiting the World Institute of Kimchi in Gwangju."
+    zh: "參觀光州世界泡菜研究所的展示區。"
+  - image: ../../assets/works/culture-loop-interview.webp
+    en: "Researchers at the institute discuss how they assess fermentation."
+    zh: "研究人員分享判斷泡菜發酵程度的方法。"
+  - image: ../../assets/works/culture-loop-kimchi.jpg
+    en: "Cabbage kimchi fermenting in an earthenware jar."
+    zh: "陶甕裡正在發酵的白菜泡菜。"
