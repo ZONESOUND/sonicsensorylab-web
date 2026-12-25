@@ -172,6 +172,13 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
   gap: clamp(12px, 3vw, var(--gap));
 }
 .clip.paired img { display: block; width: 100%; height: auto; }
+.supplement { border-top: 1px solid #aaa; }
+.supplement summary { padding: 18px 0; cursor: pointer; text-wrap: pretty; }
+.supplement summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.supplement[open] { padding-bottom: 28px; }
+.supplement .gallery { margin: 12px 0 0; }
+.supplement .link, .supplement p { font-size: 14px; }
+.supplement p { margin: .5em 0 0; color: var(--soft); }
 .gallery { margin-bottom: 60px; }
 .photo-row { display: flex; gap: var(--gap); margin: 0 auto 36px; max-width: min(100%, calc(max(64svh, 520px) * var(--ratio) + var(--gap))); }
 .photo-row:not(.panorama):has(> :only-child) { max-width: min(100%, 760px, calc(max(74svh, 500px) * var(--ratio))); }

@@ -4,6 +4,7 @@ import type { CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { filterOf } from '../tags';
 import Card from './Card.astro';
+import WorkGallery from './WorkGallery.astro';
 import Inline from './Inline.astro';
 import { plain } from '../editorial';
 import { ui, url, works, type Lang } from '../i18n';
@@ -19,23 +20,6 @@ const videos = await Promise.all(clips.map(async clip => ({
   widePhoto: clip.beside && clip.beside.image.width > clip.beside.image.height,
   still: await getImage({ src: clip.poster, width: Math.min(1280, clip.poster.width) }),
 })));
-// Size each frame from its original image. Only explicitly framed photos are cropped.
-type Photo = (typeof gallery)[number];
-const ratio = ({ image, frame, sequence }: Photo) => sequence
-  ? [image, ...sequence].reduce((sum, still) => sum + still.width / still.height, 0)
-  : (image.width / image.height) * (frame ? frame.width / frame.height : 1);
-const rows: Photo[][] = [];
-function addRows(group: Photo[]) {
-  while (group.length) rows.push(group.splice(0, group.length === 3 ? 3 : 2));
-}
-const group: Photo[] = [];
-for (const photo of gallery) {
-  if (photo.wide) {
-    addRows(group);
-    rows.push([photo]);
-  } else group.push(photo);
-}
-addRows(group);
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
 const labels = t.details;
@@ -133,27 +117,15 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
         </div>
       ))}
     </div>}
-    {rows.length > 0 && <div class="gallery">{rows.map(row => (
-      <div class:list={['photo-row', { panorama: row[0].wide }]} style={`--ratio: ${row.reduce((n, g) => n + ratio(g), 0)}`}>
-        {row.map(g => <figure style={`--share: ${ratio(g)}`}>
-          {g.sequence ? (
-            <div class="still-sequence">
-              {[g.image, ...g.sequence].map(still => (
-                <Image src={still} alt="" quality={93} style={`flex: ${still.width / still.height} 1 0px`} />
-              ))}
-            </div>
-          ) : g.frame ? (
-            <div class="photo-frame">
-              <Image src={g.image} alt="" widths={[...[640, 1000, 1600].filter(w => w < g.image.width), Math.min(2200, g.image.width)]}
-                sizes={g.wide ? '(max-width: 1400px) 165vw, 2100px' : '(max-width: 700px) 100vw, 600px'}
-                style={`width: ${10000 / g.frame.width}%; transform: translate(-${g.frame.x}%, -${g.frame.y}%)`} />
-            </div>
-          ) : <Image src={g.image} alt="" widths={g.wide ? [640, 1000, 1400, g.image.width] : [640, 1000, 1600]}
-            quality={g.wide ? 91 : undefined} sizes={g.wide ? '(max-width: 1400px) 100vw, 1280px' : '(max-width: 700px) 100vw, 65vw'} />}
-          <figcaption><Inline text={g[lang]} /></figcaption>
-        </figure>)}
-      </div>
-    ))}</div>}
+    <WorkGallery gallery={gallery} lang={lang} />
+    {work.data.supplements.map(item => (
+      <details class="supplement">
+        <summary>{item[lang]}</summary>
+        <WorkGallery gallery={item.gallery} lang={lang} />
+        {item.source && <a class="link" href={item.source.href}>{item.source[lang]}</a>}
+        {item.credit && <p>{item.credit[lang]}</p>}
+      </details>
+    ))}
     {film && <figure class="wide">
       <a class="film" href={`https://www.youtube.com/watch?v=${film.youtube}`} aria-label={`${plain(film[lang])} ${t.watch}`}><Image src={film.image} alt="" widths={[640, 1000, 1600]} sizes="(max-width: 1400px) 100vw, 1280px" /></a>
       <figcaption><Inline text={film[lang]} /> <a class="link" href={`https://www.youtube.com/watch?v=${film.youtube}`}>{t.watch}</a></figcaption>

@@ -16,42 +16,8 @@ const file = z.string().regex(/^[\w.-]+$/); // a file in public/
 
 const works = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/works' }),
-  schema: ({ image }) => z.object({
-    tags: z.array(z.enum(tags)).min(1),
-    start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
-    byRole: z.enum(['artist', 'artists', 'instructor', 'instructors', 'speakers', 'facilitators', 'moderator', 'curator', 'team']).optional(),
-    festival: z.object(caption).strict().optional(),
-    programme: z.object(caption).strict().optional(),
-    period: z.string().optional(), // overall project period if date refers to its exhibition
-    exhibition: z.object(caption).strict().optional(),
-    date: z.string(), // shown on the page
-    place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
-    time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
-    image: image(),
-    imageCaption: z.object(caption).strict().optional(),
-    cardTitle: z.object(caption).strict().optional(),
-    cardImage: image().optional(), // keep the original hero on the work page
-    cardCrop: z.object({
-      zoom: z.number().min(1).max(2), x: z.number(), y: z.number(),
-    }).strict().refine(({ zoom, x, y }) => Math.max(Math.abs(x), Math.abs(y)) <= 50 * (zoom - 1)).optional(),
-    cardPosition: z.enum(['center', 'top', 'bottom', 'left', 'right']).default('center'),
-    poster: z.boolean(), // preserve small type and linework at higher export quality
-    partOf: reference('works').optional(), // the larger project; that page lists this work in return
-    instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
-    en: text,
-    zh: text,
-    artists: z.array(z.object({
-      name: z.object(caption).strict(), bio: z.object(caption).strict(),
-    }).strict()).default([]),
-    reading: z.array(z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict()).default([]),
-    sessions: z.array(z.object({ when: z.string().min(1), ...caption }).strict()).default([]),
-    clips: z.array(z.object({
-      file, poster: image(), ...caption,
-      beside: z.object({ image: image(), ...caption }).strict().optional(),
-    }).strict()).default([]),
-    film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
-    pdf: z.object({ file, ...caption }).strict().optional(),
-    gallery: z.array(z.object({
+  schema: ({ image }) => {
+    const photo = z.object({
       image: image(), ...caption,
       wide: z.boolean().optional(),
       sequence: z.array(image()).min(1).optional(), // extra stills sharing one caption
@@ -60,9 +26,52 @@ const works = defineCollection({
         x: z.number().nonnegative(), y: z.number().nonnegative(),
         width: z.number().positive(), height: z.number().positive(),
       }).strict().refine(r => r.x + r.width <= 100 && r.y + r.height <= 100).optional(),
-    }).strict()).default([]),
-  }).strict().refine(w => !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
-    'A byline requires a role and names in both languages.'),
+    }).strict();
+    return z.object({
+      tags: z.array(z.enum(tags)).min(1),
+      start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
+      byRole: z.enum(['artist', 'artists', 'instructor', 'instructors', 'speakers', 'facilitators', 'moderator', 'curator', 'team']).optional(),
+      festival: z.object(caption).strict().optional(),
+      programme: z.object(caption).strict().optional(),
+      period: z.string().optional(), // overall project period if date refers to its exhibition
+      exhibition: z.object(caption).strict().optional(),
+      date: z.string(), // shown on the page
+      place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
+      time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
+      image: image(),
+      imageCaption: z.object(caption).strict().optional(),
+      cardTitle: z.object(caption).strict().optional(),
+      cardImage: image().optional(), // keep the original hero on the work page
+      cardCrop: z.object({
+        zoom: z.number().min(1).max(2), x: z.number(), y: z.number(),
+      }).strict().refine(({ zoom, x, y }) => Math.max(Math.abs(x), Math.abs(y)) <= 50 * (zoom - 1)).optional(),
+      cardPosition: z.enum(['center', 'top', 'bottom', 'left', 'right']).default('center'),
+      poster: z.boolean(), // preserve small type and linework at higher export quality
+      partOf: reference('works').optional(), // the larger project; that page lists this work in return
+      instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
+      en: text,
+      zh: text,
+      artists: z.array(z.object({
+        name: z.object(caption).strict(), bio: z.object(caption).strict(),
+      }).strict()).default([]),
+      reading: z.array(z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict()).default([]),
+      sessions: z.array(z.object({ when: z.string().min(1), ...caption }).strict()).default([]),
+      clips: z.array(z.object({
+        file, poster: image(), ...caption,
+        beside: z.object({ image: image(), ...caption }).strict().optional(),
+      }).strict()).default([]),
+      film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
+      pdf: z.object({ file, ...caption }).strict().optional(),
+      gallery: z.array(photo).default([]),
+      supplements: z.array(z.object({
+        ...caption,
+        gallery: z.array(photo).min(1),
+        source: z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict().optional(),
+        credit: z.object(caption).strict().optional(),
+      }).strict()).default([]),
+    }).strict().refine(w => !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
+      'A byline requires a role and names in both languages.');
+  },
 });
 
 export const collections = { works };
