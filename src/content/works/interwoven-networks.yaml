@@ -11,18 +11,20 @@ instagram: C9PNVaCSkKw
 en:
   title: "Interwoven Networks"
   by: "Aarti Sunder, Marisa Morán Jahn"
+  summary: "Aarti Sunder and Marisa Morán Jahn examine the labour behind digital networks, from online image labelling to copper mining."
   body:
-    - "*Interwoven Networks* followed two kinds of work behind digital services and devices, from processing data online to mining copper."
-    - "**Aarti Sunder**’s *Ghost Cut: Some Clear Pixels Amongst Many Black Boxes* looked at Amazon Mechanical Turk, a website where people are paid to complete small tasks such as labelling images. Sunder examined how people working alone on separate tasks contribute to the same pool of data."
-    - "In her series of digital prints *Copperscapes*, **Marisa Morán Jahn** traced the history of copper use and the lasting effects of mining on the health of workers and their communities in the Global South."
+    - "At Sonic Sensory Lab, *Interwoven Networks* examined the labour behind digital networks, from labelling images online to mining copper for electronic devices."
+    - "**Aarti Sunder**’s *Ghost Cut: Some Clear Pixels Amongst Many Black Boxes* focused on Amazon Mechanical Turk. The platform divides large jobs into small tasks paid by the piece, allowing workers who rarely meet to build a shared collection of data."
+    - "In her digital prints *Copperscapes*, **Marisa Morán Jahn** traced the history of copper use and the lasting effects of mining on the health of workers and their communities in the Global South."
   credits:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "網絡編織"
   by: "Aarti Sunder、Marisa Morán Jahn"
+  summary: "Aarti Sunder 與 Marisa Morán Jahn 從線上資料標記與銅礦開採，探討數位網路背後的勞動條件。"
   body:
-    - "「網絡編織」從兩種工作談起，一種是在網路上整理資料，另一種是開採電子設備所需的銅。"
-    - "**Aarti Sunder** 的《鬼影剪輯：許多黑盒子中的一些清晰像素》以亞馬遜的線上接案平台 Mechanical Turk 為題。平台把標記圖片等工作拆成小任務，讓各地的工作者按件計酬。作品關注的是，這些各自工作、彼此很少接觸的人，如何一起完成龐大的資料蒐集與整理工作。"
+    - "聲化感官實驗室在「網絡編織」中並置兩件作品，從線上平台的資料標記到電子設備所需的銅礦開採，探討維持數位網路運作的勞動條件。"
+    - "**Aarti Sunder** 的《鬼影剪輯：許多黑盒子中的一些清晰像素》聚焦亞馬遜的接案平台 Mechanical Turk。平台將標記圖片等工作拆成按件計酬的小任務，讓分散各地、彼此很少接觸的人共同完成大規模的資料整理。"
     - "**Marisa Morán Jahn** 的數位版畫《銅色景觀》從銅的使用歷史追溯到礦區，呈現採礦對全球南方的礦工與當地居民健康造成的長期影響。"
   credits:
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
@@ -46,3 +48,4 @@ reading:
   - href: https://zonesoundcreative.com/blog/copperscapes
     en: "Marisa Morán Jahn · *Copperscapes*"
     zh: "Marisa Morán Jahn《銅色景觀》作品介紹"
+related: [nodal-narratives-of-the-deep-sea]

@@ -6,8 +6,30 @@ const thumbnails = new Set();
 const dist = 'dist', base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 const pages = globSync('**/*.html', { cwd: dist });
 const errors = pages.length ? [] : ['no pages: build first']; let links = 0;
+const origin = new URL(process.env.SITE_URL || 'https://sonicsensorylab.art').origin;
+const sitemap = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
+const locations = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+const remaining = new Set(locations);
+if (remaining.size !== locations.length) errors.push('Duplicate sitemap URLs');
+const robots = readFileSync(join(dist, 'robots.txt'), 'utf8');
+if (!base && (!robots.includes('Sitemap: ' + origin + '/sitemap.xml') || robots.includes('Disallow: /'))) {
+  errors.push('Invalid production robots.txt');
+}
+const titles = new Set(), descriptions = new Set();
 for (const p of pages) {
   const html = readFileSync(join(dist, p), 'utf8');
+  if (html.includes('<header ')) {
+    const path = origin + base + '/' + p.replace(/index\.html$/, '');
+    if (!remaining.delete(path)) errors.push(p + ': missing in sitemap');
+    if (!html.includes(`rel="canonical" href="${path}"`)) errors.push(p + ': wrong canonical');
+    if (!base && html.includes('content="noindex"')) errors.push(p + ': unexpected noindex');
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    if (!title || titles.has(title)) errors.push(p + ': missing or repeated title');
+    if (!description || descriptions.has(description)) errors.push(p + ': missing or repeated description');
+    titles.add(title);
+    descriptions.add(description);
+  }
   const visibleText = html.replace(/<(style|script)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, '');
   const metadata = [...html.matchAll(/<(?:img|meta|video)\b[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].map(m => m[0]).join('');
   if (visibleText.includes('*') || metadata.includes('*')) errors.push(`${p}: unresolved editorial markup`);
@@ -41,11 +63,12 @@ for (const p of pages) {
   const twin = p.startsWith('zh/') ? p.slice(3) : 'zh/' + p;
   if (!pages.includes(twin)) errors.push(`${p}: no counterpart ${twin}`);
   if (!p.startsWith('zh/')) {
-    const text = html.replace(/<a class="lang"[\s\S]*?<\/a>/, '').replace(/<[^>]+>/g, ' ');
+    const text = html.replace(/<(style|script)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<a class="lang"[\s\S]*?<\/a>/, '').replace(/<[^>]+>/g, ' ');
     const zh = text.match(/[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+/g);
     if (zh) errors.push(`${p}: Chinese in English page: ${zh.slice(0, 3)}`);
   }
 }
+for (const url of remaining) errors.push('Unexpected sitemap URL: ' + url);
 for (const url of thumbnails) {
   const file = join(dist, decodeURIComponent(url.slice(base.length)));
   if (!existsSync(file)) { errors.push(`Missing thumbnail ${url}`); continue; }

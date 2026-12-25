@@ -9,17 +9,19 @@ partOf: scale-signal-spectrum
 en:
   title: "Modular Aeolian Harp Workshop"
   by: "Chucho Ocampo, Po-Hao Chi"
+  summary: "Chucho Ocampo and Po-Hao Chi taught participants in Hualien and Taipei to make portable harps played by wind or by walking."
   body:
-    - "An aeolian harp sounds when air flows across its strings. As the wind changes, different notes swell and fade. Even on a still day, walking with the instrument creates enough airflow to set the strings vibrating."
-    - "**Chucho Ocampo** and **Po-Hao Chi** led two versions of the workshop. Families built harps from everyday materials in Hualien. In Taipei, participants used the fabrication tools at Fablab Taipei to make parts for their instruments, then took them outside to try them while walking."
+    - "For *Scale, Signal, Spectrum*, **Chucho Ocampo** and **Po-Hao Chi** taught participants to make portable aeolian harps. Air flowing across the strings makes them vibrate. Even walking with the harp can set the strings sounding."
+    - "Families in Hualien built harps from everyday materials. In Taipei, participants made parts at Fablab Taipei, assembled the instruments and took them outdoors to hear how the sound changed as they walked."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "模組風弦琴工作坊"
   by: "Chucho Ocampo、紀柏豪"
+  summary: "Chucho Ocampo 與紀柏豪在花蓮與臺北帶領學員製作風弦琴，體驗走路時迎面而來的氣流如何讓琴弦發聲。"
   body:
-    - "風吹過琴弦，弦就會振動發聲，這是風弦琴的原理。風速和風向改變時，聽到的音高和音量也會跟著變化。拿著琴走路，迎面而來的氣流也能讓琴弦發出聲音。"
-    - "**Chucho Ocampo** 與**紀柏豪**在花蓮和臺北分別帶領兩種做法。在花蓮，親子一起用身邊容易取得的材料做琴。在臺北，學員使用台北自造實驗室的設備加工零件，組裝後再帶到戶外，邊走邊試。"
+    - "在「尺度・訊號・光譜」計畫中，**Chucho Ocampo** 與**紀柏豪**帶領學員製作能隨身攜帶的風弦琴。氣流吹過琴弦時會引起振動，拿著琴走路也能讓琴弦發聲。"
+    - "花蓮場的親子用日常材料一起做琴。臺北場的學員則在台北自造實驗室加工零件，組裝後帶到戶外，邊走邊試風向和步伐如何影響琴聲。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:

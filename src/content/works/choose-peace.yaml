@@ -9,12 +9,13 @@ poster: true
 en:
   title: "Fuck It All, Choose Peace."
   by: "Sara Chang"
+  summary: "In a series of mixed-media paintings, Sara Chang uses flowing lines and shifts in colour to explore moments of calm under everyday pressures."
   body:
-    - "**Sara Chang** brought together abstract paintings in mixed media, using flowing forms and shifts in colour to explore how she finds moments of calm under the pressures of daily life."
-    - "Chang enjoys surfing and is the founder of Moudan Art Studio."
+    - "In a series of mixed-media paintings at Sonic Sensory Lab, **Sara Chang**, founder of Moudan Art Studio, used flowing lines and shifts in colour to explore how she finds moments of calm under the pressures of daily life."
 zh:
   title: "Fuck It All, Choose Peace."
   by: "張蕾"
+  summary: "張蕾在聲化感官實驗室展出複合媒材繪畫，以流動的線條與色彩描繪在日常壓力下尋求平靜的經驗。"
   body:
-    - "**張蕾**在「Fuck It All, Choose Peace.」展出一系列複合媒材繪畫。她用流動的線條和色彩的變化，描繪自己在日常壓力下尋找平靜的經驗。"
-    - "張蕾是牡丹藝術基地創辦人，平時喜愛衝浪與繪畫。"
+    - "牡丹藝術基地創辦人**張蕾**在聲化感官實驗室展出一系列複合媒材繪畫。她以流動的線條與漸變的色彩，描繪自己在日常壓力下尋求平靜的經驗。"
+related: [residual-glow]

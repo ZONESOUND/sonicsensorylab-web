@@ -10,9 +10,10 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Starting from *Forkonomy()*: Queerness, South China Sea and Peer-to-Peer Networks"
   by: "Tzu-Tung Lee, Winnie Soon"
+  summary: "Can anyone own a millilitre of the South China Sea? Tzu-Tung Lee and Winnie Soon invite participants to propose rules for exchanging seawater."
   body:
-    - "How could someone buy or own one millilitre of the South China Sea? In *Forkonomy()*, **Tzu-Tung Lee** and **Winnie Soon** invited participants to propose ways of owning and exchanging seawater, opening a discussion about property rights and maritime borders."
-    - "The artists organised this forum as part of the work. Researchers in peer-to-peer networks, Austronesian cultures, gender and postcolonial studies, and the geopolitics of the South China Sea considered who gets to set the terms of ownership."
+    - "How could someone buy or own one millilitre of the South China Sea? In *Forkonomy()*, **Tzu-Tung Lee** and **Winnie Soon** invited participants to devise rules for owning, exchanging and managing seawater."
+    - "The artists convened a forum as part of the work. Speakers drew on marine conservation in Palau, queer theory and the geopolitics of the South China Sea to discuss who gets to set the terms of ownership."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -20,9 +21,10 @@ en:
 zh:
   title: "從《岔經濟（）》開始：酷兒、南海與對等網路"
   by: "李紫彤、孫詠怡"
+  summary: "李紫彤與孫詠怡從「如何擁有一毫升的南海」談起，邀請參與者一起擬定交換與管理海水的規則。"
   body:
-    - "「我們要如何購買或擁有一毫升的南海？」**李紫彤**與**孫詠怡**的《岔經濟（）》從這個提問出發，邀請參與者共同擬定持有、交換與管理海水的規則，探討海洋領土與財產權之間的關係。"
-    - "兩位藝術家將座談納入創作過程，邀請對等網路、南島文化、後殖民與性別研究，以及南海地緣政治等領域的研究者，從各自的觀點討論誰有權制定這些規則。"
+    - "「我們要如何購買或擁有一毫升的南海？」**李紫彤**與**孫詠怡**的《岔經濟（）》邀請參與者共同擬定持有、交換與管理海水的規則，探討海洋領土與財產權之間的關係。"
+    - "兩位藝術家將圓桌論壇納入創作過程。與談人從帛琉的海洋保護經驗、酷兒理論與南海的地緣政治出發，討論誰能參與制定這些規則。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -41,3 +43,4 @@ reading:
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
+related: [interwoven-networks]

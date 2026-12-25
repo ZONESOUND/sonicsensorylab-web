@@ -10,9 +10,10 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "*Diffusion Couple*: From Cross-disciplinary Incubation to Curatorial Practice"
   by: "Ya-Ling Huang, Chen-An Lee, Yi-Li Liu"
+  summary: "Ya-Ling Huang, Chen-An Lee and Yi-Li Liu discuss how two years of collaboration led to Diffusion Couple at the Kaohsiung Museum of Fine Arts."
   body:
-    - "This talk looked at *Diffusion Couple*, an exhibition held at the Kaohsiung Museum of Fine Arts in 2023. It grew out of a national programme that supported nine teams working across art and technology for two years."
-    - "Curator **Ya-Ling Huang** described how research from different fields was brought into one exhibition. Artist **Chen-An Lee** spoke about a project on the natural and the artificial, and **Yi-Li Liu** about one that pairs dancers with a robotic arm."
+    - "In 2023, *Diffusion Couple* brought two years of work by nine teams of artists and researchers to the Kaohsiung Museum of Fine Arts. In this talk for *Convergence*, curator **Ya-Ling Huang** discussed how to exhibit such different approaches to research together."
+    - "**Chen-An Lee** examined how technology shapes the distinction between natural and artificial environments. **Yi-Li Liu** discussed the relationship between programming and choreography in a performance pairing dancers with a robotic arm."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -20,9 +21,10 @@ en:
 zh:
   title: "科技藝術跨域專案與「擴散耦」：從跨領域培力到策展實踐"
   by: "黃雅玲、李宸安、劉以立"
+  summary: "黃雅玲、李宸安與劉以立以高雄市立美術館的「擴散耦」為例，談藝術家與研究團隊兩年間的合作如何成為一場展覽。"
   body:
-    - "講座以 2023 年在高雄市立美術館展出的「擴散耦」為題。展覽來自國科會的科技藝術跨域計畫，該計畫支持九組團隊進行為期兩年的研究。"
-    - "策展人**黃雅玲**分享如何把不同領域的研究放進同一個展覽。藝術家**李宸安**介紹探討自然與人為關係的「異自然」，**劉以立**介紹讓舞者與機械手臂共舞的「島嶼演繹」。"
+    - "「擴散耦」將九組藝術家與研究團隊歷時兩年的合作帶進高雄市立美術館。在「匯聚」系列講座中，策展人**黃雅玲**回顧如何將各組不同的研究方法呈現在同一個展覽裡。"
+    - "藝術家**李宸安**以「異自然」計畫討論科技如何改變人們對自然與人工環境的區分。**劉以立**則從「島嶼演繹」中舞者與機械手臂的共舞，談編舞與程式設計的關係。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -44,3 +46,4 @@ reading:
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
+related: [scientists-artists-prototyping-room]

@@ -9,26 +9,32 @@ instagram: DO-hDo6E2bj
 en:
   title: "Beat by Bit"
   by: "Zone Sound Creative × Earthing Way"
+  summary: "Zone Sound Creative and Earthing Way turned everyday objects into an instrument that passers-by could play from their phones outside the lab."
   body:
-    - "Visitors could play *Beat by Bit* on their phones, even from the pavement outside the lab. Each command set a physical object vibrating. Triggering several objects in succession produced a rhythm shaped by the materials themselves."
-    - "The work was first shown at the New Taipei City Arts Center in August 2025. **Zone Sound Creative** and **Earthing Way** rearranged the objects for the window at Sonic Sensory Lab."
+    - "For *Beat by Bit*, **Zone Sound Creative** and **Earthing Way** turned everyday objects into an instrument played from a phone. Players build rhythms by setting objects of different shapes and materials vibrating in sequence."
+    - "After the August 2025 exhibition at New Taipei City Arts Center, the two teams adapted the instrument for the window at Sonic Sensory Lab. Passers-by could play from the pavement and see which object was making each sound."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "生音點滴"
   by: "融聲創意 × 地衣荒物"
+  summary: "融聲創意與地衣荒物將日常器物組成一件樂器。路人可以隔著聲化感官實驗室的櫥窗，用手機演奏《生音點滴》。"
   body:
-    - "在聲化感官實驗室的櫥窗外，路人用手機就能演奏《生音點滴》。每次觸發，裝置都會帶動一件日常物品振動發聲。接連觸發不同物件，就能用各種材質的聲響組成節奏。"
-    - "作品於 2025 年 8 月在新北市藝文中心展出。9 月移到實驗室時，**融聲創意**和**地衣荒物**依照櫥窗的大小重新安排物件的位置。"
+    - "**融聲創意**與**地衣荒物**將日常器物組成一件可以用手機演奏的樂器《生音點滴》。演奏者可以讓不同的器物依序振動發聲，用金屬鍋具等物件各自的音色編排節奏。"
+    - "2025 年 8 月在新北市藝文中心展出後，兩個團隊為聲化感官實驗室的櫥窗重新安排了這組樂器。路人隔著玻璃就能用手機演奏，看到每個聲音來自哪件物品。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
-  - image: ../../assets/works/beat-1.jpg
-    en: "Objects mounted on individual stands at New Taipei City Arts Center, August 2025."
-    zh: "以立架分別固定的發聲物件，2025 年 8 月於新北市藝文中心。"
   - image: ../../assets/works/beat-2.jpg
     en: "Detail of a suspended metal vessel."
     zh: "懸吊的金屬器皿局部。"
   - image: ../../assets/works/beat-3.jpg
     en: "A tube runs from a small reservoir down the back of a metal pan."
     zh: "金屬鍋具背面的容器與導管。"
+supplements:
+  - en: "Previous exhibition · New Taipei City Arts Center, August 2025"
+    zh: "過往展出紀錄 · 新北市藝文中心，2025 年 8 月"
+    gallery:
+      - image: ../../assets/works/beat-1.jpg
+        en: "Objects mounted on individual stands at New Taipei City Arts Center, August 2025."
+        zh: "以立架分別固定的發聲物件，2025 年 8 月於新北市藝文中心。"

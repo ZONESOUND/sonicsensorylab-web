@@ -8,6 +8,7 @@ poster: false
 en:
   title: "Resonance of Moisture"
   by: "Po-Hao Chi"
+  summary: "Po-Hao Chi connects household damp and flood control in Xizhi through field recordings and vibrations that change with gallery humidity."
   body:
     - "*Resonance of Moisture* grew out of **Po-Hao Chi**’s life in Xizhi and his fieldwork with the local group Rexizhi on *Traceability*. Chi drew a connection between the dehumidifier running day and night in his home and the pumping stations that protect the neighbourhood from flooding along the Keelung River."
     - "In March 2024, Sonic Sensory Lab presented a new version at Taipei Music Center as part of its exhibition programme on local culture and environmental memory. Chi combined field recordings made above and below the water with low tones that changed with the humidity in the gallery. A speaker mounted beneath the pool sent ripples across the surface."
@@ -16,6 +17,7 @@ en:
 zh:
   title: "潮濕的共鳴"
   by: "紀柏豪"
+  summary: "紀柏豪從汐止的日常防潮與基隆河畔的防洪設施出發，在聲化感官實驗室以田野錄音、展場濕度與水面振動重現《潮濕的共鳴》。"
   body:
     - "《潮濕的共鳴》源於**紀柏豪**在汐止的生活經驗，延續了他與在地團隊返腳咖合作的「溯源計畫」。從家中日夜運轉的除濕機到基隆河畔的抽水站，作品探討日常防潮與城市防洪之間的關係。"
     - "2024 年 3 月，聲化感官實驗室以「在地文化與環境記憶」為策展主題，在臺北流行音樂中心重新展出這件作品。紀柏豪將河岸與水下錄音融入裝置。隨展場濕度變化的低頻聲響，透過水池下方的共振喇叭在水面激起波紋。"
@@ -74,3 +76,4 @@ supplements:
     credit:
       en: "Supported by the Ministry of Culture, Taiwan"
       zh: "本場展覽贊助單位：文化部"
+related: [traceability, the-notice]

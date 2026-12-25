@@ -12,7 +12,20 @@ const { lang, path = '', title, description, image, current, home = false } = As
 const t = ui[lang];
 const other: Lang = lang === 'en' ? 'zh' : 'en';
 const abs = (p: string) => new URL(p, Astro.site).href;
-const full = title ? `${title} | ${t.name}` : t.name;
+const full = title ? `${title.replace(/\s+/g, ' ')} | ${t.name}` :
+  lang === 'zh' ? '聲化感官實驗室｜臺北聲音藝術展覽與工作坊' : 'Sonic Sensory Lab | Sound Art Exhibitions and Workshops in Taipei';
+const root = abs(url('en'));
+const org = root + '#lab';
+const identity = home && {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': root + '#website', url: root, name: ui.en.name, alternateName: ui.zh.name,
+      inLanguage: ['en', 'zh-Hant'], publisher: { '@id': org } },
+    { '@type': 'Organization', '@id': org, name: ui.en.name, alternateName: ui.zh.name, url: root,
+      sameAs: [contact.instagram], email: contact.email, foundingDate: '2023',
+      parentOrganization: { '@type': 'Organization', name: ui.en.company, url: contact.site } },
+  ],
+};
 ---
 <!doctype html>
 <html lang={t.htmlLang}>
@@ -28,6 +41,9 @@ const full = title ? `${title} | ${t.name}` : t.name;
     <link rel="alternate" hreflang="en" href={abs(url('en', path))} />
     <link rel="alternate" hreflang="zh-Hant" href={abs(url('zh', path))} />
     <link rel="alternate" hreflang="x-default" href={abs(url('en', path))} />
+    {identity && <script is:inline type="application/ld+json" set:html={JSON.stringify(identity).replace(/</g, '\\u003c')} />}
+    <meta property="og:site_name" content={t.name} />
+    <meta property="og:locale" content={lang === 'zh' ? 'zh_TW' : 'en_US'} />
     <meta property="og:title" content={full} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />

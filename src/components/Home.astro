@@ -8,7 +8,9 @@ const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const all = await works();
 ---
-<Base lang={lang} description={t.lead} image={all[0].data.image.src} current="work" home>
+<Base lang={lang} description={lang === 'zh'
+  ? '聲化感官實驗室在臺北流行音樂中心經營計畫空間，透過展覽、田野調查與工作坊，探索聲響化、聲音介入與聽覺多樣性。'
+  : 'Sonic Sensory Lab presents sound art at Taipei Music Center in Taiwan. Explore exhibitions, workshops and research on sonification and aural diversity.'} image={all[0].data.image.src} current="work" home>
   <div class="top">
     <div class="art"><h1 class="big">{t.name}</h1></div>
     <p class="intro"><Inline prose text={t.lead.replace(t.name, '**'+t.name+'**')} /></p>

@@ -7,6 +7,7 @@ import { tags } from './tags';
 const text = z.object({
   title: z.string().min(1),
   by: z.string().optional(),
+  summary: z.string().min(1).optional(),
   body: z.array(z.string().min(1)).min(1),
   credits: z.array(z.string().min(1)).default([]),
 }).strict();
@@ -47,6 +48,7 @@ const works = defineCollection({
       }).strict().refine(({ zoom, x, y }) => Math.max(Math.abs(x), Math.abs(y)) <= 50 * (zoom - 1)).optional(),
       cardPosition: z.enum(['center', 'top', 'bottom', 'left', 'right']).default('center'),
       poster: z.boolean(), // preserve small type and linework at higher export quality
+      related: z.array(reference('works')).default([]),
       partOf: reference('works').optional(), // the larger project; that page lists this work in return
       instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
       en: text,

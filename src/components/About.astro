@@ -12,7 +12,9 @@ const publications = [
   { cover: undertone, title: 'UNDERTONE Vol.1', year: 2024, file: 'undertone-vol1.pdf' },
 ];
 ---
-<Base lang={lang} path="about/" title={t.about} description={t.intro} current="about">
+<Base lang={lang} path="about/" title={t.about} description={lang === 'zh'
+  ? '聲化感官實驗室由融聲創意於 2023 年成立。認識實驗室在臺北的計畫空間、國際合作、出版品與聯絡方式。'
+  : 'Founded in 2023 and run by Zone Sound Creative, Sonic Sensory Lab works across sound and technology in Taiwan. Find our partners, publications and contact details.'} current="about">
   <div class="about-grid">
     <div class="about-info">
       <h1>{t.about}</h1>

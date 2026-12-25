@@ -10,17 +10,19 @@ instagram: C8EvTaCy2fF
 en:
   title: "Residual Glow"
   by: "Sara Chang"
+  summary: "Sara Chang turned plastic bottles, fishing nets and needles collected along Taiwan’s coast into a light installation that responds to sound."
   body:
-    - "For *Residual Glow*, **Sara Chang** turned plastic bottles, fishing nets and discarded needles collected along the coast of Taiwan into a sculpture that resembled a household lamp. Strips of light illuminated the debris, which the Taiwan Environmental Information Association supplied."
-    - "Chang is a surfer, painter and founder of Moudan Art Studio. She usually works with abstract forms in mixed media."
+    - "In **Sara Chang**’s *Residual Glow*, a lamp-like sculpture responds to the sounds around it. Strips of light illuminate plastic bottles, fishing nets and discarded needles gathered along Taiwan’s coast."
+    - "For Sonic Sensory Lab’s programme on local culture and environmental memory, Chang assembled debris collected by the Taiwan Environmental Information Association into the familiar form of a household object."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "餘光"
   by: "張蕾"
+  summary: "張蕾將臺灣沿海蒐集的塑膠瓶、漁網與針頭重新組裝，製成隨周遭聲音變化的燈光裝置。"
   body:
-    - "在「餘光」展覽中，**張蕾**把臺灣沿海撿拾的塑膠瓶、漁網和針頭重新組裝，加入燈條，做成一件看起來像家用燈具的雕塑。這批海洋廢棄物由台灣環境資訊協會提供。"
-    - "張蕾是牡丹藝術基地創辦人，喜愛衝浪與繪畫，平時以複合媒材創作抽象作品。"
+    - "在「餘光」展覽中，**張蕾**讓燈光裝置隨周遭的聲音變化。作品外形近似家用燈具，燈條照亮的塑膠瓶、漁網與針頭，都來自臺灣沿海。"
+    - "聲化感官實驗室以「在地文化與環境記憶」為題展出這件作品。張蕾將台灣環境資訊協會長期蒐集的海洋廢棄物重新組裝，讓觀眾從熟悉的家用品中辨認出日常消費留在海岸的痕跡。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
@@ -36,3 +38,4 @@ gallery:
   - image: ../../assets/works/glow-4.jpg
     en: "The painting and the objects collected on the coast."
     zh: "圓形畫作與海岸拾得物的展場配置。"
+related: [resonance-of-moisture]

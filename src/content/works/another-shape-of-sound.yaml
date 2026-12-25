@@ -8,18 +8,20 @@ poster: true
 partOf: place-making-music
 en:
   title: "Another Shape of Sound"
+  summary: "Instruments made from familiar objects and a score played by bicycle offer two approaches to making music together across differences in hearing."
   body:
-    - "How might instruments and scores accommodate differences in the ways people hear and listen? *Another Shape of Sound* presented two collaborative projects from Zone Sound Creative’s research into aural diversity."
-    - "Older adults and young volunteers drew on personal stories to build instruments from familiar objects. In *Place Making Music*, ten participants composed a shared score for the streets of Taipei. Riders performed it by choosing their own paths through the neighbourhood on a sonic bike."
+    - "How can people with different hearing experiences make music together? At Sonic Sensory Lab, *Another Shape of Sound* presented two approaches to designing instruments and scores from Zone Sound Creative’s research into aural diversity."
+    - "Older adults and young volunteers drew on personal stories to build instruments from familiar objects. In *Place Making Music*, ten participants wrote a score on a map of Taipei. Riders performed it by choosing their own routes on a sonic bike."
   credits:
     - "Organizers: Zone Sound Creative and Sonic Sensory Lab"
     - "Advisor: Ministry of Culture, Taiwan"
     - "Sponsor: Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "聲音的另一種形狀"
+  summary: "從長者用日常物件製作的樂器到以街區為樂譜的聲響單車，展覽探討聽覺經驗各異的人如何一起創作音樂。"
   body:
-    - "每個人的聽覺經驗和聆聽習慣各有差異，樂器與樂譜的設計如何容納這些差異？「聲音的另一種形狀」呈現融聲創意「聽覺多樣性」計畫的階段成果，展出兩組由參與者共同設計的演奏方式。"
-    - "在「樂齡故事樂器」中，長者與青年志工從生活故事出發，選用熟悉的日常物件製作樂器。「地方創造音樂」則由十位參與者共同編寫一份以臺北街區為範圍的樂譜，騎乘聲響單車的人透過路線選擇，決定樂曲的進行。"
+    - "「聲音的另一種形狀」呈現融聲創意「聽覺多樣性」計畫的兩項成果。聲化感官實驗室邀請觀眾從樂器與樂譜的設計，思考聽覺經驗各異的人如何一起創作音樂。"
+    - "在「樂齡故事樂器」中，長者與青年志工以生活故事為題，用熟悉的日常物件製作樂器。「地方創造音樂」的十位參與者則將樂譜寫在臺北街區的地圖上，讓騎乘聲響單車的人選擇演奏的路線。"
   credits:
     - "主辦單位：融聲創意、聲化感官實驗室"
     - "指導單位：文化部"
@@ -41,3 +43,4 @@ reading:
   - href: https://zonesoundcreative.com/blog/another-shape-of-sound
     en: "Aural diversity and participatory music · Zone Sound Creative"
     zh: "聽覺多樣性與音樂共創 · 融聲創意"
+related: [body-electric]

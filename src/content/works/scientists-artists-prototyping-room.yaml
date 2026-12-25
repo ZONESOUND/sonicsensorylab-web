@@ -10,9 +10,10 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Scientists × Artists Prototyping Room"
   by: "Chia-Chen Kuo, Hsiu-Hui Chang, Wen-Chi Su, Jui-Lan Yao"
+  summary: "Two artists and two scientists compared research methods in a forum on collaboration across performance, computing and biomedical research."
   body:
-    - "In this panel, organised with the Coevolution Research Assembly, two scientists and two artists shared their work and looked for ways to collaborate."
-    - "The scientists came from the National Center for High-performance Computing and the National Laboratory Animal Center. They spoke about computing and cloud rendering for the stage, and about gene modification in biomedical research. Performing artist **Wen-Chi Su** talked about technology and the body, and visual artist **Jui-Lan Yao** about working with scientists and local communities."
+    - "Sonic Sensory Lab and the Coevolution Research Assembly invited two scientists and two artists to compare working methods and identify questions they might pursue together."
+    - "**Chia-Chen Kuo** discussed cloud computing for stage imagery and **Hsiu-Hui Chang** introduced the use of genetic modification in biomedical research. Performing artist **Wen-Chi Su** spoke about technology and the body. Visual artist **Jui-Lan Yao** reflected on working with scientists and local communities."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -20,9 +21,10 @@ en:
 zh:
   title: "科學家✕藝術家提案室"
   by: "郭嘉真、張小慧、蘇文琪、姚睿蘭"
+  summary: "聲化感官實驗室與共演化研究隊邀請兩位科學家與兩位藝術家，從舞臺影像、生物醫學與表演討論合作的可能。"
   body:
-    - "這場圓桌論壇與共演化研究隊合作，邀請兩位科學家與兩位藝術家分享各自的工作，一起尋找合作的可能。"
-    - "國家高速網路與計算中心的**郭嘉真**介紹計算科學與雲端算圖在舞台上的應用，國家實驗動物中心的**張小慧**介紹生物醫學研究中的基因改造。表演藝術家**蘇文琪**談科技與身體，視覺藝術家**姚睿蘭**分享與科學家及在地社群合作的經驗。"
+    - "聲化感官實驗室與共演化研究隊在「匯聚」系列活動中，邀請兩位科學家與兩位藝術家從各自的研究與創作方法談起，討論可以共同發展的題目。"
+    - "**郭嘉真**介紹舞臺影像如何運用雲端運算，**張小慧**分享基因改造在生物醫學研究中的應用。表演藝術家**蘇文琪**談科技與身體的關係，視覺藝術家**姚睿蘭**則回顧與科學家及地方社群合作的經驗。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"

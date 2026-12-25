@@ -8,16 +8,19 @@ poster: true
 en:
   title: "3D Scanning Workshop"
   by: "Po-Hao Chi, Fifi Hu"
+  summary: "Po-Hao Chi, Fifi Hu and Liu Jen-Chieh explored how 3D scanning can document familiar buildings and objects in a changing neighbourhood."
   body:
-    - "A 3D scan records the shape of an object or a space as a digital model. **Po-Hao Chi** and **Fifi Hu** of Zone Sound Creative showed participants how to make a scan, inspect the model from different angles and adjust it afterwards."
-    - "**Liu Jen-Chieh** of Rexizhi joined the workshop to discuss changes in Xizhi, New Taipei City. The group considered what a model could tell future visitors about a place after its buildings or familiar objects had disappeared."
+    - "What can a 3D scan tell us about a place once it has changed? **Liu Jen-Chieh** of Rexizhi drew on the changing streets of Xizhi to discuss what a digital model can preserve of a familiar building or object."
+    - "**Po-Hao Chi** and **Fifi Hu** of Zone Sound Creative taught participants to scan objects, examine the digital models from different angles and correct their shapes."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "科技跨域工作坊：3D 掃描"
   by: "紀柏豪、胡貽斐"
+  summary: "紀柏豪、胡貽斐與返腳咖的劉人傑從汐止的街區變遷談起，帶領學員探索立體掃描能為地方留下哪些紀錄。"
   body:
-    - "立體掃描可以把物件或空間的形狀記錄成數位模型。融聲創意的**紀柏豪**與**胡貽斐**帶領學員操作掃描軟體，從不同角度檢視模型，再調整掃描結果。"
-    - "返腳咖的**劉人傑**帶來新北市汐止區的地方經驗。大家討論，當街上的建築或熟悉的物件消失後，留下來的模型能讓後來的人看到哪些細節。"
+    - "這場工作坊從汐止街區的變遷談起，探討立體掃描能為地方留下哪些紀錄。返腳咖的**劉人傑**以當地建築與日常物件為例，與學員討論一個地方消失後，還能從模型看出什麼。"
+    - "融聲創意的**紀柏豪**與**胡貽斐**帶領學員用掃描軟體建立立體模型，從不同角度檢視並修正模型。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+related: [traceability]

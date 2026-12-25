@@ -15,10 +15,11 @@ exhibition:
 en:
   title: "Culture Loop"
   by: "Lythologies (Hsu rae, Po-Hao Chi)"
+  summary: "At G.MAP in Gwangju, Lythologies uses differences between predicted and observed fermentation to compose with recorded voices and movement."
   body:
-    - "*Culture Loop* is a kinetic sound installation by **Lythologies**. At its centre is a living culture of lactic acid bacteria involved in kimchi fermentation. A translucent, organ-like body slowly rises and falls in the gallery. Light passes through the vessel holding the culture and casts shifting refractions and shadows on the floor and walls, while the recorded voices of researchers and participants in the *Gwangju Kimchi Festival* circulate through the space."
-    - "A computational model repeatedly predicts how fermentation will unfold. When the observed state later departs from the prediction, the intervals and overlaps between the voices change, and so does the movement of the suspended body. Heat produced by the computation is used to warm the culture again, so the machine that observes life also alters the conditions in which that life grows."
-    - "The work begins with two meanings of the word “culture”: the cultivation of microbes, and the culture people pass on to one another as stories. It asks how predictive technologies change the stories we tell about living processes, and what new stories appear where life departs from the model."
+    - "The title of **Lythologies**’ kinetic sound installation *Culture Loop* refers both to the bacterial culture that ferments kimchi and to the food traditions people pass on through stories."
+    - "At G.MAP in Gwangju, a translucent structure surrounding a vessel of live bacteria rises and falls amid the recorded voices of researchers and visitors to the *Gwangju Kimchi Festival*. A computer predicts how fermentation will progress. Differences between its predictions and the readings from the vessel change the movement of the installation and the way the voices overlap."
+    - "Heat from the computer warms the culture, altering the very conditions the model tries to predict."
   credits:
     - "Project management: Sophie Chen"
     - "Living cultures: developed and maintained by Critical Biology, Independent Artistic Research Laboratory, Seoul"
@@ -27,10 +28,11 @@ en:
 zh:
   title: "培養迴路"
   by: "Lythologies（徐叡平、紀柏豪）"
+  summary: "光州 G.MAP 展出的《培養迴路》將泡菜發酵的觀測值與電腦預測之間的差距，轉為人聲與懸吊裝置的動作。"
   body:
-    - "《培養迴路》是 **Lythologies** 的動態聲音裝置，以參與泡菜發酵的活體乳酸菌培養液為中心。半透明、宛如臟器的主體在展間中緩慢升降。光線穿過盛裝培養液的容器，在地面與牆上投下不斷變化的折射紋理與影子，研究者與「光州泡菜節」參與者的錄音人聲在空間中迴盪。"
-    - "計算模型反覆預測發酵將如何進行。當一段時間後觀測到的狀態偏離預測，人聲之間的間隔與重疊、懸吊主體的動作也隨之改變。計算產生的熱再用來溫暖培養液，觀察生命的機器因此也改變了生命生長的條件。"
-    - "作品從「culture」一詞的兩個意思出發：微生物的「培養」，以及人與人之間以故事相傳的「文化」。作品探問，預測技術如何改變我們講述生命過程的故事，而在生命偏離模型預測之處，又會出現什麼新的故事。"
+    - "**Lythologies** 的動態聲音裝置《培養迴路》從英文 culture 的雙重涵義出發，將微生物的「培養」與人們口耳相傳的飲食「文化」連繫起來。"
+    - "在光州媒體藝術平台 G.MAP，環繞乳酸菌培養槽的半透明裝置緩緩升降。研究者與「光州泡菜節」參與者的錄音在展間播放。發酵狀態與電腦預測之間的差距，決定了人聲如何交疊，也改變裝置的動作。"
+    - "電腦運算產生的熱又回到培養槽，改變了模型試圖預測的生長條件。"
   credits:
     - "專案執行：陳世瑋"
     - "活菌培養：Critical Biology，Independent Artistic Research Laboratory（首爾）"

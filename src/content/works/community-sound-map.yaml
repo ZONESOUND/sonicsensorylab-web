@@ -6,17 +6,19 @@ image: ../../assets/works/community-sound-map.jpg
 poster: false
 en:
   title: "Community Sound Map Workshop"
+  summary: "Young volunteers mapped the everyday sounds of a former military dependants’ village near Taipei Songshan Airport."
   body:
-    - "Young volunteers walked through a former military dependents’ village near Taipei Songshan Airport. They recorded everyday sounds and made notes about the places where they heard them."
-    - "Back at University Café, the group listened to the recordings together and placed them on a map. They discussed which sounds were familiar to residents and what had changed in the neighbourhood over time."
+    - "Sonic Sensory Lab and the Believe in Next Generation Association invited young volunteers to map the sounds of a former military dependants’ village near Taipei Songshan Airport."
+    - "Volunteers recorded everyday sounds and marked their locations on a map. Back at University Café, they listened together and discussed which sounds residents would recognise and how life in the neighbourhood had changed."
   credits:
     - "In collaboration with the Believe in Next Generation Association"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "聲音化社區生活地圖工作坊"
+  summary: "青年志工沿著松山機場附近眷村的街巷錄音、繪製聲音地圖，從日常聲響認識社區的變遷。"
   body:
-    - "青年志工走進臺北松山機場附近的眷村，沿途錄下日常生活的聲音，記下各段錄音所在的位置。"
-    - "回到相信世代 University Café，大家一起聽錄音，把聲音放回地圖上對應的街道和巷弄，討論哪些聲音是居民熟悉的，以及這一帶的生活如何隨時間改變。"
+    - "聲化感官實驗室與相信世代發展協會合作，邀請青年志工為臺北松山機場附近的眷村製作聲音地圖，從日常聲響認識社區的變遷。"
+    - "志工沿著街巷錄音，記下每段聲音的位置。回到相信世代 University Café 後，大家對照地圖重聽錄音，討論哪些聲音是居民熟悉的，這一帶的生活又有哪些改變。"
   credits:
     - "合作單位：相信世代發展協會"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
@@ -33,3 +35,4 @@ gallery:
   - image: ../../assets/works/community-sound-map-poster.jpg
     en: "Poster."
     zh: "海報。"
+related: [ecological-sound-map]

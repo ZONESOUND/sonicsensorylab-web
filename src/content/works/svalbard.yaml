@@ -11,8 +11,9 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Art and Sciences Practices on Svalbard"
   by: "Maggie Coblentz"
+  summary: "Maggie Coblentz hosts a conversation about testing instruments for lunar exploration, recording wild geese and making art on Svalbard."
   body:
-    - "On Svalbard, between mainland Norway and the North Pole, researchers test instruments for lunar exploration and record the movements of migrating birds. Artist **Maggie Coblentz** chaired an online conversation about working in the archipelago."
+    - "On the Norwegian archipelago of Svalbard, researchers test instruments for lunar exploration and study migrating birds. Artist **Maggie Coblentz** chaired an online conversation about fieldwork in the Arctic for *Convergence*."
     - "**Cody Paige** of the MIT Space Exploration Initiative described testing laser scanning techniques for mapping the Moon. **Patrick Chwalek** explained how his team used ten synchronised microphones to record geese from several directions."
     - "**Nancy Valladares** and **Hsu rae** of Lythologies presented *Stories Written by the Sky*. The discussion turned to the carbon footprint of travelling to the Arctic to make art."
   credits:
@@ -22,10 +23,11 @@ en:
 zh:
   title: "極地與太空：斯瓦巴群島上的科學與藝術實踐"
   by: "Maggie Coblentz"
+  summary: "Maggie Coblentz 邀請研究者與藝術家分享在斯瓦巴群島測試月球測繪工具、記錄雁鳴與創作的經驗。"
   body:
-    - "斯瓦巴群島位於挪威本土與北極之間。太空研究團隊在這裡測試地形測繪工具，聲音研究者則在同一片地景中記錄候鳥活動。由藝術家 **Maggie Coblentz** 主持的線上座談，從這些田野工作的差異談起。"
-    - "麻省理工學院太空探索計畫的 **Cody Paige** 介紹如何以雷射掃描地形，為月球探測測試立體測繪技術。**Patrick Chwalek** 分享團隊在野雁出沒的地方架設十支麥克風，同步錄下不同方向傳來的聲音。"
-    - "岩性合作社的 **Nancy Valladares** 與**徐叡平**介紹藝術計畫《Stories Written by the Sky》，並在討論中回應前往北極進行創作所產生的碳排放問題。"
+    - "挪威斯瓦巴群島是月球探測儀器的測試地點，也是候鳥研究的現場。藝術家 **Maggie Coblentz** 主持這場「匯聚」線上座談，邀請研究者與藝術家分享在北極工作的經驗。"
+    - "麻省理工學院太空探索計畫的 **Cody Paige** 介紹如何用雷射掃描測試月球地形測繪技術。**Patrick Chwalek** 則以十支同步錄音的麥克風，記錄從不同方向傳來的雁鳴。"
+    - "岩性合作社的 **Nancy Valladares** 與**徐叡平**介紹《Stories Written by the Sky》，並討論前往北極創作所產生的碳排放。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -50,3 +52,4 @@ gallery:
   - image: ../../assets/works/convergence-poster.jpg
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"
+related: [messages]
