@@ -13,7 +13,7 @@ en:
   by: "Po-Hao Chi"
   body:
     - "*Resonance of Moisture* grew out of **Po-Hao Chi**’s experience of living in Xizhi, New Taipei City. The exhibition asks how the everyday experience of dampness at home relates to the threat of flooding along the Keelung River and to the measures people take to control water at both scales."
-    - "Working with local communities, Chi visited riverbanks and water management facilities to record sounds above and below the water. He combined these recordings with synthesised sounds and rearranged short fragments of the recordings to explore how sound might evoke the memory of humidity. Humidifiers and dehumidifiers regulated the moisture in the gallery, while sensor readings shaped the low frequencies of the installation."
+    - "The work draws on fieldwork for *Traceability*, a collaboration with the local group Rexizhi. Chi visited pumping stations and culverts along the Keelung River and recorded sounds above and below the water. He combined these recordings with synthesised sounds and rearranged short fragments of the recordings to explore how sound might evoke the memory of humidity. Humidifiers and dehumidifiers regulated the moisture in the gallery, while sensor readings shaped the low frequencies of the installation."
     - "The exhibition opened at the Hong Foundation in December 2023 as part of the *Canopy Project*. In March 2024, Chi adapted the installation for Sonic Sensory Lab, placing two red-roofed houses in a shallow pool. A large transducer beneath the pool turned low frequencies into ripples on the water."
   credits:
     - "Sponsor of the exhibition at the Hong Foundation: Ministry of Culture, Taiwan"
@@ -23,27 +23,27 @@ zh:
   by: "紀柏豪"
   body:
     - "「潮濕的共鳴」源自**紀柏豪**在新北市汐止的生活經驗。從家中反覆出現的潮濕、滲水，到基隆河沿岸的洪患，人們如何在不同尺度上感受水的存在，又如何試圖控制它？"
-    - "藝術家與在地社群走訪河岸及水利設施，採集水面上下的聲音。這些錄音與電腦合成的水聲構成展覽的聲音素材。部分錄音經過切分與重組，用以探索記憶中的潮濕如何透過聲音重現。展場中的除濕機和加濕器調節空氣濕度，感測器的讀值則影響裝置發出的低頻聲響。"
-    - "這件裝置於 2023 年 12 月在洪建全基金會「雨棚計畫」展出。隔年 3 月移至聲化感官實驗室，紀柏豪依展場大小重新配置水池，在水池下方裝設大型共振喇叭，讓低頻聲響在水面上形成波紋。"
+    - "這件作品延續「溯源計畫」在汐止的田野調查。紀柏豪與在地團隊返腳咖沿基隆河走訪抽水站與涵洞，採集水面上下的聲音。這些錄音與電腦合成的水聲構成展覽的聲音素材。部分錄音經過切分與重組，用以探索記憶中的潮濕如何透過聲音重現。展場中的除濕機和加濕器調節空氣濕度，感測器的讀值則影響裝置發出的低頻聲響。"
+    - "裝置於 2023 年 12 月在洪建全基金會「雨棚計畫」展出。隔年 3 月移至聲化感官實驗室，紀柏豪依展場大小重新配置水池，在水池下方裝設大型共振喇叭，讓低頻聲響在水面上形成波紋。"
   credits:
     - "洪建全基金會展覽贊助單位：文化部"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
-  - image: ../../assets/works/moisture-lining.jpg
-    en: "Laying the waterproof liner at the Hong Foundation, December 21, 2023."
-    zh: "在洪建全基金會展場鋪設防水布，2023 年 12 月 21 日。"
-  - image: ../../assets/works/moisture-layout.jpg
-    en: "Testing the arrangement of the ceramic buildings before filling the pool, December 27."
-    zh: "注水前先排出陶屋的位置，12 月 27 日。"
-  - image: ../../assets/works/moisture-test.jpg
-    en: "Testing the mist installation on the eve of the opening, December 29."
-    zh: "12 月 29 日，開幕前的霧化測試。"
-  - image: ../../assets/works/moisture-tour.webp
-    en: "Opening tour at the Hong Foundation, December 30."
-    zh: "洪建全基金會開幕導覽，12 月 30 日。"
+  - image: ../../assets/works/moisture-riverbank.webp
+    en: "Participants recording underwater with microphones they built for *Traceability*, Keelung River, Xizhi, February 2023."
+    zh: "「溯源計畫」水下錄音。參與者帶著自製麥克風到汐止的基隆河畔採音，2023 年 2 月。"
+  - image: ../../assets/works/moisture-recording.webp
+    en: "A participant monitoring a field recording during the sound walk in Xizhi."
+    zh: "汐止水岸走讀途中，參與者用耳機監聽錄音。"
+  - image: ../../assets/works/moisture-yuanshanzi.jpg
+    en: "A guided visit to the Yuanshanzi Diversion Channel in Ruifang, June 2023."
+    zh: "「溯源計畫」團隊走訪瑞芳員山子分洪道，2023 年 6 月。"
+  - image: ../../assets/works/moisture-gauge.jpg
+    en: "A water level gauge beside a drainage channel at Yuanshanzi."
+    zh: "員山子分洪道的排水通道與水位尺。"
   - image: ../../assets/works/moisture-suspended.webp
-    en: "Dehumidifiers above the pool at the Hong Foundation."
-    zh: "懸吊在水池上方的除濕機。"
+    en: "Dehumidifiers suspended above the pool at the Hong Foundation."
+    zh: "洪建全基金會展場，除濕機懸吊在水池上方。"
   - image: ../../assets/works/moisture-ripples.webp
     en: "Ripples on the surface of the pool."
     zh: "水面振動形成的波紋。"
@@ -60,6 +60,9 @@ gallery:
     en: "Exhibition poster for Sonic Sensory Lab, Taipei Music Center."
     zh: "臺北流行音樂中心聲化感官實驗室展覽海報。"
 reading:
+  - href: https://zonesoundcreative.com/blog/listen-to-tsui-tng-kha
+    en: "Field recording along the Keelung River · *Traceability* (in Chinese)"
+    zh: "「溯源計畫」汐止水岸聲音探索工作坊 · 融聲創意"
   - href: https://zonesoundcreative.com/blog/resonance-of-moisture
     en: "Field recordings and sound design in *Resonance of Moisture*"
     zh: "「潮濕的共鳴」田野錄音與聲音設計 · 融聲創意"
