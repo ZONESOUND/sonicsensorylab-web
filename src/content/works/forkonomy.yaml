@@ -1,5 +1,8 @@
 tags: [talk]
 byRole: artists
+byPeople:
+  - { sort: "Lee", en: "Tzu-Tung Lee", zh: "李紫彤" }
+  - { sort: "Soon", en: "Winnie Soon", zh: "孫詠怡" }
 contributors:
   - { role: panelists, zh: "陳佩甄、陳玉苹、陳牧民", en: "Pei-Jean Chen, Yu-Ping Chen, Mumin Chen" }
 start: "2024-06-22"
@@ -11,7 +14,6 @@ poster: false
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Starting from *Forkonomy()*: Queerness, South China Sea and Peer-to-Peer Networks"
-  by: "Tzu-Tung Lee, Winnie Soon"
   summary: "Who can own a millilitre of the South China Sea? Artists Tzu-Tung Lee and Winnie Soon discuss Forkonomy() with three scholars."
   body:
     - "Who can own a millilitre of the South China Sea? In their project *Forkonomy()*, artists **Tzu-Tung Lee** and **Winnie Soon** invited participants to negotiate a contract for the ownership and exchange of seawater. At the roundtable, they discussed who gets to write those rules and how people might share control of the sea."
@@ -22,7 +24,6 @@ en:
     - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "從《岔經濟（）》開始：酷兒、南海與對等網路"
-  by: "李紫彤、孫詠怡"
   summary: "誰能擁有一毫升的南海？藝術家李紫彤與孫詠怡從《岔經濟（）》出發，與三位學者討論海洋的所有權與管理。"
   body:
     - "誰能擁有一毫升的南海？藝術家**李紫彤**與**孫詠怡**在《岔經濟（）》的工作坊中，邀請參與者共同擬定持有與交換海水的契約。兩人在圓桌論壇上從契約的制定過程談起，討論誰有權決定海洋的使用方式。"

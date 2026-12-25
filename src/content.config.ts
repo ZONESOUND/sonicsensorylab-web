@@ -5,7 +5,7 @@ import { tags } from './tags';
 
 // Both languages are required: a work missing either one fails the build.
 const role = z.enum([
-  'artist', 'artists', 'instructor', 'instructors', 'speaker', 'speakers', 'scientists',
+  'artist', 'artists', 'collective', 'instructor', 'instructors', 'speaker', 'speakers', 'scientists',
   'facilitators', 'moderator', 'panelist', 'panelists', 'curator', 'director', 'filmIntroduction', 'partner', 'team',
 ]);
 const text = z.object({
@@ -39,6 +39,8 @@ const works = defineCollection({
       tags: z.array(z.enum(tags)).min(1),
       start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
       byRole: role.optional(),
+      // Keep translations paired. The credit supplies its own key for compound surnames and aliases.
+      byPeople: z.array(z.object({ ...caption, sort: z.string().trim().min(1) }).strict()).min(2).optional(),
       contributors: z.array(z.object({ role, ...caption }).strict()).default([]),
       festival: z.object(caption).strict().optional(),
       programme: z.object(caption).strict().optional(),
@@ -78,8 +80,10 @@ const works = defineCollection({
         source: z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict().optional(),
         credit: z.object(caption).strict().optional(),
       }).strict()).default([]),
-    }).strict().refine(w => !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
-      'A byline requires a role and names in both languages.')
+    }).strict().refine(w => w.byPeople
+      ? !!w.byRole && !w.en.by && !w.zh.by
+      : !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
+      'Use a role with either byPeople or both translated bylines, never both formats.')
       .refine(w => {
         const roles = w.contributors.map(c => c.role);
         if (w.byRole) roles.push(w.byRole);

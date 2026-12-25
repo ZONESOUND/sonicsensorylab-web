@@ -1,5 +1,8 @@
 tags: [exhibition]
 byRole: artists
+byPeople:
+  - { sort: "Chi", en: "Po-Hao Chi", zh: "紀柏豪" }
+  - { sort: "Coblentz", en: "Maggie Coblentz", zh: "瑪姬・科布倫茨" }
 start: "2024-09-21"
 date: "2024.9.21–10.13"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -9,8 +12,7 @@ cardPosition: top
 poster: true
 en:
   title: "Cosmic Symbiosis | Art-Science Synergy"
-  by: "Maggie Coblentz, Po-Hao Chi"
-  summary: "Maggie Coblentz and Po-Hao Chi explore food and music in microgravity alongside archival material from MIT’s Center for Advanced Visual Studies."
+  summary: "Po-Hao Chi and Maggie Coblentz explore music and food in microgravity alongside archival material from MIT’s Center for Advanced Visual Studies."
   body:
     - "How does a change in gravity affect the way we eat or play music? *Cosmic Symbiosis* paired proposals for meals in space with an instrument tested in microgravity."
     - "Trained in industrial design, **Maggie Coblentz** has studied how people eat in weightlessness at the MIT Space Exploration Initiative. She presented *Gravity Proof* and *Unidentified Food Objects*, an illustrated collection of ideas for eating in space."
@@ -20,8 +22,7 @@ en:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "宇宙共生｜科藝匯聚"
-  by: "瑪姬・科布倫茨、紀柏豪"
-  summary: "瑪姬・科布倫茨與紀柏豪探討重力改變時，人們如何進食與演奏音樂。同期展出麻省理工學院先進視覺研究中心的檔案。"
+  summary: "紀柏豪與瑪姬・科布倫茨探討重力改變時，人們如何演奏音樂與進食。同期展出麻省理工學院先進視覺研究中心的檔案。"
   body:
     - "重力的變化如何影響進食與演奏？「宇宙共生」將太空飲食的提案與微重力下的樂器實驗放在一起展出。"
     - "**瑪姬・科布倫茨**受過工業設計訓練，曾在麻省理工學院研究失重環境下的進食方式。她展出《重力證明》與《未定義食物體》，後者以插畫呈現人們對太空飲食的構想。"

@@ -1,5 +1,8 @@
 tags: [workshop]
 byRole: instructors
+byPeople:
+  - { sort: "Hu", en: "Fifi Hu", zh: "胡貽斐" }
+  - { sort: "Wang", en: "Qi-En Wang", zh: "王啟恩" }
 start: "2024-04-28"
 date: "2024.4.28"
 time: "10:00–16:00"
@@ -8,7 +11,6 @@ image: ../../assets/works/ecological-sound-map.jpg
 poster: false
 en:
   title: "Ecological Sound Map Workshop"
-  by: "Fifi Hu, Qi-En Wang"
   summary: "Young volunteers drew a map of plants and animals near Taipei Songshan Airport and connected their illustrations to recordings played by touch."
   body:
     - "Young volunteers returned to the neighbourhood near Taipei Songshan Airport where they had made recordings in March. With **Fifi Hu** of Zone Sound Creative and **Qi-En Wang** of the Believe in Next Generation Association, they identified local plants and animals, recorded sounds and sketched what they saw."
@@ -19,7 +21,6 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "有聲生態地圖工作坊"
-  by: "胡貽斐、王啟恩"
   summary: "青年志工走訪松山機場附近的眷村，將沿途觀察到的動植物畫成地圖。觀眾觸碰圖案，就能聽到對應的錄音。"
   body:
     - "延續三月的社區錄音走讀，融聲創意的**胡貽斐**與台灣相信世代發展協會的**王啟恩**帶領青年志工再訪松山機場旁的眷村。志工沿途辨認動植物，以錄音和寫生記錄所見所聞。"

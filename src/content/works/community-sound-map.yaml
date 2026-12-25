@@ -1,5 +1,8 @@
 tags: [workshop]
 byRole: instructors
+byPeople:
+  - { sort: "Chang", en: "Andy Chang", zh: "張翰文" }
+  - { sort: "Hu", en: "Fifi Hu", zh: "胡貽斐" }
 start: "2024-03-23"
 date: "2024.3.23"
 time: "10:00–16:00"
@@ -8,10 +11,9 @@ image: ../../assets/works/community-sound-map.jpg
 poster: false
 en:
   title: "Community Sound Map Workshop"
-  by: "Fifi Hu, Andy Chang"
   summary: "Young volunteers mapped the everyday sounds of a former military dependants’ village near Taipei Songshan Airport."
   body:
-    - "Young volunteers recorded everyday sounds in a former military dependants’ village near Taipei Songshan Airport. **Fifi Hu** of Zone Sound Creative led the walk with **Andy Chang**, secretary-general of the Believe in Next Generation Association."
+    - "Young volunteers recorded everyday sounds in a former military dependants’ village near Taipei Songshan Airport. **Andy Chang**, secretary-general of the Believe in Next Generation Association, and **Fifi Hu** of Zone Sound Creative led the walk."
     - "At University Cafe, a community space in a former military family home, volunteers shared their memories of the neighbourhood. They marked the locations of their recordings on a map and drew the people and places they remembered from the walk."
   credits:
     - "Organizer: Zone Sound Creative"
@@ -19,10 +21,9 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "聲音化社區生活地圖工作坊"
-  by: "胡貽斐、張翰文"
   summary: "青年志工沿著松山機場附近眷村的街巷錄音、繪製聲音地圖，從日常聲響認識社區的變遷。"
   body:
-    - "融聲創意的**胡貽斐**與台灣相信世代發展協會秘書長**張翰文**帶領青年志工走訪松山機場旁的老眷村，沿著民福里的街巷錄下日常聲響。"
+    - "台灣相信世代發展協會秘書長**張翰文**與融聲創意的**胡貽斐**帶領青年志工走訪松山機場旁的老眷村，沿著民福里的街巷錄下日常聲響。"
     - "志工在眷村老屋改建的社區空間 University Cafe 分享對這一帶的記憶。他們在地圖上標記錄音的位置，畫下沿途印象深刻的人物與街景。"
   credits:
     - "主辦單位：融聲創意"

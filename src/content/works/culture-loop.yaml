@@ -1,5 +1,10 @@
 tags: [project, exhibition]
 byRole: artists
+byPeople:
+  - { sort: "Chi", en: "Po-Hao Chi", zh: "紀柏豪" }
+  - { sort: "Hsu", en: "Rae Hsu", zh: "徐叡平" }
+contributors:
+  - { role: collective, en: "Lythologies", zh: "Lythologies" }
 start: "2026-12-10"
 date: "2026.12.10–12.30"
 place:
@@ -14,10 +19,9 @@ exhibition:
   zh: "「OPEN LAB」"
 en:
   title: "Culture Loop"
-  by: "Lythologies (Hsu rae, Po-Hao Chi)"
   summary: "At G.MAP in Gwangju, Lythologies uses the gap between predicted and measured acidity to shape the movement of a suspended sculpture and the sound of synthesized voices."
   body:
-    - "**Hsu rae** and **Po-Hao Chi** work together as **Lythologies**. The title of their kinetic sound installation *Culture Loop* refers both to the bacterial cultures that ferment kimchi and to the traditions passed down by the people who make it."
+    - "**Po-Hao Chi** and **Rae Hsu** work together as **Lythologies**. The title of their kinetic sound installation *Culture Loop* refers both to the bacterial cultures that ferment kimchi and to the traditions passed down by the people who make it."
     - "At the *Gwangju Kimchi Festival* and the World Institute of Kimchi, the artists asked kimchi makers and researchers, “How can you tell what stage of fermentation the kimchi has reached?” They adapted the interviews into short Korean phrases voiced by a speech synthesizer."
     - "At G.MAP in Gwangju, a translucent, stomach-shaped sculpture hangs from the ceiling, enclosing a vessel of live bacteria. The further the measured pH strays from the computer’s prediction, the shorter the fragments of speech become. As the two values converge, the sculpture descends. Heat from the computer warms the vessel, changing the conditions in which the bacteria grow."
   credits:
@@ -27,10 +31,9 @@ en:
     - "Sponsors: National Culture and Arts Foundation; Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "培養迴路"
-  by: "Lythologies（徐叡平、紀柏豪）"
   summary: "《培養迴路》取材自光州的泡菜田野調查。培養液的酸鹼值與電腦預測之間的差距，影響合成人聲的節奏與雕塑的升降。"
   body:
-    - "**徐叡平**與**紀柏豪**以 **Lythologies** 的名義合作，創作動態聲音裝置《培養迴路》。英文的 culture 既指微生物的「培養」，也指人們世代傳承的「文化」。"
+    - "**紀柏豪**與**徐叡平**以 **Lythologies** 的名義合作，創作動態聲音裝置《培養迴路》。英文的 culture 既指微生物的「培養」，也指人們世代傳承的「文化」。"
     - "「你怎麼知道泡菜發酵到什麼程度了？」兩人走訪「光州泡菜節」與世界泡菜研究所，向泡菜製作者和研究人員提出同一個問題。他們將訪談內容改寫成韓語短句，以合成語音作為作品的聲音素材。"
     - "光州媒體藝術平台 G.MAP 的展間裡，形似胃囊的半透明雕塑包覆著乳酸菌培養槽。培養液的酸鹼值與電腦預測相差越大，人聲就被切得越碎。兩者逐漸接近時，懸吊的雕塑隨之下降。電腦運算產生的熱又回到培養槽，改變了細菌的生長環境。"
   credits:
@@ -53,8 +56,8 @@ clips:
       zh: "裝置內部的橙色培養液、探頭與下方的資料螢幕。"
 pdf:
   file: "culture-loop-booklet.pdf"
-  en: "Hsu rae and Po-Hao Chi wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
-  zh: "徐叡平與紀柏豪以光州的訪談與網路資料為素材，寫成短篇小說〈The word for well is stomach〉。"
+  en: "Po-Hao Chi and Rae Hsu wrote the short story “The word for well is stomach” drawing on conversations with kimchi makers and researchers in Gwangju and on material they found online."
+  zh: "紀柏豪與徐叡平以光州的訪談與網路資料為素材，寫成短篇小說〈The word for well is stomach〉。"
 gallery:
   - image: ../../assets/works/culture-loop-facade-retouched.png
     wide: true

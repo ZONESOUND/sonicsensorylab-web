@@ -1,5 +1,8 @@
 tags: [residency, exhibition]
 byRole: artists
+byPeople:
+  - { sort: "Chen", en: "Yuchin Chen", zh: "陳瑜璟" }
+  - { sort: "Red", en: "Lilac Red", zh: "賈梨 Lilac Red" }
 start: "2026-12-26"
 date: "2026.12.26–12.31"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -8,7 +11,6 @@ poster: false
 partOf: subterranea
 en:
   title: "What the forest tells"
-  by: "Yuchin Chen, Lilac Red"
   summary: "Yuchin Chen and Lilac Red use sound recordings and 3D scans made in Latvia to imagine how a forest might communicate."
   body:
     - "How might a forest communicate? *What the forest tells* brings together two works based on field recordings and 3D scans that the artists made during a residency in Latvia."
@@ -18,7 +20,6 @@ en:
     - "Subterranea exchange sponsors: Ministry of Culture, Taiwan; Department of Cultural Affairs, Taipei City Government; Youth Department, New Taipei City Government; State Culture Capital Foundation of Latvia; Riga City Council"
 zh:
   title: "What the forest tells"
-  by: "陳瑜璟、賈梨 Lilac Red"
   summary: "陳瑜璟與賈梨以拉脫維亞的森林錄音與立體掃描為素材，從人工智慧生成的獨白與希臘神話想像森林如何傳遞訊息。"
   body:
     - "森林如何傳遞訊息？「What the forest tells」展出兩件在拉脫維亞駐村期間發展的作品，素材來自林間的田野錄音與立體掃描。"

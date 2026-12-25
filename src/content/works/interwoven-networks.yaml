@@ -1,5 +1,8 @@
 tags: [exhibition]
 byRole: artists
+byPeople:
+  - { sort: "Morán Jahn", en: "Marisa Morán Jahn", zh: "Marisa Morán Jahn" }
+  - { sort: "Sunder", en: "Aarti Sunder", zh: "Aarti Sunder" }
 start: "2024-07-19"
 date: "2024.7.19–8.11"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -10,8 +13,7 @@ poster: true
 instagram: C9PNVaCSkKw
 en:
   title: "Interwoven Networks"
-  by: "Aarti Sunder, Marisa Morán Jahn"
-  summary: "Aarti Sunder and Marisa Morán Jahn examine the labour behind digital networks, from online image labelling to copper mining."
+  summary: "Marisa Morán Jahn and Aarti Sunder examine the labour behind digital networks, from copper mining to online image labelling."
   body:
     - "*Interwoven Networks* examined the labour behind digital technologies, from labelling images online to mining the copper used in electronic devices."
     - "Indian artist **Aarti Sunder** uses video, drawing and writing to explore how online platforms shape working life. Her film *Ghost Cut: Some Clear Pixels Amongst Many Black Boxes* draws on conversations with workers on Amazon Mechanical Turk. They are paid by the task to label objects in images, helping to train computers to recognise them. Sunder then fed photographs of their workspaces into image recognition software. She separated the barely recognisable results into layers of colour and printed them one over the other."
@@ -20,8 +22,7 @@ en:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "網絡編織"
-  by: "Aarti Sunder、Marisa Morán Jahn"
-  summary: "Aarti Sunder 與 Marisa Morán Jahn 從線上資料標記與銅礦開採，探討數位網路背後的勞動條件。"
+  summary: "Marisa Morán Jahn 與 Aarti Sunder 從銅礦開採與線上資料標記，探討數位網路背後的勞動條件。"
   body:
     - "「網絡編織」從線上接案者的工作空間延伸到開採銅礦的社區，探討數位網路的運作仰賴哪些人的勞動。"
     - "印度藝術家 **Aarti Sunder** 透過錄像、繪畫與寫作，研究數位平台如何改變人們的工作方式。為了製作錄像《鬼影剪輯：許多黑盒中的清晰像素》，她訪談了在亞馬遜平台 Mechanical Turk 上接案的工作者。他們按件計酬，在圖片上標記物件，協助訓練電腦辨識影像。Sunder 則把他們工作場所的照片交給電腦辨識，將幾乎看不出原貌的影像分色套印。"

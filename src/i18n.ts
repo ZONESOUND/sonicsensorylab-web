@@ -5,7 +5,7 @@ export type Lang = 'en' | 'zh';
 export const ui = {
   en: {
     htmlLang: 'en', name: 'Sonic Sensory Lab', work: 'Work', about: 'About', other: '中文', otherLang: 'zh-Hant',
-    roles: { artist: 'Artist', artists: 'Artists', instructor: 'Instructor', instructors: 'Instructors', speaker: 'Speaker', speakers: 'Speakers', scientists: 'Scientists', facilitators: 'Facilitators', moderator: 'Moderator', panelist: 'Panellist', panelists: 'Panellists', director: 'Director', filmIntroduction: 'Introduction', partner: 'Local partner', curator: 'Curator', team: 'Teaching team' },
+    roles: { artist: 'Artist', artists: 'Artists', collective: 'Collective', instructor: 'Instructor', instructors: 'Instructors', speaker: 'Speaker', speakers: 'Speakers', scientists: 'Scientists', facilitators: 'Facilitators', moderator: 'Moderator', panelist: 'Panellist', panelists: 'Panellists', director: 'Director', filmIntroduction: 'Introduction', partner: 'Local partner', curator: 'Curator', team: 'Teaching team' },
     details: { festival: 'Festival', exhibition: 'Exhibition', project: 'Project', period: 'Period', venue: 'Venue', location: 'Location', dates: 'Dates', date: 'Date', time: 'Time' },
     nextEffect: 'Next effect', topEffect: 'Back to top and switch effect', home: 'Back to home',
     all: 'All', filter: 'Categories', publication: 'Publications',
@@ -31,7 +31,7 @@ export const ui = {
   },
   zh: {
     htmlLang: 'zh-Hant', name: '聲化感官實驗室', work: '作品與活動', about: '關於', other: 'English', otherLang: 'en',
-    roles: { artist: '藝術家', artists: '藝術家', instructor: '講師', instructors: '講師', speaker: '講者', speakers: '講者', scientists: '科學家', facilitators: '帶領者', moderator: '主持人', panelist: '與談人', panelists: '與談人', director: '導演', filmIntroduction: '映前導讀', partner: '在地夥伴', curator: '策展人', team: '教學團隊' },
+    roles: { artist: '藝術家', artists: '藝術家', collective: '創作團體', instructor: '講師', instructors: '講師', speaker: '講者', speakers: '講者', scientists: '科學家', facilitators: '帶領者', moderator: '主持人', panelist: '與談人', panelists: '與談人', director: '導演', filmIntroduction: '映前導讀', partner: '在地夥伴', curator: '策展人', team: '教學團隊' },
     details: { festival: '音樂節', exhibition: '展覽', project: '計畫', period: '計畫期間', venue: '場地', location: '地點', dates: '日期', date: '日期', time: '時間' },
     nextEffect: '切換特效', topEffect: '回到頂端並切換特效', home: '回首頁',
     all: '全部', filter: '分類', publication: '刊物',

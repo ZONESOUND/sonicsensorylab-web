@@ -1,5 +1,8 @@
 tags: [project, residency, exhibition]
 byRole: artists
+byPeople:
+  - { sort: "Chi", en: "Po-Hao Chi", zh: "紀柏豪" }
+  - { sort: "Ocampo", en: "Chucho Ocampo", zh: "Chucho Ocampo" }
 start: "2023-08-12"
 date: "2023.8.12–8.28"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -9,10 +12,9 @@ period: "2023.7–9"
 cardImage: ../../assets/works/scale-card.webp
 en:
   title: "Scale, Signal, Spectrum"
-  by: "Chucho Ocampo, Po-Hao Chi"
-  summary: "Chucho Ocampo and Po-Hao Chi tested portable wind instruments in Taipei and Hualien, from aeolian harps to acoustic structures flown on kites."
+  summary: "Po-Hao Chi and Chucho Ocampo tested portable wind instruments in Taipei and Hualien, from aeolian harps to acoustic structures flown on kites."
   body:
-    - "*Scale, Signal, Spectrum* grew out of *Interfaces of the Invisible*, a collaboration between Zone Sound Creative and dériveLAB in Querétaro, Mexico. Mexican artist and architect **Chucho Ocampo**, co-founder of the BEMA cultural centre, and Taiwanese sound artist **Po-Hao Chi** studied how the same wind-driven instrument sounds in different places."
+    - "*Scale, Signal, Spectrum* grew out of *Interfaces of the Invisible*, a collaboration between Zone Sound Creative and dériveLAB in Querétaro, Mexico. Taiwanese sound artist **Po-Hao Chi** and Mexican architect **Chucho Ocampo**, co-founder of the BEMA cultural centre, studied how the same wind-driven instrument sounds in different places."
     - "In Taipei, the artists walked through the streets carrying aeolian harps, letting the air set the strings in motion. In Hualien, they attached 3D-printed acoustic structures to kites to hear how they sounded in flight. Sonic Sensory Lab exhibited the portable instruments developed during the residency."
   credits:
     - "Project support: National Culture and Arts Foundation, Taiwan, the Geosciences Center at the National Autonomous University of Mexico, the Taiwan Science, Technology and Society Association, the Department of Geography at National Taiwan University and Fablab Taipei"
@@ -20,10 +22,9 @@ en:
     - "Exhibition partners: BEMA, dériveLAB, the geocomputing lab at National Taiwan University and the Believe in Next Generation Association"
 zh:
   title: "尺度・訊號・光譜"
-  by: "Chucho Ocampo、紀柏豪"
-  summary: "Chucho Ocampo 與紀柏豪在臺北與花蓮測試風弦琴與風箏，探討同一件裝置在不同環境中如何發聲。"
+  summary: "紀柏豪與 Chucho Ocampo 在臺北與花蓮測試風弦琴與風箏，探討同一件裝置在不同環境中如何發聲。"
   body:
-    - "「尺度・訊號・光譜」延續融聲創意與墨西哥 dériveLAB 在克雷塔羅合作的「無形介面」。墨西哥建築師、BEMA 文化中心共同創辦人 **Chucho Ocampo** 與臺灣聲音藝術家**紀柏豪**比較同一把風弦琴在不同環境中的聲音。"
+    - "「尺度・訊號・光譜」延續融聲創意與墨西哥 dériveLAB 在克雷塔羅合作的「無形介面」。臺灣聲音藝術家**紀柏豪**與墨西哥建築師、BEMA 文化中心共同創辦人 **Chucho Ocampo** 比較同一把風弦琴在不同環境中的聲音。"
     - "兩人帶著風弦琴走上臺北街頭，讓沿途的氣流吹動琴弦。在花蓮，他們把立體列印的聲學結構裝上風箏，測試風箏在飛行時發出的聲音。聲化感官實驗室展出兩人在臺灣駐村期間製作的樂器原型。"
   credits:
     - "計畫支持單位：國家文化藝術基金會、墨西哥國立自治大學地球科學中心、台灣科技與社會研究學會、臺大地理系、台北自造實驗室"

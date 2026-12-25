@@ -1,5 +1,9 @@
 tags: [exhibition]
 byRole: artists
+byPeople:
+  - { sort: "Smite", en: "Rasa Smite", zh: "Rasa Smite" }
+  - { sort: "Smits", en: "Raitis Smits", zh: "Raitis Smits" }
+  - { sort: "Zhang", en: "Mengtai Zhang", zh: "張孟泰" }
 start: "2024-10-19"
 date: "2024.10.19–11.10"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -10,7 +14,6 @@ poster: true
 instagram: DBdjXf-yZJP
 en:
   title: "Sensorial Empowerment"
-  by: "Rasa Smite, Raitis Smits, Mengtai Zhang"
   summary: "Digital reconstructions of a radio telescope and an isolation room explore the power to observe others and restrict their movements."
   body:
     - "*Sensorial Empowerment* brought two digitally reconstructed sites to Sonic Sensory Lab. A radio telescope and an isolation room raise questions about who can observe others and who can restrict their movements."
@@ -21,7 +24,6 @@ en:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "感官賦能"
-  by: "Rasa Smite、Raitis Smits、張孟泰"
   summary: "「感官賦能」透過電波望遠鏡與禁閉室的數位重建，探討技術如何延伸觀察的範圍，又如何限制人的行動。"
   body:
     - "「感官賦能」並置一座電波望遠鏡與一間禁閉室的數位模型。兩組藝術家從軍事監聽與網路成癮治療的歷史，探討技術如何擴大觀察的範圍，又如何限制個人的行動。"

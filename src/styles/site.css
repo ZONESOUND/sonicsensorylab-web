@@ -149,6 +149,7 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
   gap: .45em 1.15em; align-items: baseline; margin: 0; line-height: 1.55;
 }
 .details dt { font-size: 13px; }
+.name-order { display: inline-block; margin-inline-start: .45em; font-size: .8em; white-space: nowrap; }
 .details dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; text-wrap: pretty; }
 .details .byline { font-weight: 600; }
 .byline span { display: inline-block; max-width: 100%; }

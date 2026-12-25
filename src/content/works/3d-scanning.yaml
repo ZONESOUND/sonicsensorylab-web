@@ -1,5 +1,8 @@
 tags: [workshop]
 byRole: instructors
+byPeople:
+  - { sort: "Chi", en: "Po-Hao Chi", zh: "紀柏豪" }
+  - { sort: "Hu", en: "Fifi Hu", zh: "胡貽斐" }
 contributors:
   - { role: partner, zh: "劉人傑", en: "Liu Ren-Jie" }
 start: "2024-06-15"
@@ -9,7 +12,6 @@ image: ../../assets/works/3d-scanning.jpg
 poster: true
 en:
   title: "3D Scanning Workshop"
-  by: "Po-Hao Chi, Fifi Hu"
   summary: "Po-Hao Chi, Fifi Hu and Liu Ren-Jie explored how 3D scanning can document familiar buildings and objects in a changing neighbourhood."
   body:
     - "What can a 3D scan tell us about a building once it is gone? Landscape designer **Liu Ren-Jie**, co-founder of the local history group Rexizhi, drew on examples from the changing streets of Xizhi."
@@ -18,7 +20,6 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "科技跨域工作坊：3D 掃描"
-  by: "紀柏豪、胡貽斐"
   summary: "紀柏豪、胡貽斐與返腳咖的劉人傑從汐止的街區變遷談起，帶領學員探索立體掃描能為地方留下哪些紀錄。"
   body:
     - "熟悉的建築消失後，立體模型能為地方留下哪些紀錄？景觀設計師**劉人傑**是文史團隊返腳咖的共同創辦人。他以汐止的街區變遷為例，和學員討論這個問題。"

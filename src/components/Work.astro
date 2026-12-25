@@ -36,10 +36,15 @@ const profiles = [
     link: lang === 'zh' ? `查看 ${artists.length} 位藝術家簡介` : `View ${artists.length} artist profiles` },
 ].filter(group => group.people.length);
 // Allow breaks between people, keeping a given name with its surname.
+const order = new Intl.Collator('en', { sensitivity: 'base' });
+const people = work.data.byPeople?.toSorted((a, b) =>
+  order.compare(a.sort, b.sort) || order.compare(a.en, b.en));
+const by = people?.map(person => person[lang]).join(lang === 'zh' ? '、' : ', ') ?? text.by;
 const bylines = [
-  ...(byRole && text.by ? [{ role: byRole, names: text.by }] : []),
-  ...work.data.contributors.map(c => ({ role: c.role, names: c[lang] })),
+  ...(byRole && by ? [{ role: byRole, names: by, alphabetical: !!people }] : []),
+  ...work.data.contributors.map(c => ({ role: c.role, names: c[lang], alphabetical: false })),
 ];
+const orderLabel = lang === 'zh' ? '依英文姓氏字母排序' : 'Alphabetical by surname';
 const dateLabel = period ? (lang === 'zh' ? '展期' : 'Exhibition')
   : date.includes('–') ? labels.dates : labels.date;
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
@@ -76,8 +81,8 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
       <h1>{text.title.split(/\n|(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
       <div class="meta">
         <dl class="details">
-          {bylines.map(({ role, names }) => <>
-            <dt>{t.roles[role]}</dt>
+          {bylines.map(({ role, names, alphabetical }) => <>
+            <dt>{t.roles[role]}{alphabetical && <span class="name-order" title={orderLabel} aria-label={orderLabel}>A–Z</span>}</dt>
             <dd class="byline">{names.split(/((?<=,) |(?<=、)| × | ?[（(]|[）)])/u).map((part, i) =>
               i % 2 || !part ? part : <span>{part}</span>)}</dd>
           </>)}
