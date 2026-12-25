@@ -1,4 +1,5 @@
 tags: [project, residency, exhibition]
+byRole: artists
 start: "2023-08-12"
 date: "2023.8.12–8.28"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -8,12 +9,13 @@ period: "2023.7–9"
 cardImage: ../../assets/works/scale-card.webp
 en:
   title: "Scale, Signal, Spectrum"
+  by: "Chucho Ocampo, Po-Hao Chi"
   body:
-    - "In July and August 2023, Mexican artist Chucho Ocampo joined Taiwanese artist Po-Hao Chi in Taiwan for Scale, Signal, Spectrum. They carried aeolian harps through the streets of Taipei and flew kites in Hualien to listen to how the wind changed from one place to another."
-    - "The project grew out of Interfaces of the Invisible, a collaboration between Zone Sound Creative and Mexico’s dériveLAB in Querétaro. In Taiwan, the artists continued their experiments with wind-driven strings, building a modular system that converted fluctuations in airflow into radio signals to amplify and record the sound of the wind."
+    - "In July and August 2023, Mexican artist **Chucho Ocampo** joined Taiwanese artist **Po-Hao Chi** in Taiwan for *Scale, Signal, Spectrum*. They carried aeolian harps through the streets of Taipei and flew kites in Hualien to listen to how the wind changed from one place to another."
+    - "The project grew out of *Interfaces of the Invisible*, a collaboration between Zone Sound Creative and Mexico’s dériveLAB in Querétaro. In Taiwan, the artists continued their experiments with wind-driven strings, building a modular system that converted fluctuations in airflow into radio signals to amplify and record the sound of the wind."
     - "Ocampo, a co-founder of dériveLAB and BEMA, has a background in art and architecture. At Treasure Hill Artist Village, he and Chi met with residents and artists to discuss urban renewal and public art. They also tested 3D-printed acoustic structures attached to kites."
     - "Chucho Ocampo and Po-Hao Chi led the “Modular Aeolian Harp Workshop” at CHU Resort in Hualien on July 12 and 13, and at Fablab Taipei on July 31 and August 5 and 6. The project also included sensory walks."
-    - "On August 13, Ocampo and Chi discussed how they recorded changes in the environment at University Café in Taipei. At Treasure Hill Artist Village, Ocampo also joined curator Esther Lu in conversation."
+    - "On August 13, Ocampo and Chi discussed how they recorded changes in the environment at University Café in Taipei. At Treasure Hill Artist Village, Ocampo also joined curator **Esther Lu** in conversation."
     - "The artists presented work in progress at Sonic Sensory Lab from August 12 to 28, then in *Rescaling the World* at the Taiwan Contemporary Culture Lab in September as part of the 2023 annual meeting of the Taiwan Science, Technology and Society Association."
   credits:
     - "Project support: National Culture and Arts Foundation, Taiwan, the Geosciences Center at the National Autonomous University of Mexico, the Taiwan Science, Technology and Society Association, the Department of Geography at National Taiwan University and Fablab Taipei"
@@ -21,12 +23,13 @@ en:
     - "Exhibition partners: BEMA, dériveLAB, the geocomputing lab at National Taiwan University and the Believe in Next Generation Association"
 zh:
   title: "尺度・訊號・光譜"
+  by: "Chucho Ocampo、紀柏豪"
   body:
-    - "2023 年 7 至 8 月，墨西哥藝術家 Chucho Ocampo 來臺駐村，與紀柏豪共同展開「尺度・訊號・光譜」。兩人帶著風弦琴走上臺北街頭，到花蓮放風箏，聽風聲如何隨地點改變。"
+    - "2023 年 7 至 8 月，墨西哥藝術家 **Chucho Ocampo** 來臺駐村，與**紀柏豪**共同展開「尺度・訊號・光譜」。兩人帶著風弦琴走上臺北街頭，到花蓮放風箏，聽風聲如何隨地點改變。"
     - "計畫的前身是融聲創意與墨西哥 dériveLAB 在克雷塔羅合作的「無形介面」。當時，團隊帶著自製的風弦琴行走，讓沿途的氣流吹動琴弦。這次在臺灣，兩人進一步用模組化裝置將氣流的變化轉為無線電訊號，放大並記錄風聲。"
     - "Ocampo 具有藝術與建築背景，是 dériveLAB 和 BEMA 的共同創辦人。在寶藏巖國際藝術村駐村期間，兩人與當地居民和藝術家討論都市更新與公共藝術，也將 3D 列印的聲學結構裝上風箏，進行飛行測試。"
     - "兩人於 7 月 12、13 日在花蓮丘丘森旅，以及 7 月 31 日、8 月 5、6 日在台北自造實驗室舉辦「模組風弦琴工作坊」。計畫也包含感官漫步。"
-    - "8 月 13 日，Chucho Ocampo 與紀柏豪在臺北相信世代 University Café 舉行「環境感知與聲音化探索」座談。Ocampo 也在寶藏巖國際藝術村與策展人呂岱如對談。"
+    - "8 月 13 日，Chucho Ocampo 與紀柏豪在臺北相信世代 University Café 舉行「環境感知與聲音化探索」座談。Ocampo 也在寶藏巖國際藝術村與策展人**呂岱如**對談。"
     - "兩人於 8 月 12 至 28 日在聲化感官實驗室展出階段成果，9 月再於空總臺灣當代文化實驗場參與臺灣科技與社會年會展覽「重置世界的尺度」。"
   credits:
     - "計畫支持單位：國家文化藝術基金會、墨西哥國立自治大學地球科學中心、台灣科技與社會研究學會、臺大地理系、台北自造實驗室"

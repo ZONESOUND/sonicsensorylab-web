@@ -1,15 +1,17 @@
 tags: [talk]
+byRole: speakers
 start: "2024-07-06"
 date: "2024.7.6"
 place: { en: "Briefing Room, 1F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 1 樓簡報室" }
 time: "15:00–16:30"
 image: ../../assets/works/deep-sensing.jpg
 poster: false
+exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "*Deep Sensing* and the Technical Narrative of Radiotelescopes"
   by: "Rasa Smite, Raitis Smits"
   body:
-    - "Rasa Smite and Raitis Smits, founders of the RIXC Center for New Media Culture in Latvia, came to Taipei to talk about their work *Deep Sensing*."
+    - "**Rasa Smite** and **Raitis Smits**, founders of the RIXC Center for New Media Culture in Latvia, came to Taipei to talk about their work *Deep Sensing*."
     - "The artists visited a radio telescope in Irbene, Latvia. Its 32-metre dish collects radio waves from space. Once part of a secret Soviet military facility, it is now used for scientific research."
     - "To recreate the telescope on screen, the artists measured its shape with pulses of laser light. They combined the resulting model with sound and images drawn from data about the Sun and Earth’s upper atmosphere."
   credits:
@@ -20,7 +22,7 @@ zh:
   title: "《深度感知》與電波望遠鏡的技術敘事"
   by: "Rasa Smite、Raitis Smits"
   body:
-    - "拉脫維亞 RIXC 新媒體文化中心創辦人 Rasa Smite 與 Raitis Smits 來到臺北，分享作品《深度感知》的創作過程。"
+    - "拉脫維亞 RIXC 新媒體文化中心創辦人 **Rasa Smite** 與 **Raitis Smits** 來到臺北，分享作品《深度感知》的創作過程。"
     - "兩位藝術家走訪拉脫維亞西部伊爾本的電波望遠鏡。這座望遠鏡用直徑 32 公尺的碟形天線接收來自太空的無線電波，過去屬於蘇聯的秘密軍事設施，現在用於科學研究。"
     - "藝術家用雷射測量望遠鏡表面各點的距離，在電腦裡重建它的形狀，再把太陽活動與地球高層大氣的資料轉為聲音和影像，放進這個虛擬場景。"
   credits:

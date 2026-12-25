@@ -1,4 +1,5 @@
 tags: [workshop]
+byRole: instructor
 start: "2023-12-23"
 date: "2023.12.23"
 place: { en: "Online", zh: "線上" }
@@ -7,6 +8,7 @@ image: ../../assets/works/max-for-live-rnbo.jpg
 poster: true
 en:
   title: "Max for Live + RNBO Workshop"
+  by: "Po-Hao Chi"
   body:
     - "Participants built a simple synthesizer that anyone could play in a web browser. They used Max, a program in which musicians connect objects on screen to generate and process sound."
     - "**Po-Hao Chi** demonstrated two ways to use a Max instrument. Max for Live lets musicians play it inside the music software Ableton Live. RNBO, an add-on for Max, lets them export it to a website so visitors can try it without installing either program."
@@ -15,6 +17,7 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Max for Live + RNBO 實作"
+  by: "紀柏豪"
   body:
     - "學員用音樂軟體 Max 製作一台可以在網頁上演奏的合成器。在 Max 裡，只要把螢幕上負責產生聲音、改變音色等功能的元件接起來，就能設計自己的樂器。"
     - "**紀柏豪**示範了兩種使用這件樂器的方法。透過 Max for Live，可以在編曲軟體 Ableton Live 裡演奏。用 Max 的擴充工具 RNBO 把樂器輸出成網頁後，其他人打開瀏覽器就能試玩。"

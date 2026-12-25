@@ -1,4 +1,5 @@
 tags: [workshop]
+byRole: team
 start: "2023-06-20"
 date: "2023.6.20"
 place: { en: "Qingshan Elementary and Junior High School, Xizhi District, New Taipei City", zh: "新北市汐止區青山國民中小學國中部" }
@@ -7,6 +8,7 @@ image: ../../assets/works/li-fi.jpg
 poster: false
 en:
   title: "Li-Fi: Broadcasting Sound with Light"
+  by: "Zone Sound Creative"
   body:
     - "This workshop introduces students to Li-Fi (Light Fidelity), a way to send information wirelessly using light. Students learn how to transmit sound by varying the brightness of a lamp."
     - "Using a small solar panel and a speaker, students build a receiver that turns changes in brightness back into sound. They experiment with different light sources to create their own sound installations."
@@ -16,6 +18,7 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Li-Fi 實作：用光源廣播聲音的創作探索"
+  by: "融聲創意"
   body:
     - "這堂工作坊帶學生了解如何用一盞燈傳送聲音。Li-Fi（Light Fidelity）是一種利用光線的明暗變化傳遞訊息的無線通訊技術。"
     - "學生會用小型太陽能板和喇叭組裝接收器，把光線的變化轉成聲音。接著，他們會比較不同光源產生的聲音，設計自己的聲音裝置。"

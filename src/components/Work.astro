@@ -10,7 +10,7 @@ import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, tags, start, date, place, time, gallery, partOf, clips, exhibition, period, film, pdf, instagram, sessions, reading } = work.data;
+const { image, tags, start, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading } = work.data;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
@@ -36,6 +36,13 @@ for (const photo of gallery) {
 addRows(group);
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
+const labels = t.details;
+// Allow breaks between people, keeping a given name with its surname.
+const byline = text.by?.split(/(, |、| × | ?[（(]|[）)])/u);
+const dateLabel = period ? (lang === 'zh' ? '展期' : 'Exhibition')
+  : date.includes('–') ? labels.dates : labels.date;
+const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
+  ? labels.location : labels.venue;
 const side = image.width / image.height < 1.2; // square and upright pictures stand beside the text
 // Search engines read this as an event. The end date comes from the displayed range, e.g. "2024.11.16–12.1".
 const range = date.match(/^\d{4}\.\d+\.\d+–(?:(\d{4})\.)?(\d+)\.(\d+)$/);
@@ -59,20 +66,24 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
       {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
       <h1>{text.title.split(/(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
       <div class="meta">
-        {exhibition && <dl class="details">
-          <dt>{lang === 'zh' ? '藝術家' : 'Artists'}</dt><dd>{text.by}</dd>
-          <dt>{lang === 'zh' ? '展覽' : 'Exhibition'}</dt><dd><Inline text={exhibition[lang]} /></dd>
-          <dt>{lang === 'zh' ? '場地' : 'Venue'}</dt><dd>{place?.[lang]}</dd>
-          <dt>{lang === 'zh' ? '展期' : 'Dates'}</dt><dd>{date}</dd>
-        </dl>}
-        {!exhibition && <>
-          {text.by && <>{text.by}<br /></>}
-          {period && <>{period}<br />{lang === 'zh' ? '展期 ' : 'Exhibition '}</>}
-          {date}{time && ` ${time}`}<br />
-          {place && <>{place[lang]}<br /></>}
-        </>}
-        {tags.map(tag => <><a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a><br /></>)}
-        {parent && <>{t.partOf} <a class="link" href={url(lang, `works/${parent.id}/`)}><Inline text={parent.data[lang].title} /></a><br /></>}
+        <dl class="details">
+          {byRole && <><dt>{t.roles[byRole]}</dt><dd class="byline">{byline?.map((part, i) =>
+            i % 2 || !part ? part : <span>{part}</span>)}</dd></>}
+          {festival && <><dt>{labels.festival}</dt><dd><Inline text={festival[lang]} /></dd></>}
+          {exhibition && <><dt>{labels.exhibition}</dt><dd><Inline text={exhibition[lang]} /></dd></>}
+          {programme && <><dt>{labels.project}</dt><dd><Inline text={programme[lang]} /></dd></>}
+          {parent && <><dt>{t.partOf}</dt><dd><a class="link" href={url(lang, `works/${parent.id}/`)}>
+            {lang === 'zh' ? <>「{plain(parent.data.zh.title)}」</> : <cite>{plain(parent.data.en.title)}</cite>}
+          </a></dd></>}
+          {period && <><dt>{labels.period}</dt><dd>{period}</dd></>}
+          <dt>{dateLabel}</dt><dd>{date}</dd>
+          {time && <><dt>{labels.time}</dt><dd>{time}</dd></>}
+          {place && <><dt>{placeLabel}</dt><dd class="venue">{place[lang].split(/(\b[A-Z]+-[A-Z]+\b)/).map((part, i) =>
+            i % 2 ? <span>{part}</span> : part)}</dd></>}
+        </dl>
+        <div class="work-tags">
+          {tags.map(tag => <a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
+        </div>
         {instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}
       </div>
       <div class="body">{text.body.map((p) => <p><Inline text={p} /></p>)}

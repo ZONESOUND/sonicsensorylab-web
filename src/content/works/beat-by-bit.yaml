@@ -1,4 +1,5 @@
 tags: [exhibition]
+byRole: artists
 start: "2025-09-19"
 date: "2025.9.19–9.28"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -10,7 +11,7 @@ en:
   by: "Zone Sound Creative × Earthing Way"
   body:
     - "Visitors could play *Beat by Bit* on their phones, even from the pavement outside the lab. Each command set a physical object vibrating. Triggering several objects in succession produced a rhythm shaped by the materials themselves."
-    - "The work was first shown at the New Taipei City Arts Center in August 2025. Zone Sound Creative and Earthing Way rearranged the objects for the window at Sonic Sensory Lab."
+    - "The work was first shown at the New Taipei City Arts Center in August 2025. **Zone Sound Creative** and **Earthing Way** rearranged the objects for the window at Sonic Sensory Lab."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
@@ -18,7 +19,7 @@ zh:
   by: "融聲創意 × 地衣荒物"
   body:
     - "在聲化感官實驗室的櫥窗外，路人用手機就能演奏《生音點滴》。每次觸發，裝置都會帶動一件日常物品振動發聲。接連觸發不同物件，就能用各種材質的聲響組成節奏。"
-    - "作品於 2025 年 8 月在新北市藝文中心展出。9 月移到實驗室時，融聲創意和地衣荒物依照櫥窗的大小重新安排物件的位置。"
+    - "作品於 2025 年 8 月在新北市藝文中心展出。9 月移到實驗室時，**融聲創意**和**地衣荒物**依照櫥窗的大小重新安排物件的位置。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:

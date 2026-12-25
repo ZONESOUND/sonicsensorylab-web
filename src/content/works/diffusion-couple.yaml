@@ -1,16 +1,18 @@
 tags: [talk]
+byRole: speakers
 start: "2024-07-07"
 date: "2024.7.7"
 place: { en: "Briefing Room, 1F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 1 樓簡報室" }
 time: "15:00–16:30"
 image: ../../assets/works/diffusion-coupling.jpg
 poster: false
+exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "*Diffusion Couple*: From Cross-disciplinary Incubation to Curatorial Practice"
   by: "Ya-Ling Huang, Chen-An Lee, Yi-Li Liu"
   body:
     - "This talk looked at *Diffusion Couple*, an exhibition held at the Kaohsiung Museum of Fine Arts in 2023. It grew out of a national programme that supported nine teams working across art and technology for two years."
-    - "Curator Ya-Ling Huang described how research from different fields was brought into one exhibition. Artist Chen-An Lee spoke about a project on the natural and the artificial, and Yi-Li Liu about one that pairs dancers with a robotic arm."
+    - "Curator **Ya-Ling Huang** described how research from different fields was brought into one exhibition. Artist **Chen-An Lee** spoke about a project on the natural and the artificial, and **Yi-Li Liu** about one that pairs dancers with a robotic arm."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -20,7 +22,7 @@ zh:
   by: "黃雅玲、李宸安、劉以立"
   body:
     - "講座以 2023 年在高雄市立美術館展出的「擴散耦」為題。展覽來自國科會的科技藝術跨域計畫，該計畫支持九組團隊進行為期兩年的研究。"
-    - "策展人黃雅玲分享如何把不同領域的研究放進同一個展覽。藝術家李宸安介紹探討自然與人為關係的「異自然」，劉以立介紹讓舞者與機械手臂共舞的「島嶼演繹」。"
+    - "策展人**黃雅玲**分享如何把不同領域的研究放進同一個展覽。藝術家**李宸安**介紹探討自然與人為關係的「異自然」，**劉以立**介紹讓舞者與機械手臂共舞的「島嶼演繹」。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"

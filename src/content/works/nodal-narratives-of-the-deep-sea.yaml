@@ -1,4 +1,5 @@
 tags: [talk]
+byRole: speakers
 start: "2024-06-23"
 date: "2024.6.23"
 place: { en: "Online", zh: "線上" }
@@ -6,20 +7,23 @@ time: "15:00–16:00"
 image: ../../assets/works/nodal-narratives-of-the-deep-sea.jpg
 cardImage: ../../assets/works/nodal-card.webp
 poster: true
+exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "The Ocean Politics in *Nodal Narratives of the Deep Sea*"
+  by: "Aarti Sunder, Po-Hao Chi"
   body:
     - "Undersea cables carry internet traffic between continents. In *Nodal Narratives of the Deep Sea*, **Aarti Sunder** used maps, drawings and models to trace their routes across the seabed and examine where they intersect with marine habitats and national interests."
-    - "In this online talk, Sunder described how she developed the work. Curator Po-Hao Chi joined her for a discussion about the physical networks beneath the sea and the ones artists imagine."
+    - "In this online talk, Sunder described how she developed the work. Curator **Po-Hao Chi** joined her for a discussion about the physical networks beneath the sea and the ones artists imagine."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
     - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "《深海節點故事》中的海洋政治"
+  by: "Aarti Sunder、紀柏豪"
   body:
     - "跨洲的網路通訊仰賴鋪在海底的電纜。印度藝術家 **Aarti Sunder** 在《深海節點故事》中用地圖、插畫與模型描繪電纜的路徑，討論沿線的海洋生態和各國利益如何影響這些線路的布置。"
-    - "線上講座中，Sunder 分享這件作品的創作過程。策展人紀柏豪在後半場加入對談，從海底實際鋪設的線路，談到藝術家想像中的網絡。"
+    - "線上講座中，Sunder 分享這件作品的創作過程。策展人**紀柏豪**在後半場加入對談，從海底實際鋪設的線路，談到藝術家想像中的網絡。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"

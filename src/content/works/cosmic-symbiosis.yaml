@@ -1,4 +1,5 @@
 tags: [exhibition]
+byRole: artists
 start: "2024-09-21"
 date: "2024.9.21–10.13"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -8,17 +9,19 @@ cardPosition: top
 poster: true
 en:
   title: "Cosmic Symbiosis | Art-Science Synergy"
+  by: "Maggie Coblentz, Po-Hao Chi"
   body:
     - "This exhibition presented two themes: *Cosmic Symbiosis* and *Art-Science Synergy*."
-    - "*Cosmic Symbiosis* focuses on how technology shapes our understanding and perception of the universe. From microscopic life to celestial bodies, it pictures a range of alternative space futures, with Maggie Coblentz’s *Gravity Proof* and *Unidentified Food Objects* and Po-Hao Chi’s *Harmony in Precarity*."
+    - "*Cosmic Symbiosis* focuses on how technology shapes our understanding and perception of the universe. From microscopic life to celestial bodies, it pictures a range of alternative space futures, with **Maggie Coblentz**’s *Gravity Proof* and *Unidentified Food Objects* and **Po-Hao Chi**’s *Harmony in Precarity*."
     - "*Art-Science Synergy* traced collaborations between artists, engineers and scientists at the Center for Advanced Visual Studies at the Massachusetts Institute of Technology. Visitors could see posters and publications from the centre’s archives alongside a documentary."
   credits:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "宇宙共生｜科藝匯聚"
+  by: "瑪姬・科布倫茨、紀柏豪"
   body:
     - "展覽以「宇宙共生」和「科藝匯聚」為雙主題呈現。"
-    - "「宇宙共生」主題聚焦於科技如何影響我們對宇宙的理解和感知，從微觀生物到宏觀星體，描繪出多種另類的太空未來，其中包括瑪姬・科布倫茨的《重力證明》和《未定義食物體》，以及紀柏豪的《浮游共鳴體》。"
+    - "「宇宙共生」主題聚焦於科技如何影響我們對宇宙的理解和感知，從微觀生物到宏觀星體，描繪出多種另類的太空未來，其中包括**瑪姬・科布倫茨**的《重力證明》和《未定義食物體》，以及**紀柏豪**的《浮游共鳴體》。"
     - "「科藝匯聚」展出麻省理工學院先進視覺研究中心的海報、出版品與紀錄片，介紹藝術家、工程師和科學家如何在中心一起工作。"
   credits:
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"

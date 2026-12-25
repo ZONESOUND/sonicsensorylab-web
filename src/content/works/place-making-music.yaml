@@ -1,15 +1,17 @@
 tags: [project, workshop]
+byRole: artists
 start: "2024-09-07"
 date: "2024.9.7–9.15"
 place: { en: "Taiwan Contemporary Culture Lab (C-LAB), Taipei", zh: "臺北市大安區，空總臺灣當代文化實驗場 C-LAB" }
 image: ../../assets/works/place-making-music.jpg
 poster: false
+festival: { en: "*Wandering Music Festival*", zh: "「聲徜音樂節」" }
 en:
   title: "Place Making Music"
   by: "Po-Hao Chi, Kaffe Matthews"
   body:
-    - "Place Making Music is a sonic bike project by the artists Po-Hao Chi and Kaffe Matthews. Sounds are placed on a map of the city, and a bicycle fitted with speakers plays them as it reaches each place, so the route a rider chooses shapes the music they hear."
-    - "Over two weekends at C-LAB in Taipei, participants made their own sound for the streets nearby, laid it out with the Sonic-Bikes Mapper, and tested it by riding. On September 14 and 15, 2024, the bikes were open to the public as part of the Wandering Music Festival, with a sharing session on September 14."
+    - "*Place Making Music* is a sonic bike project by the artists **Po-Hao Chi** and **Kaffe Matthews**. Sounds are placed on a map of the city, and a bicycle fitted with speakers plays them as it reaches each place, so the route a rider chooses shapes the music they hear."
+    - "Over two weekends at C-LAB in Taipei, participants made their own sound for the streets nearby, laid it out with the Sonic-Bikes Mapper, and tested it by riding. On September 14 and 15, 2024, the bikes were open to the public as part of the *Wandering Music Festival*, with a sharing session on September 14."
     - "Sonic Sensory Lab took part in and carried out the project, supporting the two artists in working at C-LAB and joining the festival. The results were later shown in the exhibition *Another Shape of Sound*."
   credits:
     - "Organizer: Zone Sound Creative"
@@ -25,8 +27,8 @@ zh:
   title: "地方創造音樂"
   by: "紀柏豪、Kaffe Matthews"
   body:
-    - "「地方創造音樂」是藝術家紀柏豪與 Kaffe Matthews 的聲響單車計畫。聲音先放在城市地圖上，裝有喇叭的單車騎到那個地點時便會播放，騎乘者選擇的路線決定了聽到的音樂。"
-    - "在 C-LAB 的兩個週末，參與者為周邊街道製作聲音，用 Sonic-Bikes Mapper 放上地圖，再騎車實際測試。2024 年 9 月 14、15 日，聲響單車在聲徜音樂節開放公眾騎乘，14 日並舉行分享會。"
+    - "「地方創造音樂」是藝術家**紀柏豪**與 **Kaffe Matthews** 的聲響單車計畫。聲音先放在城市地圖上，裝有喇叭的單車騎到那個地點時便會播放，騎乘者選擇的路線決定了聽到的音樂。"
+    - "在 C-LAB 的兩個週末，參與者為周邊街道製作聲音，用 Sonic-Bikes Mapper 放上地圖，再騎車實際測試。2024 年 9 月 14、15 日，聲響單車在「聲徜音樂節」開放公眾騎乘，14 日並舉行分享會。"
     - "聲化感官實驗室參與並執行這項計畫，支持兩位藝術家在 C-LAB 進行創作、參與音樂節。計畫成果後來在展覽「聲音的另一種形狀」中展出。"
   credits:
     - "主辦單位：融聲創意"

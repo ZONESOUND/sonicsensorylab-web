@@ -19,6 +19,9 @@ const works = defineCollection({
   schema: ({ image }) => z.object({
     tags: z.array(z.enum(tags)).min(1),
     start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
+    byRole: z.enum(['artist', 'artists', 'instructor', 'instructors', 'speakers', 'facilitators', 'moderator', 'curator', 'team']).optional(),
+    festival: z.object(caption).strict().optional(),
+    programme: z.object(caption).strict().optional(),
     period: z.string().optional(), // overall project period if date refers to its exhibition
     exhibition: z.object(caption).strict().optional(),
     date: z.string(), // shown on the page
@@ -53,7 +56,8 @@ const works = defineCollection({
         width: z.number().positive(), height: z.number().positive(),
       }).strict().refine(r => r.x + r.width <= 100 && r.y + r.height <= 100).optional(),
     }).strict()).default([]),
-  }).strict(),
+  }).strict().refine(w => !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
+    'A byline requires a role and names in both languages.'),
 });
 
 export const collections = { works };

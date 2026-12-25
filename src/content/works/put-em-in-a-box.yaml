@@ -1,4 +1,5 @@
 tags: [exhibition]
+byRole: curator
 start: "2023-10-14"
 date: "2023.10.14–11.5"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -7,15 +8,15 @@ poster: false
 instagram: CyXPwgSvAkt
 en:
   title: "Put ’em in a Box"
-  by: "Curated by Ya-Tien Shih"
+  by: "Ya-Tien Shih"
   body:
     - "A city is like a vast container encompassing the chirps of birds, barks of dogs, human chatter, as well as the noises of traffic and construction sites. Activities happening in nature or facilitated by humans never cease to occur and generate sounds. These sounds, which permeate our daily lives, come together to form delicate fragments of a place’s past and present. They quietly accumulate beyond the bounds of language and shape our understanding of a city. Various devices for sound production and reproduction have been invented in order to capture, replicate, represent, and play these audio fragments. These devices themselves act as containers, facilitating the reception and circulation of intricate, mundane secrets."
-    - "Put ’em in a Box is a year-long project involving five artists from different cities, Po-Hao Chi, Chloe Yu Nong Lin, Samuel Beilby, Sarah Song, and suzueri (Elico Suzuki), aiming to showcase their unique perspectives on sounds through their art and exchange field recordings capturing the sounds of their local environments. The project explores the intersection of visual and audio interfaces and illustrates the multifaceted attributes of Taipei, Tainan, Tokyo, Perth, and Helsinki."
+    - "*Put ’em in a Box* is a year-long project involving five artists from different cities, Po-Hao Chi, Chloe Yu Nong Lin, Samuel Beilby, Sarah Song, and suzueri (Elico Suzuki), aiming to showcase their unique perspectives on sounds through their art and exchange field recordings capturing the sounds of their local environments. The project explores the intersection of visual and audio interfaces and illustrates the multifaceted attributes of Taipei, Tainan, Tokyo, Perth, and Helsinki."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "我們把它都裝在一個盒子裡"
-  by: "策展人：施雅恬"
+  by: "施雅恬"
   body:
     - "城市像是一個巨大的容器，容納著鳥鳴、狗叫、人語、交通與工程的噪音……交織著自然與人為的活動，無時無刻地發生與發聲。伴隨我們日常生活的這些聲響，統統成了拼湊一個地方現在與過去的小小碎片，在語言無法觸及之處默默累積、形塑了我們對於一座城市的認識。而各種發聲、留聲裝置的發明，用來紀錄、模擬、再現與播放這些資訊，它們本身亦如同一個個的容器，讓人們接收、傳達著這些複雜而瑣碎的秘密訊息。"
     - "「我們把它都裝在一個盒子裡」邀請五位居住在不同城市的藝術家宋夏然、紀柏豪、林雨儂、鈴木英倫子、塞繆爾．畢爾比，分享彼此創作中對於聲音的獨到見解，進而交換彼此周遭的田野錄音等聲音資訊。這個計畫實驗著視覺與聽覺兩者的介面轉換、討論聲音如何被捕捉、詮釋與傳達，在聆聽的當下與現場、線上會議的視窗、文字對話框、郵寄紙箱、以及最後的白盒子裡，在五位藝術家層層的接收與轉譯之下，呈現台北、台南、東京、柏斯與赫爾辛基等城市的多重樣貌。"

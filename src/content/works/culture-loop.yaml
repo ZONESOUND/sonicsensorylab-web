@@ -1,4 +1,5 @@
 tags: [project, exhibition]
+byRole: artists
 start: "2026-12-10"
 date: "2026.12.10–12.30"
 place:
@@ -14,7 +15,7 @@ en:
   title: "Culture Loop"
   by: "Lythologies (Hsu rae, Po-Hao Chi)"
   body:
-    - "*Culture Loop* is a kinetic sound installation by **Lythologies**. At its centre is a living culture of lactic acid bacteria involved in kimchi fermentation. A translucent, organ-like body slowly rises and falls in the gallery. Light passes through the vessel holding the culture and casts shifting refractions and shadows on the floor and walls, while the recorded voices of researchers and participants in the Gwangju Kimchi Festival circulate through the space."
+    - "*Culture Loop* is a kinetic sound installation by **Lythologies**. At its centre is a living culture of lactic acid bacteria involved in kimchi fermentation. A translucent, organ-like body slowly rises and falls in the gallery. Light passes through the vessel holding the culture and casts shifting refractions and shadows on the floor and walls, while the recorded voices of researchers and participants in the *Gwangju Kimchi Festival* circulate through the space."
     - "A computational model repeatedly predicts how fermentation will unfold. When the observed state later departs from the prediction, the intervals and overlaps between the voices change, and so does the movement of the suspended body. Heat produced by the computation is used to warm the culture again, so the machine that observes life also alters the conditions in which that life grows."
     - "The work begins with two meanings of the word “culture”: the cultivation of microbes, and the culture people pass on to one another as stories. It asks how predictive technologies change the stories we tell about living processes, and what new stories appear where life departs from the model."
   credits:
@@ -26,7 +27,7 @@ zh:
   title: "培養迴路"
   by: "Lythologies（徐叡平、紀柏豪）"
   body:
-    - "《培養迴路》是 **Lythologies** 的動態聲音裝置，以參與泡菜發酵的活體乳酸菌培養液為中心。半透明、宛如臟器的主體在展間中緩慢升降。光線穿過盛裝培養液的容器，在地面與牆上投下不斷變化的折射紋理與影子，研究者與光州泡菜節參與者的錄音人聲在空間中迴盪。"
+    - "《培養迴路》是 **Lythologies** 的動態聲音裝置，以參與泡菜發酵的活體乳酸菌培養液為中心。半透明、宛如臟器的主體在展間中緩慢升降。光線穿過盛裝培養液的容器，在地面與牆上投下不斷變化的折射紋理與影子，研究者與「光州泡菜節」參與者的錄音人聲在空間中迴盪。"
     - "計算模型反覆預測發酵將如何進行。當一段時間後觀測到的狀態偏離預測，人聲之間的間隔與重疊、懸吊主體的動作也隨之改變。計算產生的熱再用來溫暖培養液，觀察生命的機器因此也改變了生命生長的條件。"
     - "作品從「culture」一詞的兩個意思出發：微生物的「培養」，以及人與人之間以故事相傳的「文化」。作品探問，預測技術如何改變我們講述生命過程的故事，而在生命偏離模型預測之處，又會出現什麼新的故事。"
   credits:

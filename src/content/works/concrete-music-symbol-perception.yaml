@@ -1,4 +1,5 @@
 tags: [workshop]
+byRole: instructor
 start: "2023-09-08"
 date: "2023.9.8"
 place: { en: "Rongyu Campus, National University of Tainan, Tainan", zh: "臺南市東區，國立臺南大學榮譽校區" }
@@ -6,6 +7,7 @@ image: ../../assets/works/concrete-music-symbol-perception.jpg
 poster: true
 en:
   title: "Concrete Music & Symbol Perception Practice"
+  by: "Po-Hao Chi"
   body:
     - "Musique concrète is a way of composing with recorded sounds. A composer might repeat a few footsteps to make a rhythm or cut a passing vehicle’s engine noise into a short musical phrase."
     - "In a workshop at National University of Tainan, **Po-Hao Chi** invited students to consider how a sound could stand for a place. The session followed a workshop on interactive media design held on March 29. Students drew on walks through Tainan and material gathered during fieldwork to develop ideas for performances in the city."
@@ -13,6 +15,7 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "具象音樂與符號感知實作"
+  by: "紀柏豪"
   body:
     - "具象音樂以錄下來的聲音作為作曲的材料。例如，把幾個腳步聲反覆播放，就能組成一段節奏，也可以從車輛經過的聲音中剪出短短的樂句。"
     - "**紀柏豪**在臺南大學帶領學生討論，一段聲音如何讓人聯想到某個地方。這堂課延續 3 月 29 日舉辦的「互動媒體設計工作坊」，從臺南街區走讀與田野調查收集的素材出發，發展在城市裡移動演出的構想。"

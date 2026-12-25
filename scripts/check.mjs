@@ -11,8 +11,16 @@ for (const p of pages) {
   const visibleText = html.replace(/<(style|script)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, '');
   const metadata = [...html.matchAll(/<(?:img|meta|video)\b[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].map(m => m[0]).join('');
   if (visibleText.includes('*') || metadata.includes('*')) errors.push(`${p}: unresolved editorial markup`);
-  for (const [paragraph] of html.matchAll(/<p>[\s\S]*?<\/p>/g)) {
-    if ((paragraph.match(/<b>/g) ?? []).length > 1) errors.push(`${p}: multiple bold names in one paragraph`);
+  if (html.includes('<article>')) {
+    if (!html.includes('<dl class="details">') || !html.includes('<dd class="venue">')) {
+      errors.push(`${p}: missing labelled project details`);
+    }
+    const seen = new Set();
+    const body = html.split('<div class="body">')[1]?.split('</div>')[0] ?? '';
+    for (const [, name] of body.matchAll(/<b>([^<]+)<\/b>/g)) {
+      if (seen.has(name)) errors.push(`${p}: name emphasised twice: ${name}`);
+      seen.add(name);
+    }
   }
   if (html.includes('<header ') && !/<style id="site-layout">[\s\S]+?\.site-header[^{]*\{/.test(html)) {
     errors.push(`${p}: missing inline layout`);

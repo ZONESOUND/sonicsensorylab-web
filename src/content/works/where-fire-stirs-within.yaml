@@ -1,4 +1,5 @@
 tags: [residency, exhibition]
+byRole: artists
 start: "2026-09-12"
 date: "2026.9.12–10.11"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -11,7 +12,7 @@ en:
   title: "Where Fire Stirs Within"
   by: "Tuan Mu × Rodolphe Macabéo"
   body:
-    - "Tuan Mu and French composer Rodolphe Macabéo recorded sounds and scanned the peat bogs of Ķemeri National Park during their residency in Latvia. They had previously worked in the landscape left by wildfires near the Dune of Pilat in France."
+    - "**Tuan Mu** and French composer **Rodolphe Macabéo** recorded sounds and scanned the peat bogs of Ķemeri National Park during their residency in Latvia. They had previously worked in the landscape left by wildfires near the Dune of Pilat in France."
     - "At Sonic Sensory Lab, visitors put on a virtual reality headset to explore a landscape made from the scans and ink paintings. The artists drew on East Asian landscape painting to consider where to place the viewer, and used field recordings to convey changes in the wetland that were difficult to see."
     - "The artists also drew on Buddhist ideas about cycles of change as they observed the wetland over time."
   credits:
@@ -20,7 +21,7 @@ zh:
   title: "潛火之聲"
   by: "段沐 × Rodolphe Macabéo"
   body:
-    - "段沐與法國作曲家 Rodolphe Macabéo 曾走訪法國皮拉特沙丘附近的野火遺址。兩人在拉脫維亞駐村時，來到 Ķemeri 國家公園的泥炭沼澤，錄下濕地的聲音，並用立體掃描記錄地表的形狀。"
+    - "**段沐**與法國作曲家 **Rodolphe Macabéo** 曾走訪法國皮拉特沙丘附近的野火遺址。兩人在拉脫維亞駐村時，來到 Ķemeri 國家公園的泥炭沼澤，錄下濕地的聲音，並用立體掃描記錄地表的形狀。"
     - "在聲化感官實驗室，觀眾戴上虛擬實境頭盔，進入由掃描影像和水墨畫構成的地景。兩人參考東亞山水畫裡觀看者與山水的位置關係，也用現場錄音呈現濕地裡不容易看見的變化。"
     - "兩人也從佛教對生滅與循環的觀點，思考濕地隨時間發生的變化。"
   credits:

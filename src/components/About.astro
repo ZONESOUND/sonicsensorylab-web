@@ -34,7 +34,7 @@ const publications = [
       <div>
         {t.aboutBody.slice(1).map((p) => <p>{p}</p>)}
         <p>{t.exchange.map((part) => typeof part === 'string' ? part :
-          <a class="link" href={url(lang, `works/${part.slug}/`)}>{part.title}</a>
+          <a class="link" href={url(lang, `works/${part.slug}/`)}>{lang === 'en' ? <cite>{part.title}</cite> : part.title}</a>
         )}</p>
       </div>
     </div>

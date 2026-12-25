@@ -1,4 +1,5 @@
 tags: [workshop]
+byRole: instructor
 start: "2024-02-26"
 date: "2024.2.26"
 place: { en: "Online", zh: "線上" }
@@ -7,6 +8,7 @@ cardImage: ../../assets/works/ai-tools-and-music-generation-card.webp
 poster: true
 en:
   title: "AI Tools and Music Generation"
+  by: "Po-Hao Chi"
   body:
     - "**Po-Hao Chi** led an online workshop on making ambient music with artificial intelligence. Participants described the music they wanted in words and tried tools including MusicGen to turn those descriptions into short pieces."
     - "The group listened to how each tool handled rhythm, melody and harmony. Participants then made music to accompany an everyday activity and shared it with invited musicians and record labels for feedback."
@@ -14,6 +16,7 @@ en:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "AI 工具與音樂生成"
+  by: "紀柏豪"
   body:
     - "**紀柏豪**帶領學員用人工智慧製作氛圍音樂。學員先用文字描述想要的聲音，再試用 MusicGen 等工具，把描述變成一段音樂。"
     - "大家一起聽不同工具如何處理節奏、旋律與和聲，再各自為日常生活中的一個情境製作配樂。受邀的音樂廠牌代表與業界工作者聽完作品後，和學員討論製作上的選擇。"

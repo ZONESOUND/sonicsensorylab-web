@@ -1,4 +1,5 @@
 tags: [workshop]
+byRole: instructors
 start: "2023-07-12"
 date: "2023.7.12–8.6"
 place: { en: "CHU Resort, Fenglin, Hualien County, and Fablab Taipei", zh: "花蓮縣鳳林鎮丘丘森旅、台北自造實驗室" }
@@ -7,16 +8,18 @@ poster: false
 partOf: scale-signal-spectrum
 en:
   title: "Modular Aeolian Harp Workshop"
+  by: "Chucho Ocampo, Po-Hao Chi"
   body:
     - "An aeolian harp sounds when air flows across its strings. As the wind changes, different notes swell and fade. Even on a still day, walking with the instrument creates enough airflow to set the strings vibrating."
-    - "Chucho Ocampo and Po-Hao Chi led two versions of the workshop. Families built harps from everyday materials in Hualien. In Taipei, participants used the fabrication tools at Fablab Taipei to make parts for their instruments, then took them outside to try them while walking."
+    - "**Chucho Ocampo** and **Po-Hao Chi** led two versions of the workshop. Families built harps from everyday materials in Hualien. In Taipei, participants used the fabrication tools at Fablab Taipei to make parts for their instruments, then took them outside to try them while walking."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "模組風弦琴工作坊"
+  by: "Chucho Ocampo、紀柏豪"
   body:
     - "風吹過琴弦，弦就會振動發聲，這是風弦琴的原理。風速和風向改變時，聽到的音高和音量也會跟著變化。拿著琴走路，迎面而來的氣流也能讓琴弦發出聲音。"
-    - "Chucho Ocampo 與紀柏豪在花蓮和臺北分別帶領兩種做法。在花蓮，親子一起用身邊容易取得的材料做琴。在臺北，學員使用台北自造實驗室的設備加工零件，組裝後再帶到戶外，邊走邊試。"
+    - "**Chucho Ocampo** 與**紀柏豪**在花蓮和臺北分別帶領兩種做法。在花蓮，親子一起用身邊容易取得的材料做琴。在臺北，學員使用台北自造實驗室的設備加工零件，組裝後再帶到戶外，邊走邊試。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:

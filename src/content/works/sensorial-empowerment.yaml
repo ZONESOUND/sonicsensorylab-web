@@ -1,4 +1,5 @@
 tags: [exhibition]
+byRole: artists
 start: "2024-10-19"
 date: "2024.10.19–11.10"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -9,17 +10,19 @@ poster: true
 instagram: DBdjXf-yZJP
 en:
   title: "Sensorial Empowerment"
+  by: "Rasa Smite, Raitis Smits, Mengtai Zhang"
   body:
     - "The final theme of the exhibition series, *Sensorial Empowerment* explores how people use technology to sense urban and natural environments at macro and micro scales, and how the invisible layers around us can be translated into tangible form."
-    - "In *Deep Sensing*, Rasa Smite and Raitis Smits used a laser scan of the Irbene radio telescope in Latvia to recreate its antenna as thousands of points in space. Recordings from the observatory and images of wind and solar activity formed the sound and video installation."
+    - "In *Deep Sensing*, **Rasa Smite** and **Raitis Smits** used a laser scan of the Irbene radio telescope in Latvia to recreate its antenna as thousands of points in space. Recordings from the observatory and images of wind and solar activity formed the sound and video installation."
     - "**Mengtai Zhang**’s *Virtual Confinement* is a semi-fictional story that combines personal experience, online diaries and the background of Internet addiction. It portrays a victim trapped between an Internet addiction treatment center and the world of online games, and questions the legitimacy of the concept of Internet addiction and the social meanings behind it."
   credits:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "感官賦能"
+  by: "Rasa Smite、Raitis Smits、張孟泰"
   body:
     - "系列展覽的最終主題「感官賦能」探索人類如何透過科技感知巨觀與微觀的都會及自然環境，進而將生活周遭的無形層次轉譯為具體的表現。"
-    - "在《深度感知》中，Rasa Smite 與 Raitis Smits 用雷射掃描拉脫維亞伊爾本的電波望遠鏡，讓一個個測量點在畫面上勾勒出天線的輪廓。裝置結合天文臺的錄音，以及風向和太陽活動的影像。"
+    - "在《深度感知》中，**Rasa Smite** 與 **Raitis Smits** 用雷射掃描拉脫維亞伊爾本的電波望遠鏡，讓一個個測量點在畫面上勾勒出天線的輪廓。裝置結合天文臺的錄音，以及風向和太陽活動的影像。"
     - "**張孟泰**的《虛擬禁閉》則是一個結合個人經歷、網路日誌和網癮背景的類虛構故事，描繪了一名在網癮治療中心與網路遊戲世界間受困的受害者，藉此推測並質疑網癮概念的合法性及其背後的社會意涵。"
   credits:
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
