@@ -10,10 +10,10 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "*Deep Sensing* and the Technical Narrative of Radiotelescopes"
   by: "Rasa Smite, Raitis Smits"
-  summary: "Rasa Smite and Raitis Smits discuss the Irbene radio telescope and how they turned solar and atmospheric observations into sound and images."
+  summary: "Latvian artists Rasa Smite and Raitis Smits explain how they turned solar wind and ionospheric data into sound and images in Deep Sensing."
   body:
-    - "For *Deep Sensing*, **Rasa Smite** and **Raitis Smits** studied a radio telescope at Irbene in Latvia. Once a military listening post, its 32-metre dish now receives radio signals from space."
-    - "In this talk for *Convergence*, the artists explained how they reconstructed the telescope from laser scans and turned observations of the Sun and Earth’s upper atmosphere into sound and images. Sonic Sensory Lab later presented the work in *Sensorial Empowerment*."
+    - "**Rasa Smite** and **Raitis Smits** are Latvian media artists who co-founded the RIXC Center for New Media Culture in Riga. In *Deep Sensing*, they trace the history of the 32-metre radio telescope at Irbene, once used for military surveillance and now for radio astronomy."
+    - "At *Convergence*, the artists explained how they built a digital model of the telescope from laser scans. They used data on the solar wind and changes in Earth’s upper atmosphere to shape the sound and images of the installation. Sonic Sensory Lab later presented the work in *Sensorial Empowerment*."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -21,10 +21,10 @@ en:
 zh:
   title: "《深度感知》與電波望遠鏡的技術敘事"
   by: "Rasa Smite、Raitis Smits"
-  summary: "Rasa Smite 與 Raitis Smits 分享如何重建拉脫維亞的電波望遠鏡，將太陽與大氣的觀測資料轉為聲音和影像。"
+  summary: "拉脫維亞藝術家 Rasa Smite 與 Raitis Smits 分享如何在《深度感知》中將太陽風與電離層的觀測資料轉為聲音和影像。"
   body:
-    - "**Rasa Smite** 與 **Raitis Smits** 的《深度感知》以拉脫維亞伊爾本的電波望遠鏡為題。這座曾用於軍事監聽的設施，如今用直徑 32 公尺的天線接收來自太空的無線電波。"
-    - "在「匯聚」系列講座中，兩位藝術家介紹如何用雷射掃描重建望遠鏡的形體，再將太陽活動與地球高層大氣的觀測資料轉為聲音和影像。聲化感官實驗室隨後在「感官賦能」展出這件作品。"
+    - "拉脫維亞媒體藝術家 **Rasa Smite** 與 **Raitis Smits** 共同創辦了里加的 RIXC 新媒體文化中心。兩人的作品《深度感知》回顧伊爾本電波望遠鏡的歷史。這座直徑 32 公尺的天線曾用於軍事監聽，如今用於天文觀測。"
+    - "在「匯聚」系列講座中，兩人介紹如何透過雷射掃描建立望遠鏡的數位模型，再將太陽風與地球電離層的觀測資料轉為裝置中的聲音和影像。聲化感官實驗室隨後在「感官賦能」展出這件作品。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -43,6 +43,9 @@ reading:
   - href: https://zonesoundcreative.com/blog/deep-sensing
     en: "The making of *Deep Sensing* · Zone Sound Creative"
     zh: "《深度感知》創作過程與講座紀錄 · 融聲創意"
+  - href: https://smitesmits.com/DeepSensing.html
+    en: "*Deep Sensing* · Installation views and notes by the artists"
+    zh: "《深度感知》作品介紹與展場影像 · 藝術家網站（英文）"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

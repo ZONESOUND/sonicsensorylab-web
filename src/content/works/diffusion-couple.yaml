@@ -10,10 +10,11 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "*Diffusion Couple*: From Cross-disciplinary Incubation to Curatorial Practice"
   by: "Ya-Ling Huang, Chen-An Lee, Yi-Li Liu"
-  summary: "Ya-Ling Huang, Chen-An Lee and Yi-Li Liu discuss how two years of collaboration led to Diffusion Couple at the Kaohsiung Museum of Fine Arts."
+  summary: "Curator Ya-Ling Huang and two members of the research teams behind Diffusion Couple discuss how they brought two years of experiments into the museum."
   body:
-    - "In 2023, *Diffusion Couple* brought two years of work by nine teams of artists and researchers to the Kaohsiung Museum of Fine Arts. In this talk for *Convergence*, curator **Ya-Ling Huang** discussed how to exhibit such different approaches to research together."
-    - "**Chen-An Lee** examined how technology shapes the distinction between natural and artificial environments. **Yi-Li Liu** discussed the relationship between programming and choreography in a performance pairing dancers with a robotic arm."
+    - "In 2023, *Diffusion Couple* brought two years of work by nine teams of artists and researchers to the Kaohsiung Museum of Fine Arts. Curator **Ya-Ling Huang**, who teaches visual communication design at National Yunlin University of Science and Technology, discussed how she worked with the teams to present their different approaches to research in a single exhibition."
+    - "Media artist **Chen-An Lee** discussed the relationship between natural and artificial environments in *XNature*. One installation in the project used sound and movement to simulate an earthquake."
+    - "**Yi-Li Liu** helped coordinate *Trace*, a performance by a team from National Cheng Kung University and Anarchy Dance Theatre. Liu discussed how they drew on fieldwork in the Matsu Islands to choreograph a dance with a robotic arm."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -23,16 +24,17 @@ zh:
   by: "黃雅玲、李宸安、劉以立"
   summary: "黃雅玲、李宸安與劉以立以高雄市立美術館的「擴散耦」為例，談藝術家與研究團隊兩年間的合作如何成為一場展覽。"
   body:
-    - "「擴散耦」將九組藝術家與研究團隊歷時兩年的合作帶進高雄市立美術館。在「匯聚」系列講座中，策展人**黃雅玲**回顧如何將各組不同的研究方法呈現在同一個展覽裡。"
-    - "藝術家**李宸安**以「異自然」計畫討論科技如何改變人們對自然與人工環境的區分。**劉以立**則從「島嶼演繹」中舞者與機械手臂的共舞，談編舞與程式設計的關係。"
+    - "2023 年，高雄市立美術館的「擴散耦」展出九組藝術家與研究團隊歷時兩年的合作成果。策展人**黃雅玲**任教於國立雲林科技大學視覺傳達設計系。她回顧了與各組協調的過程，談如何在同一場展覽裡呈現不同的研究方法。"
+    - "新媒體藝術家**李宸安**從他參與的「異自然」計畫談起，探討人們如何區分自然與人造的環境。其中一件作品以聲響與動力裝置模擬地震。"
+    - "國立成功大學「島嶼演譯」計畫成員**劉以立**參與統籌演出《跡》。他介紹團隊如何從馬祖的田野調查取材，與安娜琪舞蹈劇場共同編排舞者與機械手臂共舞的段落。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
     - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/diffusion-coupling-1.jpg
-    en: "A presentation during the talk."
-    zh: "講座現場。"
+    en: "Gallery layouts projected during the talk."
+    zh: "講者展示展場配置。"
   - image: ../../assets/works/diffusion-coupling-2.jpg
     en: "A presentation during the talk."
     zh: "講座現場。"
@@ -41,8 +43,14 @@ gallery:
     zh: "「匯聚」國際交流展海報。"
 reading:
   - href: https://zonesoundcreative.com/blog/diffusion-couple
-    en: "Research and curating in *Diffusion Couple* · Zone Sound Creative"
+    en: "Research and curating in *Diffusion Couple* · Zone Sound Creative (in Chinese)"
     zh: "「擴散耦」的研究與策展過程 · 融聲創意"
+  - href: https://nstc-artstech.net/project/xnature-zh
+    en: "*XNature* · Arts and Technology NSTC (in Chinese)"
+    zh: "「異自然」計畫作品與團隊 · 國科會科技藝術跨域融合與創新研究計畫"
+  - href: https://nstc-artstech.net/project/island-performance-zh
+    en: "Dance and robotics in the Matsu Islands · Arts and Technology NSTC (in Chinese)"
+    zh: "「島嶼演譯」計畫作品與團隊 · 國科會科技藝術跨域融合與創新研究計畫"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

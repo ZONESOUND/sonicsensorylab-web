@@ -1,5 +1,8 @@
 tags: [workshop]
 byRole: instructors
+contributors:
+  - { role: moderator, zh: "溫在弘", en: "Tzai-Hung Wen" }
+  - { role: panelist, zh: "施雅恬", en: "Ya-Tien Shih" }
 start: "2023-05-13"
 date: "2023.5.13"
 place: { en: "Room 306, Department of Geography, National Taiwan University, Taipei", zh: "臺北市大安區，國立臺灣大學地理系館 306 教室" }
@@ -12,22 +15,21 @@ en:
   by: "Po-Hao Chi, Yuchin Chen, Hui-Chun Yang"
   summary: "At National Taiwan University, participants explored data sonification by using Taipei Metro figures to control a synthesizer in Max."
   body:
-    - "“Voice of Mobility” introduced sonification through Taipei Metro data. Assigning higher notes to larger numbers turns a series of figures into a melody. What changes become easier to hear when volume or tone colour varies instead?"
-    - "Professor **Tzai-Hung Wen** and curator **Ya-Tien Shih** joined a discussion on how geographers study movement. **Hui-Chun Yang** introduced the data, and **Po-Hao Chi** and **Yuchin Chen** guided participants in using Max to control a synthesizer with the figures."
+    - "How do geographers study the way people move through a city? Before the workshop, **Tzai-Hung Wen**, professor of geography at National Taiwan University, moderated a discussion with curator **Ya-Tien Shih** and the three instructors on how to represent movement in sound."
+    - "Artist **Hui-Chun Yang** introduced the data. **Po-Hao Chi** and **Yuchin Chen** of Sonic Sensory Lab then showed participants how to use Taipei Metro figures to control a synthesizer in Max. The group compared what they could hear when changes in the figures affected pitch, volume or tone colour."
   credits:
-    - "Instructors: Po-Hao Chi, Yuchin Chen and Hui-Chun Yang"
-    - "Hosted by Professor Tzai-Hung Wen in collaboration with the Department of Geography and the Spatial Information Research Center, National Taiwan University"
+    - "Organizer: Zone Sound Creative"
+    - "Academic partners: Department of Geography and Spatial Information Research Center, National Taiwan University"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Voice of Mobility 資料聲音化工作坊"
   by: "紀柏豪、陳瑜璟、楊惠鈞"
   summary: "臺大地理系的資料聲音化工作坊以臺北捷運為例，讓學員嘗試用合成器將資料轉為音樂，聽出數值的變化。"
   body:
-    - "「Voice of Mobility」以臺北捷運的資料介紹聲音化。如果數字愈大，音就愈高，聽一段旋律便能分辨數值的升降。改用音色或音量來表現時，哪些變化會更容易聽出來？"
-    - "在「為什麼要資料聲音化？」座談中，臺大地理系**溫在弘**教授與策展人**施雅恬**等人討論地理學如何研究人的移動。隨後由**楊惠鈞**介紹資料的特性，**紀柏豪**與**陳瑜璟**帶領學員在 Max 軟體中用捷運資料控制合成器，試聽不同的設定。"
+    - "地理學家如何研究人在城市中的移動？臺大地理系**溫在弘**教授主持「為什麼要資料聲音化？」座談，與策展人**施雅恬**及三位講師討論如何用聲音呈現人群移動的規律。"
+    - "座談後，創作者**楊惠鈞**介紹資料的特性，聲化感官實驗室的**紀柏豪**與**陳瑜璟**帶領學員在 Max 軟體中用臺北捷運的資料控制合成器。學員比較同一組數值用音高、音量或音色呈現時，聽起來有什麼不同。"
   credits:
-    - "講師：紀柏豪、陳瑜璟、楊惠鈞"
-    - "主持人：國立臺灣大學地理系溫在弘教授"
+    - "活動籌辦：融聲創意"
     - "學術合作：臺大地理系、臺大空間資訊中心"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:

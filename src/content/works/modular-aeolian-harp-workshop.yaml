@@ -11,7 +11,7 @@ en:
   by: "Chucho Ocampo, Po-Hao Chi"
   summary: "Chucho Ocampo and Po-Hao Chi taught participants in Hualien and Taipei to make portable harps played by wind or by walking."
   body:
-    - "For *Scale, Signal, Spectrum*, **Chucho Ocampo** and **Po-Hao Chi** taught participants to make portable aeolian harps. Air flowing across the strings makes them vibrate. Even walking with the harp can set the strings sounding."
+    - "For *Scale, Signal, Spectrum*, Mexican artist and architect **Chucho Ocampo** and Taiwanese sound artist **Po-Hao Chi** taught participants to make portable aeolian harps. Even the breeze from walking with a harp can set its strings vibrating."
     - "Families in Hualien built harps from everyday materials. In Taipei, participants made parts at Fablab Taipei, assembled the instruments and took them outdoors to hear how the sound changed as they walked."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
@@ -20,10 +20,14 @@ zh:
   by: "Chucho Ocampo、紀柏豪"
   summary: "Chucho Ocampo 與紀柏豪在花蓮與臺北帶領學員製作風弦琴，體驗走路時迎面而來的氣流如何讓琴弦發聲。"
   body:
-    - "在「尺度・訊號・光譜」計畫中，**Chucho Ocampo** 與**紀柏豪**帶領學員製作能隨身攜帶的風弦琴。氣流吹過琴弦時會引起振動，拿著琴走路也能讓琴弦發聲。"
+    - "「尺度・訊號・光譜」駐村期間，墨西哥藝術家兼建築師 **Chucho Ocampo** 與臺灣聲音藝術家**紀柏豪**帶領學員製作能隨身攜帶的風弦琴。氣流吹過琴弦時會引起振動，拿著琴走路也能讓琴弦發聲。"
     - "花蓮場的親子用日常材料一起做琴。臺北場的學員則在台北自造實驗室加工零件，組裝後帶到戶外，邊走邊試風向和步伐如何影響琴聲。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+reading:
+  - href: https://zonesoundcreative.com/blog/khanun
+    en: "Chucho Ocampo’s *Khanun*, an installation using harps from the workshops · Zone Sound Creative"
+    zh: "融聲創意，〈感知風的語言，環境共鳴的藝術探索：卡努〉"
 gallery:
   - image: ../../assets/works/harp-taipei.jpg
     en: "Strings and laser-cut parts at Fablab Taipei."

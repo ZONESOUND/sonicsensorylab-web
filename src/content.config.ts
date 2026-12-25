@@ -4,6 +4,10 @@ import { z } from 'astro/zod';
 import { tags } from './tags';
 
 // Both languages are required: a work missing either one fails the build.
+const role = z.enum([
+  'artist', 'artists', 'instructor', 'instructors', 'speaker', 'speakers', 'scientists',
+  'facilitators', 'moderator', 'panelist', 'panelists', 'curator', 'director', 'filmIntroduction', 'partner', 'team',
+]);
 const text = z.object({
   title: z.string().min(1),
   by: z.string().optional(),
@@ -31,7 +35,8 @@ const works = defineCollection({
     return z.object({
       tags: z.array(z.enum(tags)).min(1),
       start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
-      byRole: z.enum(['artist', 'artists', 'instructor', 'instructors', 'speakers', 'facilitators', 'moderator', 'curator', 'team']).optional(),
+      byRole: role.optional(),
+      contributors: z.array(z.object({ role, ...caption }).strict()).default([]),
       festival: z.object(caption).strict().optional(),
       programme: z.object(caption).strict().optional(),
       period: z.string().optional(), // overall project period if date refers to its exhibition
@@ -72,7 +77,12 @@ const works = defineCollection({
         credit: z.object(caption).strict().optional(),
       }).strict()).default([]),
     }).strict().refine(w => !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
-      'A byline requires a role and names in both languages.');
+      'A byline requires a role and names in both languages.')
+      .refine(w => {
+        const roles = w.contributors.map(c => c.role);
+        if (w.byRole) roles.push(w.byRole);
+        return new Set(roles).size === roles.length;
+      }, 'Group names with the same role on one line.');
   },
 });
 

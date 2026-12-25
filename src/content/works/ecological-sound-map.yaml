@@ -1,27 +1,37 @@
 tags: [workshop]
+byRole: instructors
 start: "2024-04-28"
 date: "2024.4.28"
-place: { en: "University Café and the neighbourhood near Taipei Songshan Airport, Taipei", zh: "臺北市，相信世代 University Café 及松山機場附近眷村" }
+time: "10:00–16:00"
+place: { en: "University Cafe and the Minfu neighbourhood, Songshan District, Taipei", zh: "臺北市松山區，相信世代 University Cafe 及民福里一帶" }
 image: ../../assets/works/ecological-sound-map.jpg
 poster: false
 en:
   title: "Ecological Sound Map Workshop"
+  by: "Fifi Hu, Qi-En Wang"
   summary: "Young volunteers drew a map of plants and animals near Taipei Songshan Airport and connected their illustrations to recordings played by touch."
   body:
-    - "Young volunteers returned to the neighbourhood near Taipei Songshan Airport where they had made a sound map in March. This time they joined a nature guide to identify local plants and animals and draw an illustrated map that visitors could play by touch."
-    - "The volunteers connected the drawings to a touch-sensitive circuit board and paired each illustration with a recording. At University Café, visitors could follow the walk with their fingertips."
+    - "Young volunteers returned to the neighbourhood near Taipei Songshan Airport where they had made recordings in March. With **Fifi Hu** of Zone Sound Creative and **Qi-En Wang** of the Believe in Next Generation Association, they identified local plants and animals, recorded sounds and sketched what they saw."
+    - "The team combined drawings and recordings from both workshops in a sound map at University Cafe. A touch-sensitive circuit board let visitors tap a drawing to hear a recording made at that spot."
   credits:
-    - "In collaboration with the Believe in Next Generation Association"
+    - "Organizer: Zone Sound Creative"
+    - "Co-organizer: Believe in Next Generation Association"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "有聲生態地圖工作坊"
+  by: "胡貽斐、王啟恩"
   summary: "青年志工走訪松山機場附近的眷村，將沿途觀察到的動植物畫成地圖。觀眾觸碰圖案，就能聽到對應的錄音。"
   body:
-    - "「有聲生態地圖工作坊」延續青年志工在松山機場附近眷村的聲音調查。這次志工跟著生態導覽老師辨認沿途的動植物，將觀察到的景物畫成一幅可以觸摸發聲的地圖。"
-    - "志工將圖案接上感應觸碰的電路板，把每幅插畫與一段錄音配對。地圖在相信世代 University Café 展出，觀眾可以用手指沿著圖上的路徑重聽這趟走讀。"
+    - "延續三月的社區錄音走讀，融聲創意的**胡貽斐**與台灣相信世代發展協會的**王啟恩**帶領青年志工再訪松山機場旁的眷村。志工沿途辨認動植物，以錄音和寫生記錄所見所聞。"
+    - "團隊將兩場工作坊的插畫與錄音製成一幅有聲地圖，在相信世代 University Cafe 展出。每幅插畫都接上觸控感應板，觀眾輕觸圖案，就能聽到在當地錄下的聲音。"
   credits:
-    - "合作單位：相信世代發展協會"
+    - "主辦單位：融聲創意"
+    - "協辦單位：台灣相信世代發展協會"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+reading:
+  - href: https://zonesoundcreative.com/portfolio/soundmap-workshop
+    en: "Soundmap Workshops · Zone Sound Creative"
+    zh: "融聲創意，〈有聲社區地圖工作坊〉"
 gallery:
   - image: ../../assets/works/ecology-walk.jpg
     en: "Participants on a walk during the workshop."

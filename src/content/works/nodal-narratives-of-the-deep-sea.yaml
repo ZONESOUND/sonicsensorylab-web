@@ -1,5 +1,7 @@
 tags: [talk]
-byRole: speakers
+byRole: speaker
+contributors:
+  - { role: panelist, zh: "紀柏豪", en: "Po-Hao Chi" }
 start: "2024-06-23"
 date: "2024.6.23"
 place: { en: "Online", zh: "線上" }
@@ -10,22 +12,22 @@ poster: true
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "The Ocean Politics in *Nodal Narratives of the Deep Sea*"
-  by: "Aarti Sunder, Po-Hao Chi"
+  by: "Aarti Sunder"
   summary: "Aarti Sunder and Po-Hao Chi discuss the routes of undersea cables and the politics and ecology of communication between continents."
   body:
-    - "In *Nodal Narratives of the Deep Sea*, **Aarti Sunder** used maps, drawings and models to trace undersea cables between continents and examine how marine habitats and national interests shape their routes."
-    - "In this talk for *Convergence*, Sunder traced a connection between early submarine telegraphy and Southeast Asian forests. Gutta-percha, a material from trees in the region, insulated the cables. Curator **Po-Hao Chi** joined her to compare existing cable routes with the fictional networks in her work."
+    - "Indian artist **Aarti Sunder** uses drawing, video and writing to explore the labour and infrastructure behind digital communication. In *Nodal Narratives of the Deep Sea*, she used maps, drawings and models to trace the paths of undersea cables between continents."
+    - "In her talk, Sunder traced the history of gutta-percha, a material from Southeast Asian trees used to insulate early submarine telegraph cables. She and *Convergence* curator **Po-Hao Chi** discussed how artists can draw on fiction and scientific accounts to explore the colonial history of these networks."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
     - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "《深海節點故事》中的海洋政治"
-  by: "Aarti Sunder、紀柏豪"
+  by: "Aarti Sunder"
   summary: "藝術家 Aarti Sunder 與策展人紀柏豪從海底電纜的路徑，討論跨洲通訊、海洋生態與地緣政治的關係。"
   body:
-    - "**Aarti Sunder** 的《深海節點故事》以地圖、插畫與模型描繪跨洲通訊電纜在海底的路徑，探討海洋生態與各國利益如何影響電纜的鋪設。"
-    - "在「匯聚」系列講座中，Sunder 從早期海底電報線使用的絕緣材料馬來膠談起，說明遠距通訊與東南亞森林的關係。策展人**紀柏豪**隨後與她對照實際的電纜路徑和作品中虛構的通訊網絡。"
+    - "印度藝術家 **Aarti Sunder** 透過繪畫、錄像與寫作，探討維繫數位通訊的勞動與基礎設施。她在《深海節點故事》中以地圖、插畫與模型，描繪連接各大洲的海底電纜路徑。"
+    - "早期的海底電報線以東南亞樹木所產的馬來膠作為絕緣材料。Sunder 從這段歷史談起，與「匯聚」策展人**紀柏豪**討論藝術家如何透過虛構故事與科學文獻，探究殖民時期通訊網絡的形成。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -34,6 +36,9 @@ reading:
   - href: https://zonesoundcreative.com/blog/nodal-narratives-of-the-deep-sea
     en: "Aarti Sunder on the history of submarine cables · Zone Sound Creative"
     zh: "Aarti Sunder 談海底電纜的歷史與作品發展 · 融聲創意"
+  - href: https://www.zku-berlin.org/fellows/673/
+    en: "*Nodal Narratives of the Deep Sea* · Artist residency at ZK/U Berlin"
+    zh: "《深海節點故事》駐村計畫 · 柏林 ZK/U（英文）"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

@@ -10,10 +10,10 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "*Messages*: Concert Selection and Discussion"
   by: "Ching-Wen Chao, Vicky Chu"
-  summary: "Composer Ching-Wen Chao and Vicky Chu of the Taiwan Space Agency discuss the orchestral work Messages at a screening of concert excerpts."
+  summary: "Composer Ching-Wen Chao and Vicky Chu of the Taiwan Space Agency discuss the journey of the FORMOSAT-7 satellites and the orchestral work they inspired."
   body:
-    - "Commissioned by the Taiwan Space Agency, **Ching-Wen Chao** drew on images of satellites and space exploration for her orchestral work *Messages*. It premiered in the *Formosat* concert series and featured in a short film released by the agency in 2019."
-    - "Sonic Sensory Lab screened excerpts from the concert as part of *Convergence*. Chao and **Vicky Chu**, the agency’s deputy director general, introduced the music and discussed how the composer worked with the space research team."
+    - "Taiwan’s space agency commissioned **Ching-Wen Chao**, a professor of composition at National Taiwan Normal University, to write *Messages* for the 2019 launch of the FORMOSAT-7 weather satellites. The orchestral work follows a satellite as it makes contact with a ground station. In a passage depicting a storm, voices imitate rain and a bass drum sounds like thunder."
+    - "At a screening of concert excerpts during *Convergence*, Chao explained how she composed the score after watching engineers test the satellites. **Vicky Chu**, deputy director general of the Taiwan Space Agency, traced the development of Taiwan’s satellite programme from FORMOSAT-1 to FORMOSAT-7."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -21,10 +21,10 @@ en:
 zh:
   title: "《來自遙遠的訊息》音樂會選粹＋演前導聆與演後座談"
   by: "趙菁文、朱崇惠"
-  summary: "作曲家趙菁文與國家太空中心副主任朱崇惠分享衛星與太空探索如何成為管絃樂曲《來自遙遠的訊息》的創作素材。"
+  summary: "作曲家趙菁文與國家太空中心副主任朱崇惠在音樂會選粹放映前後，分享福衛七號的發射歷程與管絃樂曲《來自遙遠的訊息》的創作背景。"
   body:
-    - "作曲家**趙菁文**受國家太空中心委託，將衛星與太空探索的意象寫成管絃樂曲《來自遙遠的訊息》。樂曲在「福爾摩沙衛星系列音樂會」首演，也收錄於中心在 2019 年發行的短片《獻給遠行的孩子》。"
-    - "聲化感官實驗室在「匯聚」系列活動中放映音樂會選粹。趙菁文與國家太空中心副主任**朱崇惠**透過導聆與映後座談，分享作曲家與太空研究團隊合作的經過。"
+    - "為了迎接 2019 年福衛七號氣象衛星升空，國家太空中心委託國立臺灣師範大學音樂系教授**趙菁文**創作管絃樂曲《來自遙遠的訊息》。樂曲描寫衛星與地面站互傳訊息的過程。在描繪暴風雨的段落裡，樂團用人聲模擬雨聲，用大鼓模仿雷鳴。"
+    - "聲化感官實驗室在「匯聚」展覽期間放映音樂會選粹。趙菁文在導聆中分享創作過程，靈感來自她在太空中心目睹的衛星測試與研究人員的解說。國家太空中心副主任**朱崇惠**則從福衛一號談到福衛七號，回顧臺灣衛星計畫的發展。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -38,8 +38,11 @@ gallery:
     zh: "海報。"
 reading:
   - href: https://zonesoundcreative.com/blog/messages
-    en: "Concert screening and discussion · Zone Sound Creative"
+    en: "Concert screening and discussion · Zone Sound Creative (in Chinese)"
     zh: "音樂會放映與座談紀錄 · 融聲創意"
+  - href: "https://pr.ntnu.edu.tw/news/index.php?id=19985&mode=data"
+    en: "Ching-Wen Chao on composing *Messages* · National Taiwan Normal University (in Chinese)"
+    zh: "趙菁文談《來自遙遠的訊息》的創作 · 國立臺灣師範大學"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

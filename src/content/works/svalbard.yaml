@@ -1,5 +1,7 @@
 tags: [talk]
 byRole: moderator
+contributors:
+  - { role: speakers, zh: "Cody Paige、Patrick Chwalek、Nancy Valladares、徐叡平", en: "Cody Paige, Patrick Chwalek, Nancy Valladares, Hsu rae" }
 start: "2024-06-08"
 date: "2024.6.8"
 place: { en: "Online", zh: "線上" }
@@ -13,9 +15,9 @@ en:
   by: "Maggie Coblentz"
   summary: "Maggie Coblentz hosts a conversation about testing instruments for lunar exploration, recording wild geese and making art on Svalbard."
   body:
-    - "On the Norwegian archipelago of Svalbard, researchers test instruments for lunar exploration and study migrating birds. Artist **Maggie Coblentz** chaired an online conversation about fieldwork in the Arctic for *Convergence*."
-    - "**Cody Paige** of the MIT Space Exploration Initiative described testing laser scanning techniques for mapping the Moon. **Patrick Chwalek** explained how his team used ten synchronised microphones to record geese from several directions."
-    - "**Nancy Valladares** and **Hsu rae** of Lythologies presented *Stories Written by the Sky*. The discussion turned to the carbon footprint of travelling to the Arctic to make art."
+    - "**Maggie Coblentz**, an artist and researcher, founded Fieldscape to bring artists and scientists together on field expeditions. She moderated this online discussion with two teams who worked on Svalbard, a Norwegian archipelago in the Arctic."
+    - "**Cody Paige**, director of the MIT Media Lab’s Space Exploration Initiative, described testing laser scanners on Svalbard to prepare for mapping the Moon. **Patrick Chwalek**, who develops sensors for field research at the lab, explained how his team used ten synchronised microphones to record geese."
+    - "Artists **Nancy Valladares** and **Hsu rae** of the collective Lythologies introduced *Stories Written by the Sky*, a project inspired by the Svalbard Global Seed Vault. An audience question prompted a discussion about the carbon footprint of travelling to the Arctic to make art."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -25,9 +27,9 @@ zh:
   by: "Maggie Coblentz"
   summary: "Maggie Coblentz 邀請研究者與藝術家分享在斯瓦巴群島測試月球測繪工具、記錄雁鳴與創作的經驗。"
   body:
-    - "挪威斯瓦巴群島是月球探測儀器的測試地點，也是候鳥研究的現場。藝術家 **Maggie Coblentz** 主持這場「匯聚」線上座談，邀請研究者與藝術家分享在北極工作的經驗。"
-    - "麻省理工學院太空探索計畫的 **Cody Paige** 介紹如何用雷射掃描測試月球地形測繪技術。**Patrick Chwalek** 則以十支同步錄音的麥克風，記錄從不同方向傳來的雁鳴。"
-    - "岩性合作社的 **Nancy Valladares** 與**徐叡平**介紹《Stories Written by the Sky》，並討論前往北極創作所產生的碳排放。"
+    - "藝術家兼研究員 **Maggie Coblentz** 創辦 Fieldscape，邀請藝術家與科學家共同進行田野調查。這場線上座談由她主持，兩支考察隊分享了在挪威斯瓦巴群島的研究與創作經驗。"
+    - "麻省理工學院媒體實驗室太空探索計畫主任 **Cody Paige** 分享團隊如何在島上測試雷射掃描設備，為測繪月球地形做準備。**Patrick Chwalek** 在同一實驗室研發野外感測設備，他介紹了團隊用來記錄雁鳴的十支同步麥克風。"
+    - "岩性合作社的藝術家 **Nancy Valladares** 與**徐叡平**介紹了受斯瓦巴全球種子庫啟發的創作計畫《天空寫下的故事》。兩人也回應觀眾對北極考察碳排放的提問。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -36,6 +38,9 @@ reading:
   - href: https://zonesoundcreative.com/blog/svalbard
     en: "Fieldwork and the discussion on Svalbard · Zone Sound Creative"
     zh: "斯瓦巴群島田野研究與座談紀錄 · 融聲創意"
+  - href: https://act.mit.edu/2024/07/convergence-artistic-explorations-from-nature-to-society/
+    en: "Fieldscape’s Arctic fieldwork in *Convergence* · MIT Program in Art, Culture and Technology"
+    zh: "「匯聚」展覽中的 Fieldscape 極地田野研究 · 麻省理工學院藝術、文化與科技學程（英文）"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

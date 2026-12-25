@@ -9,20 +9,20 @@ poster: true
 en:
   title: "Max for Live + RNBO Workshop"
   by: "Po-Hao Chi"
-  summary: "Po-Hao Chi taught participants to build a synthesizer in Max and play it in Ableton Live and a web browser using Max for Live and RNBO."
+  summary: "Po-Hao Chi demonstrated how to use Max to control sound with images in Ableton Live and make electronic instruments playable online."
   body:
-    - "**Po-Hao Chi** taught participants to design a synthesizer that could be played in a music studio or on a website. They used Max, a program in which musicians connect components on screen to generate and shape sound."
-    - "Max for Live let participants play their instruments in the music software Ableton Live. With RNBO, an extension for Max, they could publish the same instrument online for anyone to play in a browser."
+    - "Sound artist **Po-Hao Chi** showed participants how to use images to control sound in Ableton Live. They used Max for Live to edit a musical device by connecting components on screen."
+    - "Chi also introduced RNBO, an extension for Max that lets musicians turn a project into a web application. A synthesizer built in Max, for example, can be played in a browser."
   credits:
     - "Teaching assistant: Fifi Hu"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "Max for Live + RNBO 實作"
   by: "紀柏豪"
-  summary: "紀柏豪帶領學員用 Max 設計合成器，透過 Max for Live 與 RNBO，讓同一件樂器能在編曲軟體與網頁上演奏。"
+  summary: "紀柏豪示範如何用 Max for Live 讓影像控制聲音，並介紹以 RNBO 將電子樂器放上網頁的方法。"
   body:
-    - "**紀柏豪**帶領學員設計一件能在編曲軟體與網頁上演奏的電子樂器。學員在 Max 軟體裡連接產生聲音與改變音色的元件，組成一台合成器。"
-    - "透過 Max for Live，學員可以在 Ableton Live 裡演奏這台合成器。再用 Max 的擴充工具 RNBO 將它製作成網頁，其他人只要打開瀏覽器就能試奏。"
+    - "聲音藝術家**紀柏豪**示範如何在編曲軟體 Ableton Live 裡用影像控制聲音。學員透過 Max for Live 修改畫面上各個元件的連接方式，改變聲音對影像的反應。"
+    - "紀柏豪也介紹了 Max 的擴充工具 RNBO。以合成器為例，創作者可以用 RNBO 把在 Max 裡設計的樂器放上網頁，讓其他人打開瀏覽器就能試奏。"
   credits:
     - "助教：胡貽斐"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"

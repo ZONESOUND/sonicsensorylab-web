@@ -151,7 +151,8 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .details dt { font-size: 13px; }
 .details dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; text-wrap: pretty; }
 .details .byline { font-weight: 600; }
-.byline span, .venue span, .body > p b { white-space: nowrap; }
+.byline span { display: inline-block; max-width: 100%; }
+.venue span, .body > p:lang(zh-Hant) b { white-space: nowrap; }
 .details .venue { text-wrap: balance; }
 .work-tags { display: flex; flex-wrap: wrap; gap: 0 1.1em; margin-top: .8em; font-size: 14px; }
 .work-tags a { white-space: nowrap; }

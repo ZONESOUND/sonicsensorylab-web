@@ -29,7 +29,10 @@ const related = all.filter(w => w.id !== work.id &&
 const labels = t.details;
 const artistHeading = lang === 'zh' ? '參展藝術家' : 'Exhibiting artists';
 // Allow breaks between people, keeping a given name with its surname.
-const byline = text.by?.split(/(, |、| × | ?[（(]|[）)])/u);
+const bylines = [
+  ...(byRole && text.by ? [{ role: byRole, names: text.by }] : []),
+  ...work.data.contributors.map(c => ({ role: c.role, names: c[lang] })),
+];
 const dateLabel = period ? (lang === 'zh' ? '展期' : 'Exhibition')
   : date.includes('–') ? labels.dates : labels.date;
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
@@ -66,8 +69,11 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
       <h1>{text.title.split(/\n|(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
       <div class="meta">
         <dl class="details">
-          {byRole && <><dt>{t.roles[byRole]}</dt><dd class="byline">{byline?.map((part, i) =>
-            i % 2 || !part ? part : <span>{part}</span>)}</dd></>}
+          {bylines.map(({ role, names }) => <>
+            <dt>{t.roles[role]}</dt>
+            <dd class="byline">{names.split(/((?<=,) |(?<=、)| × | ?[（(]|[）)])/u).map((part, i) =>
+              i % 2 || !part ? part : <span>{part}</span>)}</dd>
+          </>)}
           {artists.length > 0 && <><dt>{t.roles.artists}</dt><dd><a class="link" href="#artists">
             {lang === 'zh' ? `查看 ${artists.length} 位藝術家簡介` : `View ${artists.length} artist profiles`} ↓
           </a></dd></>}

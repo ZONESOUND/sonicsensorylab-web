@@ -1,5 +1,7 @@
 tags: [talk]
-byRole: speakers
+byRole: artists
+contributors:
+  - { role: moderator, zh: "賴慧珈", en: "Goat Lai" }
 start: "2026-10-23"
 date: "2026.10.23"
 place: { en: "Online", zh: "線上" }
@@ -10,20 +12,23 @@ instagram: Dethve-k0Ak
 partOf: subterranea
 en:
   title: "Residency Talk: Tuan Mu and ChiaYi Chen"
-  by: "Tuan Mu, ChiaYi Chen, Goat Lai"
+  by: "Tuan Mu, ChiaYi Chen"
   summary: "Tuan Mu and ChiaYi Chen discuss how seasonal changes and local introductions shaped their fieldwork in Latvia’s peat bogs and coastal bunkers."
   body:
-    - "**Tuan Mu** and **ChiaYi Chen** spent different seasons in Latvia as artists in residence at the RIXC Center for New Media Culture. In an online conversation with *Subterranea* curator **Goat Lai**, they compared how daylight, weather and local introductions shaped their fieldwork."
-    - "Mu returned to the peat bogs of Ķemeri National Park to document seasonal changes in the moss and pools. Chen discussed the abandoned bunkers on the coast near Liepāja and how she incorporated textures from the site into *Fallen Landscapes*."
+    - "Artists **Tuan Mu** and **ChiaYi Chen** spent different seasons in Latvia as residents at the RIXC Center for New Media Culture in Riga. **Goat Lai**, a researcher on the *Subterranea* project, moderated their online conversation."
+    - "In the peat bogs of Ķemeri National Park, Mu watched moss turn from green to reddish brown. Trained in ink painting, he combined 3D scans of the bogs with the brushwork traditionally used to depict moss in landscapes."
+    - "Chen explores the changing relationship between vegetation and buildings through video installations and augmented reality. Local residents helped shape her route. For *Fallen Landscapes*, she collected concrete textures from abandoned bunkers on the coast near Liepāja."
   credits:
+    - "Organizers: Department of Cultural Affairs, Taipei City Government, Sonic Sensory Lab, Zone Sound Creative and NOW studio"
     - "Subterranea exchange sponsors: Ministry of Culture, Taiwan; Department of Cultural Affairs, Taipei City Government; Youth Department, New Taipei City Government; State Culture Capital Foundation of Latvia; Riga City Council"
 zh:
   title: "異地共構：國際駐村創作經驗分享"
-  by: "段沐、陳家翊、賴慧珈"
+  by: "段沐、陳家翊"
   summary: "段沐與陳家翊分享在拉脫維亞的駐村經驗，從泥炭沼澤到海岸碉堡，討論季節與居民引介如何影響田野工作。"
   body:
-    - "**段沐**與**陳家翊**先後到拉脫維亞里加的 RIXC 新媒體文化中心駐村。在「潛域」策展人**賴慧珈**主持的線上對談中，兩人比較日照、氣溫與當地居民的引介如何影響田野調查的路線與時間。"
-    - "段沐多次走訪 Ķemeri 國家公園的泥炭沼澤，觀察苔蘚與積水隨季節發生的變化。陳家翊則介紹 Liepāja 海岸的廢棄碉堡，以及她如何將現場採集的紋理用在《枯景地景》中。"
+    - "藝術家**段沐**與**陳家翊**先後到拉脫維亞里加的 RIXC 新媒體文化中心駐村。在「潛域」計畫研究員**賴慧珈**主持的線上對談中，兩人分享不同季節的田野經驗。"
+    - "段沐從水墨畫的「苔點」筆法談起。他多次走訪 Ķemeri 國家公園的泥炭沼澤，觀察苔蘚如何隨季節由綠轉為紅褐色，再將立體掃描的地景與水墨畫結合。"
+    - "陳家翊以影像裝置與擴增實境探討植被與建築的關係。她分享當地居民如何引導她安排田野路線，以及她如何將 Liepāja 海岸廢棄碉堡的混凝土紋理融入《枯景地景》。"
   credits:
     - "「潛域」交流計畫贊助單位：文化部、臺北市政府文化局、新北市政府青年局、拉脫維亞國家文化首都基金會、里加市議會"
     - "主辦單位：臺北市政府文化局、聲化感官實驗室、融聲創意、鬧工作室"

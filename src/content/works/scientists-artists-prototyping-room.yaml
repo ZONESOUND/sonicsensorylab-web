@@ -1,5 +1,7 @@
 tags: [talk]
-byRole: speakers
+byRole: scientists
+contributors:
+  - { role: artists, zh: "蘇文琪、姚睿蘭", en: "Su Wen-Chi, Yao Jui-Lan" }
 start: "2024-07-20"
 date: "2024.7.20"
 place: { en: "Conference Room 13, 2F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 2 樓第 13 會議室" }
@@ -9,22 +11,26 @@ poster: false
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Scientists × Artists Prototyping Room"
-  by: "Chia-Chen Kuo, Hsiu-Hui Chang, Wen-Chi Su, Jui-Lan Yao"
-  summary: "Two artists and two scientists compared research methods in a forum on collaboration across performance, computing and biomedical research."
+  by: "Chia-Chen Kuo, Hsiao-Hui Chang"
+  summary: "A roundtable pairing scientists with artists led to a collaboration between Hsiao-Hui Chang and Yao Jui-Lan on the video installation Mole-Ancestors."
   body:
-    - "Sonic Sensory Lab and the Coevolution Research Assembly invited two scientists and two artists to compare working methods and identify questions they might pursue together."
-    - "**Chia-Chen Kuo** discussed cloud computing for stage imagery and **Hsiu-Hui Chang** introduced the use of genetic modification in biomedical research. Performing artist **Wen-Chi Su** spoke about technology and the body. Visual artist **Jui-Lan Yao** reflected on working with scientists and local communities."
+    - "For the *Convergence* exhibition, Sonic Sensory Lab and the Coevolution Research Assembly invited two scientists and two artists to meet in pairs and propose joint projects."
+    - "**Chia-Chen Kuo**, a researcher at the National Center for High-performance Computing, described how her team used cloud computing to render smoke in real time for a performance by choreographer **Huang Yi**. **Su Wen-Chi**, choreographer and founder of YILAB, explored how performing alongside a digital double changes a dancer’s sense of their own body."
+    - "**Hsiao-Hui Chang**, who bred mice for biomedical research at the National Laboratory Animal Center, discussed alternatives to animal testing. Visual artist **Yao Jui-Lan** drew on her fieldwork in the mining town of Jinguashi to describe how she works with scientists and local communities."
+    - "After meeting Chang at the forum, Yao visited her at the centre to discuss the script for *Mole-Ancestors*. In this two-channel video, shown at the Museum of Contemporary Art, Taipei, in 2025, Yao juxtaposes her mother’s experience of cancer treatment with the lives of mother mice in the laboratory."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
     - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "科學家✕藝術家提案室"
-  by: "郭嘉真、張小慧、蘇文琪、姚睿蘭"
-  summary: "聲化感官實驗室與共演化研究隊邀請兩位科學家與兩位藝術家，從舞臺影像、生物醫學與表演討論合作的可能。"
+  by: "郭嘉真、張小慧"
+  summary: "兩位科學家與兩位藝術家在圓桌論壇上分組對談，張小慧與姚睿蘭的交流促成了後來的錄像作品《分子祖母》。"
   body:
-    - "聲化感官實驗室與共演化研究隊在「匯聚」系列活動中，邀請兩位科學家與兩位藝術家從各自的研究與創作方法談起，討論可以共同發展的題目。"
-    - "**郭嘉真**介紹舞臺影像如何運用雲端運算，**張小慧**分享基因改造在生物醫學研究中的應用。表演藝術家**蘇文琪**談科技與身體的關係，視覺藝術家**姚睿蘭**則回顧與科學家及地方社群合作的經驗。"
+    - "「匯聚」展覽期間，聲化感官實驗室與共演化研究隊邀請兩位科學家和兩位藝術家，在圓桌論壇上分組討論合作提案。"
+    - "國家高速網路與計算中心研究員**郭嘉真**以團隊和編舞家**黃翊**的合作為例，介紹如何透過雲端運算即時生成舞臺上的煙霧影像。一當代舞團創辦人、編舞家**蘇文琪**則談到舞者與數位分身同臺演出時，對自己身體的感受會有什麼變化。"
+    - "國家實驗動物中心的**張小慧**從實驗鼠育種的工作談起，介紹生物醫學研究中可替代動物實驗的方法。視覺藝術家**姚睿蘭**則以在金瓜石的田野調查為例，分享與科學家及在地社群合作的經驗。"
+    - "兩人在論壇上相識後，姚睿蘭到中心拜訪張小慧，與她討論錄像腳本。2025 年，姚睿蘭在台北當代藝術館展出雙頻道錄像《分子祖母》，將母親接受癌症治療的經歷與實驗室裡母鼠的生命歷程並置。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
@@ -41,8 +47,14 @@ gallery:
     zh: "「匯聚」國際交流展海報。"
 reading:
   - href: https://zonesoundcreative.com/blog/prototyping-room
-    en: "Four proposals for collaboration · Zone Sound Creative"
-    zh: "科學家與藝術家的提案紀錄 · 融聲創意"
+    en: "Roundtable report · Zone Sound Creative (in Chinese)"
+    zh: "科學家✕藝術家提案室活動回顧 · 融聲創意"
+  - href: https://www.moca.taipei/tw/ExhibitionAndEvent/Info/_1279
+    en: "Yao and Chang on the making of *Mole-Ancestors* · MoCA Taipei (in Chinese)"
+    zh: "科學家✕藝術家再聚首—《分子祖母》的科藝合作後日談 · 台北當代藝術館"
+  - href: https://www.moca.taipei/en/Artwork/3263
+    en: "*Mole-Ancestors* · Artist statement and credits, MoCA Taipei"
+    zh: "《分子祖母》作品介紹與創作名單 · 台北當代藝術館（英文）"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
