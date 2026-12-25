@@ -18,6 +18,11 @@ if (!base && (!robots.includes('Sitemap: ' + origin + '/sitemap.xml') || robots.
 const titles = new Set(), descriptions = new Set();
 for (const p of pages) {
   const html = readFileSync(join(dist, p), 'utf8');
+  // Search Console serves a single verification file at the site root.
+  if (/^google[a-f0-9]+\.html$/.test(p)) {
+    if (html.trim() !== 'google-site-verification: ' + p) errors.push(p + ': invalid verification file');
+    continue;
+  }
   if (html.includes('<header ')) {
     const path = origin + base + '/' + p.replace(/index\.html$/, '');
     if (!remaining.delete(path)) errors.push(p + ': missing in sitemap');
