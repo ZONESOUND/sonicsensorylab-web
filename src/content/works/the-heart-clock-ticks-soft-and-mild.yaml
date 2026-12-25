@@ -8,18 +8,66 @@ cardImage: ../../assets/works/heart-clock-card.webp
 poster: false
 instagram: C_fGlgoyPTB
 en:
-  title: "the heart clock ticks soft and mild"
+  title: "the heart clock ticks soft and mild:\nsand, stones, notebook and boots"
   by: "Lilac Red"
   body:
-    - "Curated by **Lilac Red**, *the heart clock ticks soft and mild* brought together work by six artists who recorded the hours around dawn and dusk in sound, images and text. Birdsong, wind in the leaves and footsteps on the way home marked the passage of time."
-    - "The exhibition featured Lilac Red, Yuchin Chen, Hisako Nakaoka, Hayato Itakura, Lishu Lee and Francis Chiang."
+    - "Curator **Lilac Red** writes about the hours when night gives way to day. The first footsteps of the morning mingle with birdsong and the rustle of leaves as the last of the night’s travellers make their way home."
+    - "Six artists used sound, moving images, photography and writing to explore how the passage of time feels different to each of us. To watch a video by Lilac Red and **Yuchin Chen**, visitors bent down to a small television set among stones and dried branches. Across the room, they could put on headphones to watch *Interpreter* by **Hisako Nakaoka**."
+  credits:
+    - "Special thanks: Zone Sound Creative"
 zh:
-  title: "the heart clock ticks soft and mild"
+  title: "the heart clock ticks soft and mild:\nsand, stones, notebook and boots"
   by: "賈梨"
   body:
-    - "**賈梨**策劃的展覽「the heart clock ticks soft and mild」從白晝與黑夜交替的時刻出發。六位藝術家用影像、聲音與文字，記下清晨的鳥鳴、風吹過樹葉的細響，以及晚歸的腳步聲。"
-    - "參展藝術家為賈梨、陳瑜璟、Hisako Nakaoka、Hayato Itakura、李莉姝與江守恩。"
+    - "在策展文字裡，**賈梨**寫下日夜交替時聽見的聲音。清晨的腳步聲混著鳥鳴和風吹過樹葉的細響，晚歸的人還在路上。"
+    - "六位藝術家用聲音、錄像、攝影與文字，記下各自對時間流逝的感受。石頭與枯枝之間，一臺小電視播放著賈梨與**陳瑜璟**合作的錄像。觀眾可以俯身看螢幕上的字幕，也可以走到另一面牆前，戴上耳機觀看**中岡尚子**的《Interpreter》。"
+  credits:
+    - "特別感謝：融聲創意"
+reading:
+  - href: https://zonesoundcreative.com/blog/the-heart-clock-ticks-soft-and-mild-sand-stones-notebook-and-boots
+    en: "Curator’s text and artist biographies · Zone Sound Creative"
+    zh: "策展全文與藝術家介紹 · 融聲創意"
 gallery:
+  - image: ../../assets/works/heart-clock-installation.webp
+    en: "Hayato Itakura’s video on the floor against the back wall, with Lilac Red and Yuchin Chen’s work in the foreground."
+    zh: "後方靠牆的螢幕播放板倉勇人的錄像，前景為賈梨與陳瑜璟的合作作品。"
+  - image: ../../assets/works/heart-clock-television.webp
+    en: "Lilac Red and Yuchin Chen’s video, with headphones resting on the television."
+    zh: "賈梨與陳瑜璟的錄像裝置近照。"
+  - image: ../../assets/works/heart-clock-umbrella.webp
+    en: "A transparent umbrella by the roadside in Hisako Nakaoka’s *Interpreter*."
+    zh: "中岡尚子《Interpreter》中的一幕，透明雨傘倒在路旁。"
+  - image: ../../assets/works/heart-clock-portraits.webp
+    en: "Francis Chiang’s six black-and-white portraits, hung in a single column."
+    zh: "江守恩的六張黑白肖像，沿著牆面由上而下排列。"
+  - image: ../../assets/works/heart-clock-window.jpg
+    en: "Looking into the gallery from the window on the evening before the opening."
+    zh: "開展前一晚，從落地窗旁往展場內看。"
   - image: ../../assets/works/the-heart-clock-ticks-soft-and-mild-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    en: "Exhibition poster."
+    zh: "展覽海報。"
+artists:
+  - name: { en: "Lilac Red", zh: "賈梨 Lilac Red" }
+    bio:
+      en: "A theatre performer and the curator of this exhibition, Lilac Red works with poetry, sound and video. Her other works include the video *oh, le flâneur* and the sound piece *le sol lunaire*."
+      zh: "劇場表演者，也是本展策展人。創作涵蓋詩、聲音與錄像，另有錄像作品《oh, le flâneur》與聲音作品《le sol lunaire》。"
+  - name: { en: "Yuchin Chen", zh: "陳瑜璟 Yuchin Chen" }
+    bio:
+      en: "Born in Kaohsiung, Chen incorporates the exhibition space into her work. She explores how a person’s surroundings affect their sense of time and awareness of their own body."
+      zh: "出生於高雄。她從展出空間的特性出發，探討周遭環境如何影響人對身體與時間的感受。"
+  - name: { en: "Hisako Nakaoka", zh: "中岡尚子 Hisako Nakaoka" }
+    bio:
+      en: "Nakaoka works with sound and images. One question behind her work is how two people in the same place might hear their surroundings differently."
+      zh: "以聲音與影像創作。她關心身處同一地點的兩個人，聽見的聲音有何不同。"
+  - name: { en: "Francis Chiang", zh: "江守恩 Francis Chiang" }
+    bio:
+      en: "Chiang is a photographer, cinematographer and editor. His interest in street photography led him to study gestures and movement. In several portraits here, different poses overlap in a single frame."
+      zh: "從事攝影、電影攝影與剪輯。江守恩從街頭攝影開始觀察人的動作與姿態。這次展出的幾張肖像裡，可以看到同一個人的不同姿勢疊在一起。"
+  - name: { en: "Hayato Itakura", zh: "板倉勇人 Hayato Itakura" }
+    bio:
+      en: "Itakura studied architecture and works as an artist and stage designer. He makes self-portraits to keep a record of small details in his life that he might otherwise forget."
+      zh: "藝術家、舞台設計師，曾在東京藝術大學研習建築。他以自畫像記錄個人生活中容易被遺忘的細節。"
+  - name: { en: "Lishu Lee", zh: "李莉姝 Lishu Lee" }
+    bio:
+      en: "Lee performs experimental noise music as Sentimental Lily. She played at *Open Improv Night*, organised by HEAR SAY in the Music Room at the 2023 Taipei Biennial."
+      zh: "以 Sentimental Lily 為名進行實驗噪音演出，曾參與聽說在「2023 臺北雙年展」Music Room 舉辦的開麥夜，也曾在《台灣美術學刊》發表〈聲音裝置做為感知流動媒介〉。"

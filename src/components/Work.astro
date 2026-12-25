@@ -10,7 +10,7 @@ import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, tags, start, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading } = work.data;
+const { image, tags, start, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists } = work.data;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
@@ -37,6 +37,7 @@ addRows(group);
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
 const labels = t.details;
+const artistHeading = lang === 'zh' ? '參展藝術家' : 'Exhibiting artists';
 // Allow breaks between people, keeping a given name with its surname.
 const byline = text.by?.split(/(, |、| × | ?[（(]|[）)])/u);
 const dateLabel = period ? (lang === 'zh' ? '展期' : 'Exhibition')
@@ -64,11 +65,14 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
     {!side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />}
     <div class:list={['cols', { side }]}>
       {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
-      <h1>{text.title.split(/(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
+      <h1>{text.title.split(/\n|(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
       <div class="meta">
         <dl class="details">
           {byRole && <><dt>{t.roles[byRole]}</dt><dd class="byline">{byline?.map((part, i) =>
             i % 2 || !part ? part : <span>{part}</span>)}</dd></>}
+          {artists.length > 0 && <><dt>{t.roles.artists}</dt><dd><a class="link" href="#artists">
+            {lang === 'zh' ? `查看 ${artists.length} 位藝術家簡介` : `View ${artists.length} artist profiles`} ↓
+          </a></dd></>}
           {festival && <><dt>{labels.festival}</dt><dd><Inline text={festival[lang]} /></dd></>}
           {exhibition && <><dt>{labels.exhibition}</dt><dd><Inline text={exhibition[lang]} /></dd></>}
           {programme && <><dt>{labels.project}</dt><dd><Inline text={programme[lang]} /></dd></>}
@@ -140,6 +144,12 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
     {pdf && <p class="booklet">
       <Inline text={pdf[lang]} /> <a class="link" href={file(pdf.file)}>{t.openPdf} ↗</a>
     </p>}
+    {artists.length > 0 && <section class="profiles" id="artists">
+      <h2>{artistHeading}</h2>
+      <dl>{artists.map(({ name, bio }) => (
+        <div><dt><b>{name[lang]}</b></dt><dd><Inline text={bio[lang]} /></dd></div>
+      ))}</dl>
+    </section>}
     {parts.length > 0 && <section class:list={['parts', { single: parts.length === 1 }]}>
       <h2>{t.parts}</h2>
       <div class="wall">{parts.map(w => <Card work={w} lang={lang} />)}</div>

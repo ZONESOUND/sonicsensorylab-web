@@ -122,6 +122,12 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .reading li + li { margin-top: .5em; }
 .reading .link { text-underline-offset: .2em; text-decoration-color: #888; }
 .body .credits p { margin: 0 0 0.35em; }
+.profiles { margin: 0 auto 72px; max-width: 1080px; scroll-margin-top: 32px; }
+.profiles h2 { margin: 0 0 1em; }
+.profiles dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24em), 1fr)); gap: 1.6em var(--gap); margin: 0; }
+.profiles dt { border-top: 1px solid #aaa; padding-top: .8em; }
+.profiles dd { margin: .4em 0 0; line-height: 1.75; text-wrap: pretty; }
+.profiles:lang(zh-Hant) dd { line-height: 1.9; }
 .parts { margin-bottom: 72px; }
 .wide { margin: 0 0 56px; }
 .wide video, .film img { display: block; width: 100%; height: auto; border: 0; background: #d6d6d6; }
