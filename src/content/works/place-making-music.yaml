@@ -10,10 +10,9 @@ en:
   title: "Place Making Music"
   by: "Po-Hao Chi, Kaffe Matthews"
   body:
-    - "*Place Making Music* extended the soundwalk into a collective composition for bicycles. Working out of C-LAB in Taipei, **Kaffe Matthews** and **Po-Hao Chi** led ten participants in making a sonic bike opera for the surrounding streets. The neighbourhood itself served as the score."
-    - "Over the course of two weeks, five pairs of participants each chose an area to explore. They listened from fixed points and on the move, made field recordings and wrote music and poetry in response to the local architecture. The participants composed all the music and drew the zones for each sound on a shared map using Sonic Bikes Mapper. Test rides let them hear how the parts fitted together at street level."
-    - "**Lai Zhu-Yuan** introduced Sonic Narrative, a web tool he developed for the workshop. Participants could use photographs and notes from their rides to generate narration and backing tracks with artificial intelligence."
-    - "On September 14 and 15, audiences at the *Wandering Music Festival* performed the score by choosing their own routes. The participants presented their work on September 14. Speakers on the bikes carried the music into the street, where passers-by could hear it too."
+    - "*Place Making Music* is a sonic bike opera composed for the streets around C-LAB in Taipei. **Kaffe Matthews** and **Po-Hao Chi** invited ten participants to write a score that riders would perform by choosing their own routes."
+    - "Over two weeks, five pairs of participants explored different parts of the neighbourhood. They listened from a fixed spot and then from a moving bicycle, made field recordings and drew on the architecture of the streets to write music and poetry. On a shared map, they marked out where each passage would play. They rode through one another’s zones to hear how the passages overlapped and revised the score together."
+    - "On September 14 and 15, 2024, visitors to the *Wandering Music Festival* took the bikes out into the neighbourhood. As riders turned a corner or doubled back, the speakers on their handlebars played a different sequence of sounds, audible to passers-by as well."
   credits:
     - "Music and mapping: Julia & Ray, Guanlin & Lena, Oskar & Hilary, Emily & Weylin, Allen & Altina"
     - "Organizer: Zone Sound Creative"
@@ -22,17 +21,15 @@ en:
     - "Sponsors: Department of Cultural Affairs, Taipei City Government; TSMC Education and Culture Foundation; Cycling Life-Style Foundation"
     - "Partners: Goethe-Institut Taipei; Berlin Senate"
     - "Technical consultant: Chen Bo-Yu"
-    - "Artificial intelligence tools: Lai Zhu-Yuan"
     - "Workshop documentary: Lin Ting-Hui"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "地方創造音樂"
   by: "紀柏豪、Kaffe Matthews"
   body:
-    - "「地方創造音樂」是一項以臺北街區為樂譜的集體作曲計畫。聲音藝術家 **Kaffe Matthews** 與**紀柏豪**將聲音漫步的概念延伸至單車騎行，邀請十位參與者以空總臺灣當代文化實驗場（C-LAB）周邊的街道為創作場域，共同完成一齣聲響單車歌劇。"
-    - "在為期兩週的工作坊中，參與者兩人一組，各自選定一處街區，比較在原地停留與騎車移動時聽見的聲音。他們採集街頭的環境音，從沿途的建築與生活經驗發展出音樂和詩作。五組參與者再用 Sonic Bikes Mapper 編輯同一張地圖，劃出每段聲音的播放範圍，透過試騎調整段落之間的銜接。"
-    - "**賴竹原**為工作坊開發了網頁工具「聲響詩意」（Sonic Narrative）。參與者可以用沿途拍下的照片和文字筆記，透過人工智慧生成旁白與配樂，作為編曲素材。"
-    - "2024 年 9 月 14、15 日，作品在「聲徜音樂節」開放公眾騎乘，並於 14 日舉行創作分享會。騎乘者選擇的路線決定了樂曲的演奏順序。車上的喇叭沿途播放音樂，經過的行人也能聽見其中的片段。"
+    - "「地方創造音樂」是一項以臺北街區為樂譜的集體作曲計畫。聲音藝術家 **Kaffe Matthews** 與**紀柏豪**邀請十位參與者，以空總臺灣當代文化實驗場（C-LAB）周邊的街道為創作場域，共同完成一齣聲響單車歌劇。"
+    - "在為期兩週的工作坊中，參與者兩人一組，選定一處街區，比較停留在原地和騎車經過時聽見的聲音。他們沿途錄音，並以街區的建築與日常生活為題譜曲、寫詩。五組參與者在同一張地圖上劃出各段聲音的播放範圍，透過反覆試騎，調整不同樂段交疊與銜接的方式。"
+    - "2024 年 9 月 14、15 日，觀眾在「聲徜音樂節」期間騎上單車，沿著自己選擇的路線演奏這份樂譜。每次轉彎或折返，都可能改變樂段出現的順序。音樂從車把上的喇叭傳出，與街頭的聲響交織。"
   credits:
     - "音樂與地圖共創：Julia 與 Ray、Guanlin 與 Lena、Oskar 與 Hilary、Emily 與 Weylin、Allen 與 Altina"
     - "主辦單位：融聲創意"
@@ -41,7 +38,6 @@ zh:
     - "贊助單位：臺北市政府文化局、台積電文教基金會、自行車新文化基金會"
     - "合作單位：歌德學院（台北）德國文化中心、柏林參議院"
     - "技術顧問：陳柏昱"
-    - "人工智慧應用開發：賴竹原"
     - "活動協力：胡貽斐、陳旻靖、侯思屹、林庭慧"
     - "活動紀錄片拍攝剪輯：林庭慧"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
@@ -80,9 +76,6 @@ gallery:
     en: "Public rides during the *Wandering Music Festival*."
     zh: "「聲徜音樂節」公眾騎乘。"
 reading:
-  - href: https://ai-sonic-narrative.web.app/
-    en: "Sonic Narrative · Lai Zhu-Yuan’s web app (in Chinese)"
-    zh: "聲響詩意 Sonic Narrative · 賴竹原開發的網頁工具"
   - href: https://sonicbikes.net/placemakingmusic2_2024/
     en: "Workshop notes and participants · Bicrophonic Research Institute"
     zh: "共創紀錄與參與者名單 · Bicrophonic Research Institute"
@@ -92,3 +85,6 @@ reading:
   - href: https://www.youtube.com/watch?v=jqYcazS07es
     en: "Workshop and public rides · Film by Lin Ting-Hui"
     zh: "工作坊與公眾騎乘紀錄片 · 林庭慧拍攝剪輯"
+  - href: https://ai-sonic-narrative.web.app/
+    en: "Sonic Narrative · Experimental workshop tool (in Chinese)"
+    zh: "聲響詩意 Sonic Narrative · 工作坊實驗工具"

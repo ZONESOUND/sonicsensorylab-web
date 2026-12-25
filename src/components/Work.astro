@@ -10,7 +10,7 @@ import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, tags, start, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists } = work.data;
+const { image, imageCaption, tags, start, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists } = work.data;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
@@ -46,7 +46,9 @@ const dateLabel = period ? (lang === 'zh' ? '展期' : 'Exhibition')
   : date.includes('–') ? labels.dates : labels.date;
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
   ? labels.location : labels.venue;
-const side = image.width / image.height < 1.2; // square and upright pictures stand beside the text
+// Label a different venue immediately below the lead photograph.
+const side = !imageCaption && image.width / image.height < 1.2;
+const lead = { src: image, alt: plain(work.data[lang].title), widths: [640, 1000, 1600, 2000], sizes: '(max-width: 1400px) 100vw, 1280px' };
 // Search engines read this as an event. The end date comes from the displayed range, e.g. "2024.11.16–12.1".
 const range = date.match(/^\d{4}\.\d+\.\d+–(?:(\d{4})\.)?(\d+)\.(\d+)$/);
 const end = range ? [range[1] ?? start.slice(0, 4), range[2].padStart(2, '0'), range[3].padStart(2, '0')].join('-') : start;
@@ -64,7 +66,12 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
 <Base lang={lang} path={`works/${work.id}/`} title={plain(text.title)} description={plain(text.body[0])} image={image.src}>
   {event && <script is:inline type="application/ld+json" set:html={event} />}
   <article>
-    {!side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600, 2000]} sizes="(max-width: 1400px) 100vw, 1280px" loading="eager" />}
+    {!side && (imageCaption ? (
+      <figure class="wide captioned-hero" style={`--aspect: ${image.width / image.height}`}>
+        <Image class="hero" {...lead} loading="eager" />
+        <figcaption><Inline text={imageCaption[lang]} /></figcaption>
+      </figure>
+    ) : <Image class="hero" {...lead} loading="eager" />)}
     <div class:list={['cols', { side }]}>
       {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
       <h1>{text.title.split(/\n|(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
@@ -92,7 +99,7 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
         </div>
         {instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}
       </div>
-      <div class="body">{text.body.map((p) => <p><Inline text={p} /></p>)}
+      <div class="body">{text.body.map((p) => <p><Inline prose text={p} /></p>)}
         {sessions.length > 0 && <dl class="sessions">{sessions.map(item =>
           <><dt>{item.when}</dt><dd><Inline text={item[lang]} /></dd></>)}</dl>}
         {reading.length > 0 && <section class="reading">
@@ -157,7 +164,7 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
     {artists.length > 0 && <section class="profiles" id="artists">
       <h2>{artistHeading}</h2>
       <dl>{artists.map(({ name, bio }) => (
-        <div><dt><b>{name[lang]}</b></dt><dd><Inline text={bio[lang]} /></dd></div>
+        <div><dt><b>{name[lang]}</b></dt><dd><Inline prose text={bio[lang]} /></dd></div>
       ))}</dl>
     </section>}
     {parts.length > 0 && <section class:list={['parts', { single: parts.length === 1 }]}>

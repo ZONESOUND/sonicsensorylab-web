@@ -28,12 +28,12 @@ const publications = [
     </div>
     <div class="body">
       <div>
-        <p><Inline text={t.intro.replace(t.name, '**'+t.name+'**')} /></p>
-        <p>{t.aboutBody[0]}</p>
+        <p><Inline prose text={t.intro.replace(t.name, '**'+t.name+'**')} /></p>
+        <p><Inline prose text={t.aboutBody[0]} /></p>
       </div>
       <div>
-        {t.aboutBody.slice(1).map((p) => <p>{p}</p>)}
-        <p>{t.exchange.map((part) => typeof part === 'string' ? part :
+        {t.aboutBody.slice(1).map((p) => <p><Inline prose text={p} /></p>)}
+        <p>{t.exchange.map((part, i) => typeof part === 'string' ? <Inline prose={i === t.exchange.length - 1} text={part} /> :
           <a class="link" href={url(lang, `works/${part.slug}/`)}>{lang === 'en' ? <cite>{part.title}</cite> : part.title}</a>
         )}</p>
       </div>
