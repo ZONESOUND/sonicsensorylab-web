@@ -11,8 +11,8 @@ en:
   title: "Cosmic Symbiosis | Art-Science Synergy"
   by: "Maggie Coblentz, Po-Hao Chi"
   body:
-    - "This exhibition presented two themes: *Cosmic Symbiosis* and *Art-Science Synergy*."
-    - "*Cosmic Symbiosis* focuses on how technology shapes our understanding and perception of the universe. From microscopic life to celestial bodies, it pictures a range of alternative space futures, with **Maggie Coblentz**’s *Gravity Proof* and *Unidentified Food Objects* and **Po-Hao Chi**’s *Harmony in Precarity*."
+    - "*Cosmic Symbiosis* considered how changes in gravity might affect the familiar gestures of eating and playing music."
+    - "**Maggie Coblentz** presented *Gravity Proof* and *Unidentified Food Objects*, an illustrated collection of proposals for eating in space. For *Harmony in Precarity*, **Po-Hao Chi** adapted the principle of a rainstick into a wearable instrument. He tested it during the brief periods of microgravity on a parabolic flight."
     - "*Art-Science Synergy* traced collaborations between artists, engineers and scientists at the Center for Advanced Visual Studies at the Massachusetts Institute of Technology. Visitors could see posters and publications from the centre’s archives alongside a documentary."
   credits:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
@@ -20,21 +20,28 @@ zh:
   title: "宇宙共生｜科藝匯聚"
   by: "瑪姬・科布倫茨、紀柏豪"
   body:
-    - "展覽以「宇宙共生」和「科藝匯聚」為雙主題呈現。"
-    - "「宇宙共生」主題聚焦於科技如何影響我們對宇宙的理解和感知，從微觀生物到宏觀星體，描繪出多種另類的太空未來，其中包括**瑪姬・科布倫茨**的《重力證明》和《未定義食物體》，以及**紀柏豪**的《浮游共鳴體》。"
+    - "「宇宙共生」從太空生活中的飲食與聲音出發，探討重力條件的改變如何影響人們習以為常的動作。"
+    - "**瑪姬・科布倫茨**展出《重力證明》與《未定義食物體》，後者以插畫呈現人們對太空飲食的構想。**紀柏豪**的《浮游共鳴體》借用雨棍的發聲原理，將管狀結構做成穿戴式樂器，在拋物線飛行中測試微重力對演奏的影響。"
     - "「科藝匯聚」展出麻省理工學院先進視覺研究中心的海報、出版品與紀錄片，介紹藝術家、工程師和科學家如何在中心一起工作。"
   credits:
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/cosmic-1.jpg
-    en: "Exhibition view at Sonic Sensory Lab."
-    zh: "聲化感官實驗室展出現場。"
+    en: "Po-Hao Chi, *Harmony in Precarity*, wearable instrument."
+    zh: "紀柏豪《浮游共鳴體》，穿戴式樂器。"
   - image: ../../assets/works/cosmic-2.jpg
     en: "Exhibition view at Sonic Sensory Lab."
     zh: "聲化感官實驗室展出現場。"
   - image: ../../assets/works/cosmic-3.jpg
-    en: "Opening at Sonic Sensory Lab."
-    zh: "聲化感官實驗室開幕現場。"
+    en: "Opening of *Cosmic Symbiosis* and *Art-Science Synergy*."
+    zh: "「宇宙共生｜科藝匯聚」開幕現場。"
   - image: ../../assets/works/cosmic-symbiosis-poster.jpg
     en: "Poster."
     zh: "海報。"
+reading:
+  - href: https://zonesoundcreative.com/blog/unidentified-food-objects
+    en: "Maggie Coblentz · *Unidentified Food Objects*"
+    zh: "瑪姬・科布倫茨《未定義食物體》"
+  - href: https://zonesoundcreative.com/blog/harmony-in-precarity-ch
+    en: "Po-Hao Chi · *Harmony in Precarity*"
+    zh: "紀柏豪《浮游共鳴體》"

@@ -12,8 +12,9 @@ en:
   title: "Art and Sciences Practices on Svalbard"
   by: "Maggie Coblentz"
   body:
-    - "This panel discussion looked at interdisciplinary practice between science and art on Svalbard, Norway. Because the archipelago lies within the Arctic Circle, many teams go there to simulate the extreme conditions of space."
-    - "**Maggie Coblentz** moderated the discussion. **Cody Paige** and **Patrick Chwalek** spoke about research on the islands with the Space Exploration Initiative at the Massachusetts Institute of Technology. The artist collective **Lythologies** discussed making work in the same Arctic environment."
+    - "On Svalbard, between mainland Norway and the North Pole, researchers test instruments for lunar exploration and record the movements of migrating birds. Artist **Maggie Coblentz** chaired an online conversation about working in the archipelago."
+    - "**Cody Paige** of the MIT Space Exploration Initiative described testing laser scanning techniques for mapping the Moon. **Patrick Chwalek** explained how his team used ten synchronised microphones to record geese from several directions."
+    - "**Nancy Valladares** and **Hsu rae** of Lythologies presented *Stories Written by the Sky*. The discussion turned to the carbon footprint of travelling to the Arctic to make art."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
@@ -22,17 +23,30 @@ zh:
   title: "極地與太空：斯瓦巴群島上的科學與藝術實踐"
   by: "Maggie Coblentz"
   body:
-    - "挪威的斯瓦巴群島位於北極圈內，研究團隊在這裡模擬太空任務中的極端環境。這場線上座談邀請曾在島上工作的研究者和藝術家，分享各自的研究方法和現場經驗。"
-    - "藝術家 **Maggie Coblentz** 主持座談。麻省理工學院太空探索計畫的 **Cody Paige** 與 **Patrick Chwalek** 介紹在群島進行的研究，藝術團體**岩性合作社**則分享在當地發展作品的過程。"
+    - "斯瓦巴群島位於挪威本土與北極之間。太空研究團隊在這裡測試地形測繪工具，聲音研究者則在同一片地景中記錄候鳥活動。由藝術家 **Maggie Coblentz** 主持的線上座談，從這些田野工作的差異談起。"
+    - "麻省理工學院太空探索計畫的 **Cody Paige** 介紹如何以雷射掃描地形，為月球探測測試立體測繪技術。**Patrick Chwalek** 分享團隊在野雁出沒的地方架設十支麥克風，同步錄下不同方向傳來的聲音。"
+    - "岩性合作社的 **Nancy Valladares** 與**徐叡平**介紹藝術計畫《Stories Written by the Sky》，並在討論中回應前往北極進行創作所產生的碳排放問題。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
     - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
-gallery:
-  - image: ../../assets/works/convergence-poster.jpg
-    en: "Poster of the exhibition *Convergence*."
-    zh: "「匯聚」國際交流展海報。"
 reading:
+  - href: https://zonesoundcreative.com/blog/svalbard
+    en: "Fieldwork and the discussion on Svalbard · Zone Sound Creative"
+    zh: "斯瓦巴群島田野研究與座談紀錄 · 融聲創意"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
+gallery:
+  - image: ../../assets/works/svalbard-terrain.webp
+    en: "Fieldwork on Svalbard from Cody Paige’s presentation."
+    zh: "Cody Paige 分享的斯瓦巴群島田野紀錄。"
+  - image: ../../assets/works/svalbard-recording.webp
+    en: "Field equipment from Patrick Chwalek’s presentation."
+    zh: "Patrick Chwalek 分享的野外設備架設紀錄。"
+  - image: ../../assets/works/svalbard-lythologies.webp
+    en: "Images from the presentation by Lythologies."
+    zh: "岩性合作社分享的極地考察影像。"
+  - image: ../../assets/works/convergence-poster.jpg
+    en: "Poster of the exhibition *Convergence*."
+    zh: "「匯聚」國際交流展海報。"

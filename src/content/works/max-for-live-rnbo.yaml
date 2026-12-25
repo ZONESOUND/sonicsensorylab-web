@@ -24,3 +24,14 @@ zh:
   credits:
     - "助教：胡貽斐"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+gallery:
+  - image: ../../assets/works/max-live-editor.webp
+    en: "Editing a Max for Live device in Ableton Live."
+    zh: "在 Ableton Live 中編輯 Max for Live 裝置。"
+  - image: ../../assets/works/rnbo-editor.webp
+    en: "Connections between sound modules in RNBO."
+    zh: "RNBO 中各個聲音模組的連接方式。"
+reading:
+  - href: https://zonesoundcreative.com/blog/m4l-rnbo-workshop
+    en: "Max for Live and RNBO demonstrations · Zone Sound Creative"
+    zh: "Max for Live 與 RNBO 操作示範 · 融聲創意"

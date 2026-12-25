@@ -9,16 +9,18 @@ instagram: DF43zoiyZSR
 en:
   title: "Body Electric"
   body:
-    - "Visitors to *Body Electric* tried three prototype instruments. Tensing an arm muscle changed how many notes played in a sequence. Breathing controlled light and sound, and a pulse set the beat of a rhythm that changed when the player tilted the instrument."
-    - "The team wanted to find ways to play music that would suit people with different ranges of movement. Each prototype used a sensor to pick up a small change in the body and assigned it a specific musical function."
+    - "*Body Electric* explores how the design of an instrument shapes who can play it and how. The team developed three prototypes that let musicians use muscle activity, breathing or pulse to make musical decisions."
+    - "In *Force Encoder*, tensing an arm muscle changes the density of notes. *Breath Luminer* translates the rise and fall of each breath into light and sound. In *Pulse Drifter*, the player’s heartbeat sets the beat, while tilting the instrument changes the rhythm within it."
+    - "Visitors could play all three prototypes. The exhibition asked how a physiological measurement might take on different meanings depending on what a player feels and chooses to do with it."
   credits:
     - "Organizers: Sonic Sensory Lab and Zone Sound Creative"
     - "Sponsor: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "生物電聲"
   body:
-    - "「生物電聲」展出三件可以試玩的樂器原型。調整手臂肌肉用力的程度，就能控制音符的疏密。換一件樂器，吸氣和吐氣會改變燈光與聲音。第三件樂器跟著脈搏打拍子，傾斜樂器還能改變節奏的疏密。"
-    - "團隊想知道，對活動範圍各不相同的人來說，還有哪些適合自己的演奏方式？這三件原型分別用感測器讀取肌肉活動、呼吸和脈搏的變化，讓演奏者控制音樂裡不同的細節。"
+    - "「生物電聲」從演奏者的身體條件出發，探討樂器設計如何影響人參與音樂創作的方式。團隊選擇肌肉活動、呼吸與脈搏作為演奏的控制訊號，發展出三件樂器原型。"
+    - "《Force Encoder》讓演奏者以手臂肌肉的緊繃程度控制音符密度。《Breath Luminer》將呼吸的起伏轉為光與聲音。《Pulse Drifter》以脈搏帶動節拍，演奏者可以傾斜樂器，改變每一拍裡的節奏。"
+    - "展覽開放觀眾試奏，從演奏時的感受與選擇，探討同一項生理數據對不同的人可能具有哪些意義。"
   credits:
     - "主辦單位：聲化感官實驗室、融聲創意"
     - "贊助單位：國家文化藝術基金會"
@@ -41,3 +43,7 @@ gallery:
   - image: ../../assets/works/body-electric-poster.jpg
     en: "Key visual."
     zh: "主視覺。"
+reading:
+  - href: https://zonesoundcreative.com/blog/bodyelectric-sonicsensorylab
+    en: "Musical interfaces and physiological sensing · Zone Sound Creative"
+    zh: "生理感測與音樂表達介面的研究背景 · 融聲創意"

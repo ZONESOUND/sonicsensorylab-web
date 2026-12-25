@@ -11,8 +11,8 @@ en:
   title: "AM:R"
   by: "ODd (Yu-Te Chou)"
   body:
-    - "Sound artist **ODd** (Yu-Te Chou) drew on his 2024 trip to Berlin for the recordings on *AM:R*. The music follows an imagined journey from an airport terminal in Istanbul to a former power station in Berlin and finally to Warschauer Straße station at night."
-    - "Chou passed through the station every day on his way to and from his hostel. He recalled a woman singing and a street performer making techno rhythms by beatboxing. Alongside his field recordings, the exhibition included black-and-white film that had gone through a washing machine, hung up with clothes pegs so visitors could see the water marks."
+    - "Sound artist **ODd** (Yu-Te Chou) drew on recordings from a 2024 trip to Berlin for his EP *AM:R*. The three tracks move between remembered and imagined places, from a fictional terminal at Istanbul Airport to Kraftwerk, a former power station in Berlin, and finally to Warschauer Straße station at night."
+    - "The exhibition brought together field recordings, black-and-white photographs and video from the making of the EP. In one installation, a gravel path continued from footage of a walk to a lake onto the gallery floor. Strips of film hung from clothes pegs bore the marks of a cycle through a washing machine."
   credits:
     - "Organizer: Zone Sound Creative"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
@@ -20,12 +20,19 @@ zh:
   title: "《AM：R》 EP 創作概念展"
   by: "ODd（周育德）"
   body:
-    - "聲音藝術家**周育德**（ODd）把 2024 年在柏林旅行的經驗寫進迷你專輯《AM：R》。三段音樂從想像中的伊斯坦堡航廈出發，經過柏林的舊電廠，最後抵達夜裡的華沙大街車站。"
-    - "周育德住的青年旅舍就在車站旁。他每天進出車站，記得一位婦人的吟唱，也記得街頭藝人用口技模仿電子舞曲的節奏。展覽除了播放環境錄音，也展出《洗衣機裡的底片》。觀眾可以從曬衣夾晾起的底片上看到水洗後留下的痕跡。"
+    - "聲音藝術家**周育德**（ODd）以 2024 年前往柏林途中採集的聲音為素材，創作迷你專輯《AM：R》。三首曲子串起一段介於旅行紀錄與想像之間的旅程，從虛構的伊斯坦堡 T 航廈，經過柏林舊發電廠 Kraftwerk，抵達夜裡的華沙大街車站。"
+    - "展覽呈現專輯創作初期的環境錄音、黑白攝影與錄像。周育德把旅途中通往湖邊的一段石子路延伸到展場，在《穿越小徑前往…》的投影前鋪上碎石。《洗衣機裡的底片》則保留了底片經洗衣機水洗後留下的水痕。"
   credits:
     - "主辦單位：融聲創意"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
+  - image: ../../assets/works/am-r-path.webp
+    en: "Gravel laid beneath the projected video of a lakeside path."
+    zh: "《穿越小徑前往…》，錄像投影與展場內的石子路。"
   - image: ../../assets/works/am-r-poster.jpg
     en: "Key visual."
     zh: "主視覺。"
+reading:
+  - href: https://zonesoundcreative.com/blog/amr-ep-concept-installation
+    en: "Track notes and installation views · Zone Sound Creative"
+    zh: "曲目與展出作品介紹 · 融聲創意"

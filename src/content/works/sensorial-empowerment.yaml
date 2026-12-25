@@ -12,30 +12,37 @@ en:
   title: "Sensorial Empowerment"
   by: "Rasa Smite, Raitis Smits, Mengtai Zhang"
   body:
-    - "The final theme of the exhibition series, *Sensorial Empowerment* explores how people use technology to sense urban and natural environments at macro and micro scales, and how the invisible layers around us can be translated into tangible form."
-    - "In *Deep Sensing*, **Rasa Smite** and **Raitis Smits** used a laser scan of the Irbene radio telescope in Latvia to recreate its antenna as thousands of points in space. Recordings from the observatory and images of wind and solar activity formed the sound and video installation."
-    - "**Mengtai Zhang**’s *Virtual Confinement* is a semi-fictional story that combines personal experience, online diaries and the background of Internet addiction. It portrays a victim trapped between an Internet addiction treatment center and the world of online games, and questions the legitimacy of the concept of Internet addiction and the social meanings behind it."
+    - "*Sensorial Empowerment* brought together two digital reconstructions of sites where technology has been used to observe or control others."
+    - "In *Deep Sensing*, **Rasa Smite** and **Raitis Smits** reconstructed the radio telescope at Irbene, Latvia, from laser scans. Once a military listening post, it now receives radio signals from space. Recordings from the observatory accompany images of the antenna, wind patterns and solar activity."
+    - "Drawing on personal experience and online diaries, **Mengtai Zhang** recreated an isolation room at an internet addiction treatment centre in *Virtual Confinement*. Moving between the centre and an online game, the work asks who defines addiction and how that judgement can justify confinement."
   credits:
     - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "感官賦能"
   by: "Rasa Smite、Raitis Smits、張孟泰"
   body:
-    - "系列展覽的最終主題「感官賦能」探索人類如何透過科技感知巨觀與微觀的都會及自然環境，進而將生活周遭的無形層次轉譯為具體的表現。"
-    - "在《深度感知》中，**Rasa Smite** 與 **Raitis Smits** 用雷射掃描拉脫維亞伊爾本的電波望遠鏡，讓一個個測量點在畫面上勾勒出天線的輪廓。裝置結合天文臺的錄音，以及風向和太陽活動的影像。"
-    - "**張孟泰**的《虛擬禁閉》則是一個結合個人經歷、網路日誌和網癮背景的類虛構故事，描繪了一名在網癮治療中心與網路遊戲世界間受困的受害者，藉此推測並質疑網癮概念的合法性及其背後的社會意涵。"
+    - "「感官賦能」並置兩件以數位技術重建特定場所的作品。從冷戰時期的軍事設施到網路成癮治療中心，兩組藝術家分別探討技術如何延伸人類的感官，以及人對自身行動的掌控如何受到限制。"
+    - "**Rasa Smite** 與 **Raitis Smits** 在《深度感知》中以雷射掃描重建拉脫維亞伊爾本電波望遠鏡的形體。這座曾用於軍事監聽的設施，如今接收來自太空的無線電波。作品結合天文臺的現場錄音、風向與太陽活動的影像。"
+    - "**張孟泰**的《虛擬禁閉》取材自個人經歷和網路日誌，以虛擬實境重現網路成癮治療中心的禁閉室。敘事在治療中心與線上遊戲之間往返，追問誰有權界定成癮，以及這項判斷如何成為限制人身自由的依據。"
   credits:
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
-  - image: ../../assets/works/sensorial-1.jpg
-    en: "Exhibition view at Sonic Sensory Lab."
-    zh: "聲化感官實驗室展出現場。"
   - image: ../../assets/works/sensorial-2.jpg
-    en: "Exhibition view at Sonic Sensory Lab."
-    zh: "聲化感官實驗室展出現場。"
-  - image: ../../assets/works/sensorial-3.jpg
+    en: "The Irbene antenna in *Deep Sensing*."
+    zh: "《深度感知》影像中的伊爾本電波望遠鏡。"
+  - image: ../../assets/works/confinement-room.webp
+    en: "The isolation room in *Virtual Confinement*, a still from the virtual environment."
+    zh: "《虛擬禁閉》的虛擬實境畫面，重現治療中心的禁閉室。"
+  - image: ../../assets/works/sensorial-1.jpg
     en: "Exhibition view at Sonic Sensory Lab."
     zh: "聲化感官實驗室展出現場。"
   - image: ../../assets/works/sensorial-empowerment-poster.jpg
     en: "Poster."
     zh: "海報。"
+reading:
+  - href: https://zonesoundcreative.com/blog/deep-sensing
+    en: "Rasa Smite and Raitis Smits on *Deep Sensing*"
+    zh: "Rasa Smite 與 Raitis Smits 談《深度感知》"
+  - href: https://zonesoundcreative.com/blog/virtual-confinement
+    en: "Mengtai Zhang · *Virtual Confinement*"
+    zh: "張孟泰《虛擬禁閉》"

@@ -12,18 +12,16 @@ en:
   title: "Where Fire Stirs Within"
   by: "Tuan Mu × Rodolphe Macabéo"
   body:
-    - "**Tuan Mu** and French composer **Rodolphe Macabéo** recorded sounds and scanned the peat bogs of Ķemeri National Park during their residency in Latvia. They had previously worked in the landscape left by wildfires near the Dune of Pilat in France."
-    - "At Sonic Sensory Lab, visitors put on a virtual reality headset to explore a landscape made from the scans and ink paintings. The artists drew on East Asian landscape painting to consider where to place the viewer, and used field recordings to convey changes in the wetland that were difficult to see."
-    - "The artists also drew on Buddhist ideas about cycles of change as they observed the wetland over time."
+    - "*Where Fire Stirs Within* extends the fieldwork of **Tuan Mu** and **Rodolphe Macabéo** from the aftermath of wildfires near the Dune of Pilat in France to the peat bogs of Ķemeri National Park in Latvia. The fire of the title refers to ecological changes that continue beyond the limits of ordinary observation."
+    - "The artists combined field recordings and three-dimensional scans of the wetlands with ink painting. Drawing on the shifting viewpoints of East Asian landscape painting, the virtual reality work explores the viewer’s position within the landscape and the different timescales of human experience and ecological change."
   credits:
     - "Subterranea exchange sponsors: Ministry of Culture, Taiwan; Department of Cultural Affairs, Taipei City Government; Youth Department, New Taipei City Government; State Culture Capital Foundation of Latvia; Riga City Council"
 zh:
   title: "潛火之聲"
   by: "段沐 × Rodolphe Macabéo"
   body:
-    - "**段沐**與法國作曲家 **Rodolphe Macabéo** 曾走訪法國皮拉特沙丘附近的野火遺址。兩人在拉脫維亞駐村時，來到 Ķemeri 國家公園的泥炭沼澤，錄下濕地的聲音，並用立體掃描記錄地表的形狀。"
-    - "在聲化感官實驗室，觀眾戴上虛擬實境頭盔，進入由掃描影像和水墨畫構成的地景。兩人參考東亞山水畫裡觀看者與山水的位置關係，也用現場錄音呈現濕地裡不容易看見的變化。"
-    - "兩人也從佛教對生滅與循環的觀點，思考濕地隨時間發生的變化。"
+    - "「潛火之聲」延續**段沐**與法國作曲家 **Rodolphe Macabéo** 在法國皮拉特沙丘野火遺址的田野工作，將研究場域移至拉脫維亞 Ķemeri 國家公園的泥炭沼澤。「潛火」指向生態系統中持續發生，卻難以直接察覺的變化。"
+    - "兩人以田野錄音與立體掃描記錄濕地的聲響和地貌，並將掃描所得的影像與水墨結合。作品借用東亞山水畫中游移的觀看視點，透過虛擬實境探討人在地景中的位置，以及人所經驗的時間與濕地生滅循環之間的差異。"
   credits:
     - "「潛域」交流計畫贊助單位：文化部、臺北市政府文化局、新北市政府青年局、拉脫維亞國家文化首都基金會、里加市議會"
 gallery:
@@ -42,3 +40,10 @@ gallery:
   - image: ../../assets/works/fire-poster.jpg
     en: "Key visual. The exhibition was later extended to October 11."
     zh: "主視覺。展覽後來延長至 10 月 11 日。"
+reading:
+  - href: https://zonesoundcreative.com/blog/subterranea-tuanmu
+    en: "Tuan Mu’s residency journal · Latvia"
+    zh: "段沐的拉脫維亞駐村週記"
+  - href: https://zonesoundcreative.com/blog/where-fire-stirs-within
+    en: "Exhibition text and installation views"
+    zh: "展覽論述與現場紀錄 · 融聲創意"

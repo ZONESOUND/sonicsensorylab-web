@@ -28,6 +28,7 @@ const works = defineCollection({
     place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
     time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
     image: image(),
+    cardTitle: z.object(caption).strict().optional(),
     cardImage: image().optional(), // keep the original hero on the work page
     cardCrop: z.object({
       zoom: z.number().min(1).max(2), x: z.number(), y: z.number(),

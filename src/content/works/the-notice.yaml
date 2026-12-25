@@ -1,4 +1,5 @@
 tags: [exhibition]
+byRole: artist
 start: "2024-04-20"
 date: "2024.4.20–5.12"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
@@ -8,22 +9,36 @@ cardPosition: top
 poster: true
 en:
   title: "The Notice"
+  by: "Po-Hao Chi"
   body:
-    - "*The Notice* was first shown in *Design for Taipei 2021* and returned to the public at Sonic Sensory Lab in 2024."
-    - "This site-specific sound installation was created using **Wang Wen-Hsing**’s novel *Family Catastrophe* as the prologue and the workshop co-creation as the body. The visual and acoustic elements are transformed into puzzles, piecing together a cross-section of times as the audience travels through the corridor. The ambient recordings, neighborhood images, and personal experiences of “lost” things collected by the workshop participants are like unconscious fragments of everyday life intertwined with the frequently published notice on old newspapers, embodying the poetic repetition and rhythm of the narrative."
+    - "*The Notice* draws on *Family Catastrophe*, a novel by **Wang Wen-Hsing**, who once lived at Kishu An in Taipei. The novel interweaves a son’s search for his missing father with memories of their family life."
+    - "Workshop participants recorded the neighbourhood around Kishu An, photographed its streets and wrote about things they had lost. In the original installation, these accounts alternated with notices from old newspapers along the corridor at Kishu An, following the repetitions and shifts in time of Wang’s novel."
+    - "First presented as part of *Design for Taipei 2021*, the work was exhibited at Sonic Sensory Lab in 2024."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "啟事"
+  by: "紀柏豪"
   body:
-    - "《啟事》為 2021 年由設計臺北主辦的「臺北街角遇見設計｜厚臺北」展出作品，2024 年移至聲化感官實驗室再次展出。"
-    - "作品以昔居紀州庵的作家**王文興**的小說《家變》為楔子，並以街角共創工作坊成果為骨幹，創作出這件現地製作、如一片片拼圖的聲音裝置，讓觀眾在穿越長廊時拼湊出一個時代的截面。而工作坊參與者所搜集的環境錄音、街坊影像與「遺失」某一事物的個人經驗，則像是日常不經意的碎片，與舊報紙上頻繁刊登的啟事交織，體現了小說中如詩歌般的重複句與雙線交錯倒敘節奏。"
+    - "《啟事》以**王文興**的小說《家變》為創作起點。王文興曾居住在紀州庵，小說中父親失蹤後的尋人過程，與兒子對家庭生活的回憶交錯展開。"
+    - "在紀州庵周邊舉行的街角共創工作坊中，參與者採集環境錄音、拍攝街坊影像，並記述自己遺失某件事物的經驗。裝置將這些素材與舊報紙上的啟事交錯編排，借用小說反覆與倒敘的節奏，在紀州庵長廊展開。"
+    - "作品於 2021 年「臺北街角遇見設計｜厚臺北」首度展出，2024 年移至聲化感官實驗室展出。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
+  - image: ../../assets/works/notice-corridor.webp
+    en: "The original installation in the corridor at Kishu An, Taipei, 2021."
+    zh: "2021 年，紀州庵長廊中的《啟事》。"
+  - image: ../../assets/works/notice-print.webp
+    en: "Newspaper notices in the original installation, 2021."
+    zh: "2021 年展出的報紙啟事局部。"
   - image: ../../assets/works/notice-screen.jpg
     en: "*The Notice* at Sonic Sensory Lab."
     zh: "《啟事》在聲化感官實驗室的展出現場。"
   - image: ../../assets/works/the-notice-poster.jpg
     en: "Poster."
     zh: "海報。"
+reading:
+  - href: https://zonesoundcreative.com/portfolio/notice-sesign-for-taipei
+    en: "The original installation at Kishu An"
+    zh: "紀州庵展出紀錄 · 融聲創意"

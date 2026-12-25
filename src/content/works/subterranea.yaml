@@ -57,3 +57,10 @@ gallery:
   - image: ../../assets/works/subterranea-poster.jpg
     en: "Key visual."
     zh: "主視覺。"
+reading:
+  - href: https://zonesoundcreative.com/blog/subterranea-research01
+    en: "Art, technology and ecology · *Subterranea* research report"
+    zh: "「潛域」研究報告一 · 科技藝術與跨界協作"
+  - href: https://zonesoundcreative.com/blog/subterranea-research02
+    en: "Cultural exchange between Taiwan and Latvia · *Subterranea* research report"
+    zh: "「潛域」研究報告二 · 地緣夾縫中的知識外交"

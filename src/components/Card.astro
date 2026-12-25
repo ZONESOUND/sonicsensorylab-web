@@ -24,6 +24,6 @@ const sizes = '(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 420px';
     <span class="squares" aria-hidden="true">{[...new Set(tags.map(filterOf))].map((f) => <i class={`sq ${f}`}></i>)}</span>
     <span class="over" aria-hidden="true"><span>{plain(text.body[0])}</span></span>
   </span>
-  <span class="cap"><span><Inline text={text.title} /></span><span class="date">{work.data.period ?? date}</span></span>
+  <span class="cap"><span><Inline text={work.data.cardTitle?.[lang] ?? text.title} /></span><span class="date">{work.data.period ?? date}</span></span>
   <span class="tags">{tags.map((tag) => ui[lang].tags[tag]).join(lang === 'zh' ? '、' : ', ')}</span>
 </a>

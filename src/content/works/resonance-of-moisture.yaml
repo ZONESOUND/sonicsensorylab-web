@@ -11,16 +11,18 @@ en:
   title: "Resonance of Moisture"
   by: "Po-Hao Chi"
   body:
-    - "*Resonance of Moisture* derives from the artist’s experiences in Xizhi, brought to life through close collaboration with local communities, visiting various water bodies and management facilities to trace the essence of water. Xizhi, formerly known as “Tsui-Tng-Ka,” is named after the tidal reversal of the Keelung River. The exhibition, grounded in the hydrological environment and history of Xizhi, explores how people manage the water around them, whether river, rain, or moisture, and how such interactions are intricately reflected in daily life."
-    - "Is there a sensory connection between routinely minor water-related mishaps and catastrophic large-scale flooding in urban settings? Through crowd participation, field research, and environmental sensing, the artist has assembled numerous water-related elements to explore further how everyday appliances, such as dehumidifiers and humidifiers, and smart home devices mediate and augment our sensory experiences. Stemming from people’s reliance on and concerns about water, the exhibition crafts an embodied spatial experience depicting the cyclical journey of water."
+    - "*Resonance of Moisture* grew out of **Po-Hao Chi**’s experience of living in Xizhi, New Taipei City. The exhibition asks how the everyday experience of dampness at home relates to the threat of flooding along the Keelung River and to the measures people take to control water at both scales."
+    - "Working with local communities, Chi visited riverbanks and water management facilities to record sounds above and below the water. He combined these recordings with synthesised sounds and rearranged short fragments of the recordings to explore how sound might evoke the memory of humidity."
+    - "In the gallery, sensors, humidifiers and dehumidifiers regulated the moisture in the air. Changes in the readings also affected the vibrations on the surface of the water and the low frequencies produced by the installation."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "潮濕的共鳴"
   by: "紀柏豪"
   body:
-    - "「潮濕的共鳴」源自藝術家在汐止的生活經驗，通過與在地社群密切合作，尋訪水的痕跡。展覽以汐止的水文環境及歷史為背景，探討人們如何對周遭的水—河流、雨水、濕氣—進行控制，而這樣的控制又如何具體而微地體現在日常生活中。"
-    - "生活中與水有關的小災難，和城市中災難性的大規模洪水之間，是否存在著感官經驗上的聯繫？藝術家匯集了眾多與水相關的素材，進而探索日常家電——如除濕器和加濕器——以及智能家居等設備，如何介入及擴充我們的感官體驗，由人們對水的依賴以及擔憂為起點，通過具象的空間體驗來描繪水的循環往復。"
+    - "「潮濕的共鳴」源自**紀柏豪**在新北市汐止的生活經驗。從家中反覆出現的潮濕、滲水，到基隆河沿岸的洪患，人們如何在不同尺度上感受水的存在，又如何試圖控制它？"
+    - "藝術家與在地社群走訪河岸及水利設施，採集水面上下的聲音。這些錄音與電腦合成的水聲構成展覽的聲音素材。部分錄音經過切分與重組，用以探索記憶中的潮濕如何透過聲音重現。"
+    - "展場中的除濕機、加濕器與感測器共同調節空間的濕度。環境讀值的變化也影響水面的振動與裝置發出的低頻聲響。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
@@ -30,3 +32,13 @@ gallery:
   - image: ../../assets/works/resonance-of-moisture-poster.jpg
     en: "Poster."
     zh: "海報。"
+  - image: ../../assets/works/moisture-rain.webp
+    en: "Generating the sound of rain by synthesis."
+    zh: "以聲音合成模擬雨聲的程式。"
+  - image: ../../assets/works/moisture-grains.webp
+    en: "Granular synthesis breaks a recording into short fragments and rearranges them."
+    zh: "以顆粒合成將錄音切成短小片段，再重新組合。"
+reading:
+  - href: https://zonesoundcreative.com/blog/resonance-of-moisture
+    en: "Field recordings and sound design in *Resonance of Moisture*"
+    zh: "「潮濕的共鳴」田野錄音與聲音設計 · 融聲創意"

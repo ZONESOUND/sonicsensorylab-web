@@ -9,8 +9,8 @@ partOf: place-making-music
 en:
   title: "Another Shape of Sound"
   body:
-    - "Visitors to *Another Shape of Sound* could try instruments made from everyday objects and see how a bicycle became a way to compose music for the streets of Taipei. The exhibition brought together two workshops held earlier in the year."
-    - "In the first, older adults worked with young volunteers to make instruments and turn personal stories into music. For *Place Making Music*, participants chose where sounds would play along a cycling route. A rider travelling the same streets in a different order heard a different arrangement."
+    - "How might instruments and scores accommodate differences in the ways people hear and listen? *Another Shape of Sound* presented two collaborative projects from Zone Sound Creative’s research into aural diversity."
+    - "Older adults and young volunteers drew on personal stories to build instruments from familiar objects. In *Place Making Music*, ten participants composed a shared score for the streets of Taipei. Riders performed it by choosing their own paths through the neighbourhood on a sonic bike."
   credits:
     - "Organizers: Zone Sound Creative and Sonic Sensory Lab"
     - "Advisor: Ministry of Culture, Taiwan"
@@ -18,8 +18,8 @@ en:
 zh:
   title: "聲音的另一種形狀"
   body:
-    - "「聲音的另一種形狀」展出兩項共創計畫的成果。觀眾可以試玩用日常物件做成的樂器，也能看到參與者如何為臺北街頭的一段單車路線編曲。"
-    - "在「樂齡聲音創作」中，長者和青年志工從自己的生活故事出發，一起製作容易操作的樂器，並嘗試用人工智慧生成音樂。「地方創造音樂」的參與者則把聲音放在地圖上，騎著裝有喇叭的單車經過指定地點時，聲音就會響起。換一條路線，聽見的順序也跟著改變。"
+    - "每個人的聽覺經驗和聆聽習慣各有差異，樂器與樂譜的設計如何容納這些差異？「聲音的另一種形狀」呈現融聲創意「聽覺多樣性」計畫的階段成果，展出兩組由參與者共同設計的演奏方式。"
+    - "在「樂齡故事樂器」中，長者與青年志工從生活故事出發，選用熟悉的日常物件製作樂器。「地方創造音樂」則由十位參與者共同編寫一份以臺北街區為範圍的樂譜，騎乘聲響單車的人透過路線選擇，決定樂曲的進行。"
   credits:
     - "主辦單位：融聲創意、聲化感官實驗室"
     - "指導單位：文化部"
@@ -37,3 +37,7 @@ gallery:
   - image: ../../assets/works/another-shape-of-sound-poster.jpg
     en: "Key visual."
     zh: "主視覺。"
+reading:
+  - href: https://zonesoundcreative.com/blog/another-shape-of-sound
+    en: "Aural diversity and participatory music · Zone Sound Creative"
+    zh: "聽覺多樣性與音樂共創 · 融聲創意"

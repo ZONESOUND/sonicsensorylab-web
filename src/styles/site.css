@@ -161,6 +161,9 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
   .details dd + dt { margin-top: .65em; }
 }
 .clips { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 36px var(--gap); max-width: min(100%, max(680px, 88svh)); margin: 0 auto 60px; }
+.clips.wide-pair { max-width: min(100%, max(850px, 145svh)); }
+.wide-pair .wide > a { display: block; cursor: zoom-in; }
+.wide-pair .wide .link { float: right; margin: 10px 0 0 12px; font-size: 14px; line-height: 1.6; }
 .clips figure { margin: 0; }
 .clips .landscape, .clips .paired { grid-column: 1 / -1; }
 .clip.paired {
@@ -252,6 +255,7 @@ article:lang(zh-Hant) .body { max-width: 38em; line-height: 1.95; }
   .gallery .photo-row, .clips { display: block; max-width: none; margin: 0; }
   .gallery figure, .clips figure { margin: 0 auto 28px; }
   .clip.paired figure { width: 100%; }
+  .clips.wide-pair .clip.paired { display: flex; flex-direction: column-reverse; gap: 0; }
   .booklet { margin-top: 0; }
   .wide iframe { display: none; } /* phones show only page one of an embedded PDF; the link opens it all */
   .cols, .cols.side { grid-template-columns: 1fr; gap: 18px; }

@@ -27,3 +27,20 @@ zh:
   credits:
     - "「潛域」交流計畫贊助單位：文化部、臺北市政府文化局、新北市政府青年局、拉脫維亞國家文化首都基金會、里加市議會"
     - "主辦單位：臺北市政府文化局、聲化感官實驗室、融聲創意、鬧工作室"
+gallery:
+  - image: ../../assets/works/residency-bog.webp
+    en: "Peatland and moss in Ķemeri National Park, Latvia."
+    zh: "拉脫維亞 Ķemeri 國家公園的泥炭沼澤與苔蘚。"
+  - image: ../../assets/works/residency-ink.webp
+    en: "Tuan Mu combined three-dimensional scans with ink painting."
+    zh: "段沐，《山水訣：苔點》系列，結合立體掃描與水墨。"
+  - image: ../../assets/works/residency-coast.webp
+    en: "Remains of coastal fortifications near Liepāja."
+    zh: "Liepāja 海岸的碉堡遺跡。"
+  - image: ../../assets/works/residency-ar.webp
+    en: "ChiaYi Chen, *Fallen Landscapes*, seen through a phone using augmented reality."
+    zh: "陳家翊，《枯景地景》，透過手機觀看的擴增實境作品。"
+reading:
+  - href: https://zonesoundcreative.com/blog/subterranea-residency-talk
+    en: "Notes from the residency conversation · Zone Sound Creative"
+    zh: "駐村對談紀錄 · 融聲創意"

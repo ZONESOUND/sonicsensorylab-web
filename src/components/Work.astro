@@ -15,7 +15,9 @@ const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
 const videos = await Promise.all(clips.map(async clip => ({
-  ...clip, still: await getImage({ src: clip.poster, width: Math.min(1280, clip.poster.width) }),
+  ...clip,
+  widePhoto: clip.beside && clip.beside.image.width > clip.beside.image.height,
+  still: await getImage({ src: clip.poster, width: Math.min(1280, clip.poster.width) }),
 })));
 // Size each frame from its original image. Only explicitly framed photos are cropped.
 type Photo = (typeof gallery)[number];
@@ -100,12 +102,20 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
         {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>
-    {videos.length > 0 && <div class="clips">
+    {videos.length > 0 && <div class:list={['clips', { 'wide-pair': videos.some(v => v.widePhoto) }]}>
       {videos.map(v => (
         <div class:list={['clip', { landscape: v.poster.width >= v.poster.height, paired: v.beside }]}
           style={v.beside && `--photo-ratio: ${v.beside.image.width / v.beside.image.height}fr; --video-ratio: ${v.poster.width / v.poster.height}fr`}>
           {v.beside && <figure class="wide">
-            <Image src={v.beside.image} alt="" widths={[420, 720, 1080, 1500]} sizes="(max-width: 700px) 54vw, 560px" />
+            {v.widePhoto ? (
+              <a href={v.beside.image.src} target="_blank" rel="noopener">
+                <Image src={v.beside.image} alt={plain(v.beside[lang])} quality={90}
+                  widths={[420, 720, 1080, 1500, 2000]} sizes="(max-width: 700px) 90vw, (max-width: 1440px) 66vw, 1000px" />
+                <span class="link">{lang === 'zh' ? '檢視大圖 ↗' : 'Full size ↗'}</span>
+              </a>
+            ) : (
+              <Image src={v.beside.image} alt="" widths={[420, 720, 1080, 1500]} sizes="(max-width: 700px) 54vw, 560px" />
+            )}
             <figcaption><Inline text={v.beside[lang]} /></figcaption>
           </figure>}
           <figure class="wide">
