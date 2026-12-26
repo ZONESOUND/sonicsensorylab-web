@@ -24,6 +24,11 @@ zh:
     - "五位藝術家各自寫下錄音或拍攝的指引，交由不同城市的人詮釋。從線上會議的視窗、郵寄的紙箱到聲化感官實驗室的展間，展名裡的「盒子」指的是這些聲音與影像在傳遞途中經過的空間。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+pdf:
+  file: "undertone-vol1.pdf"
+  page: 6
+  en: "The curatorial text in *UNDERTONE*, vol. 1, follows the artists’ exchanges across five cities, from the windows of their video calls to the boxes they sent by post."
+  zh: "《UNDERTONE》第 1 期收錄策展文字與展場照片。文章從線上會議的視窗談到郵寄的紙箱，回顧五座城市的藝術家如何交換各自的聲音紀錄。"
 gallery:
   - image: ../../assets/works/box-1.jpg
     en: "Exhibition view at Sonic Sensory Lab."

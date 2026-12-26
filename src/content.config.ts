@@ -72,7 +72,7 @@ const works = defineCollection({
         beside: z.object({ image: image(), ...caption }).strict().optional(),
       }).strict()).default([]),
       film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
-      pdf: z.object({ file, ...caption }).strict().optional(),
+      pdf: z.object({ file, page: z.number().int().positive().optional(), ...caption }).strict().optional(),
       gallery: z.array(photo).default([]),
       supplements: z.array(z.object({
         ...caption,

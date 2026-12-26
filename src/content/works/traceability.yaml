@@ -26,6 +26,11 @@ zh:
     - "計畫主持人：紀柏豪、施雅恬"
     - "製作單位：融聲創意工作室、返腳咖"
     - "贊助單位：國家文化藝術基金會"
+pdf:
+  file: "undertone-vol1.pdf"
+  page: 5
+  en: "The bilingual exhibition review in *UNDERTONE*, vol. 1, traces the project from visits to pumping stations and flood detention ponds in Xizhi to the sound and video installations in the gallery."
+  zh: "《UNDERTONE》第 1 期的中英雙語展覽回顧，從汐止的抽水站與蓄洪池談起，介紹團隊如何將沿途的觀察與錄音轉化為展場中的聲景與影像。"
 gallery:
   - image: ../../assets/works/traceability-2.jpg
     en: "Exhibition view at Sonic Sensory Lab."

@@ -30,6 +30,11 @@ zh:
     - "計畫支持單位：國家文化藝術基金會、墨西哥國立自治大學地球科學中心、台灣科技與社會研究學會、臺大地理系、台北自造實驗室"
     - "臺北階段成果展贊助單位：文化部"
     - "階段成果展協辦單位：BEMA、dériveLAB、臺大地理計算科學研究室、台灣相信世代發展協會"
+pdf:
+  file: "undertone-vol1.pdf"
+  page: 4
+  en: "The first issue of *UNDERTONE* pairs photographs of the aeolian harps with an account of the team’s kite experiments between Taipei and Hualien."
+  zh: "《UNDERTONE》第 1 期收錄風弦琴的展場照片，並回顧團隊從臺北到花蓮沿途試放風箏的過程。"
 gallery:
   - image: ../../assets/works/scale-1.jpg
     en: "Exhibition view at Sonic Sensory Lab."

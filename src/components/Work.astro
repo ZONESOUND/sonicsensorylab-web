@@ -160,7 +160,7 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
       <figcaption><Inline text={film[lang]} /> <a class="link" href={`https://www.youtube.com/watch?v=${film.youtube}`}>{t.watch}</a></figcaption>
     </figure>}
     {pdf && <p class="booklet">
-      <Inline text={pdf[lang]} /> <a class="link" href={file(pdf.file)}>{t.openPdf} ↗</a>
+      <Inline text={pdf[lang]} /> <a class="link" href={file(pdf.file) + (pdf.page ? `#page=${pdf.page}` : '')} type="application/pdf">{t.openPdf}{pdf.page && (lang === 'zh' ? `（第 ${pdf.page} 頁）` : ` (p. ${pdf.page})`)} ↗</a>
     </p>}
     {profiles.map(group => <section class="profiles" id={group.id}>
       <h2>{group.title}</h2>
