@@ -9,8 +9,8 @@ const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const publications = [
   { cover: rhythm, title: lang === 'zh' ? '節奏繞纏' : 'Rhythmic Entanglements', year: 2026, file: 'rhythmic-entanglements.pdf',
-    en: 'Illustrated workshop notes show how sensors translate changes in grip strength into sound.',
-    zh: '這本中英雙語小冊以工作坊筆記和圖解，介紹如何透過感測器將手握的力道轉化為聲音。' },
+    en: 'This bilingual foldout collects notes on how sound can help us notice the rhythms of each other’s movements. A poster on the reverse pairs colour and text to record the sensations and memories older adults shared at the *Drawing a Body Map* workshop in Tamsui.',
+    zh: '這份雙語摺頁收錄動作、感測與聆聽的研究筆記，探討人們如何透過聲音察覺彼此動作的節奏。背面以一整張圖文海報記錄「畫一張身體地圖」工作坊，呈現淡水義山里長者分享的身體感受與生活記憶。' },
   { cover: undertone, title: 'UNDERTONE Vol.1', year: 2024, file: 'undertone-vol1.pdf',
     en: 'The first issue brings together four exhibition reviews and field notes from Taiwan and Mexico.',
     zh: '創刊號收錄四篇中英雙語展覽回顧，以及團隊在臺灣與墨西哥的田野紀錄。' },
@@ -49,7 +49,7 @@ const publications = [
     <h2 id="publications">{t.publication}</h2>
     {publications.map(({ cover, title, year, file, en, zh }) => (
       <a class="publication" href={url('en', file)} type="application/pdf">
-        <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 760px) 46vw, 160px" />
+        <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 760px) 100px, 160px" />
         <span>{title}</span>
         <span class="pub-desc"><Inline prose text={lang === 'zh' ? zh : en} /></span>
         <span class="date">{year} · <span class="link">PDF <span aria-hidden="true">↗</span></span></span>
