@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import { filterOf } from '../tags';
 import Card from './Card.astro';
 import WorkGallery from './WorkGallery.astro';
+import PhotoSeries from './PhotoSeries.astro';
 import Inline from './Inline.astro';
 import WorkTitle from './WorkTitle.astro';
 import { plain } from '../editorial';
@@ -170,6 +171,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       ))}
     </div>}
     <WorkGallery gallery={gallery} lang={lang} />
+    {work.data.photoSeries && <PhotoSeries series={work.data.photoSeries} lang={lang} />}
     {work.data.supplements.map(item => (
       <details class="supplement">
         <summary>{item[lang]}</summary>

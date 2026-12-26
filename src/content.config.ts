@@ -91,6 +91,10 @@ const works = defineCollection({
       film: z.object({ youtube: z.string(), image: image(), ...caption }).strict().optional(), // links out, no embed
       pdf: z.object({ file, page: z.number().int().positive().optional(), ...caption }).strict().optional(),
       gallery: z.array(photo).default([]),
+      photoSeries: z.object({
+        ...caption,
+        photos: z.array(z.object({ image: image(), ...caption }).strict()).min(2),
+      }).strict().optional(),
       supplements: z.array(z.object({
         ...caption,
         gallery: z.array(photo).min(1),

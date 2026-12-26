@@ -3,9 +3,12 @@ byRole: artist
 start: "2026-12-04"
 date: "2026.12.4–12.20"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
-image: ../../assets/works/dropped-my-keys.jpg
+image: ../../assets/works/dropped-my-keys-poster.jpg
+imageAlt:
+  en: "Exhibition poster for Dropped My Keys. A yellow key lies between the four Chinese characters of the title on dark asphalt."
+  zh: "「鑰匙掉了」展覽海報，深色柏油路面上，黃色鑰匙位在展名四個字之間。"
 cardImage: ../../assets/works/dropped-my-keys-card.webp
-poster: false
+poster: true
 instagram: DgXXgSADKNR
 partOf: subterranea
 en:
@@ -26,13 +29,19 @@ zh:
     - "「鑰匙掉了」與「要死掉了」的近音，讓遺失與死亡在口語中意外交會。賴慧珈將街頭拾見的物件、影像與聲音如標本般陳列在聲化感官實驗室，追問一件事物失去原有的用途後，還能有什麼樣的存在價值。"
   credits:
     - "開放時間：週四至週日 13:00–18:00"
-gallery:
-  - image: ../../assets/works/keys-1.jpg
-    en: "From the series of keys found around the city."
-    zh: "在城市各處遇見的鑰匙。"
-  - image: ../../assets/works/keys-2.jpg
-    en: "From the series of keys found around the city."
-    zh: "在城市各處遇見的鑰匙。"
+photoSeries:
+  en: "Keys found on city streets."
+  zh: "在街頭發現的鑰匙。"
+  photos:
+    - image: ../../assets/works/dropped-my-keys.jpg
+      en: "A set of keys hanging from a nail in a red brick wall."
+      zh: "紅磚牆的釘子上掛著一串鑰匙。"
+    - image: ../../assets/works/keys-1.jpg
+      en: "Keys tied with string to a yellow pipe fitting."
+      zh: "一串鑰匙用細繩繫在黃色管件上。"
+    - image: ../../assets/works/keys-2.jpg
+      en: "A key with a pink tag on a metal ledge in the sun."
+      zh: "金屬邊框上的鑰匙繫著粉紅色吊牌。"
 sessions:
   - when: 12.12 15:00
     en: Exhibition tour and tea at Sonic Sensory Lab

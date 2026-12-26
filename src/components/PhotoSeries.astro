@@ -1,0 +1,151 @@
+---
+import { Image, getImage } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../i18n';
+
+interface Props { lang: Lang; series: NonNullable<CollectionEntry<'works'>['data']['photoSeries']> }
+const { series, lang } = Astro.props;
+const ui = lang === 'zh'
+  ? { view: '放大', close: '關閉', prev: '上一張', next: '下一張' }
+  : { view: 'Enlarge', close: 'Close', prev: 'Previous photo', next: 'Next photo' };
+const photos = await Promise.all(series.photos.map(async photo => ({
+  ...photo,
+  large: await getImage({ src: photo.image, width: Math.min(1500, photo.image.width), format: 'webp', quality: 88 }),
+})));
+---
+<style is:inline>
+  .photo-series { width: min(100%, 590px); margin: 0 auto 64px; }
+  .photo-series .prints { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(5px, 1vw, 10px); }
+  .photo-series .prints a { cursor: zoom-in; }
+  .photo-series .prints img { display: block; width: 100%; height: auto; }
+  .photo-series figcaption, .photo-series .bar, .photo-series .controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; }
+  .photo-series figcaption { color: var(--soft); margin-top: 4px; }
+  .photo-series button { background: transparent; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; min-width: 44px; min-height: 44px; }
+  .photo-series button:focus-visible { outline: 2px solid currentColor; }
+  .photo-series svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.5; vertical-align: middle; }
+  .photo-series .expand { white-space: nowrap; }
+  .photo-series .expand svg { width: 14px; height: 14px; margin-left: 4px; }
+  .photo-series .expand:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  html:has(.photo-series dialog[open]) { overflow: hidden; }
+  .photo-series dialog { width: 100%; height: 100%; max-width: none; max-height: none; border: 0; padding: 0; background: var(--ink); color: var(--paper); }
+  .photo-series dialog:not([open]) { display: none; }
+  .photo-series dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+  .photo-series dialog::backdrop { background: var(--ink); }
+  .photo-series .bar { padding: max(6px, env(safe-area-inset-top)) 12px 6px 20px; }
+  .photo-series .reel { display: flex; overflow-x: auto; overflow-y: hidden; min-width: 0; overscroll-behavior: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .photo-series .reel::-webkit-scrollbar { display: none; }
+  .photo-series .reel img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; scroll-snap-stop: always; min-width: 0; }
+  .photo-series .controls { justify-content: center; font-variant-numeric: tabular-nums; padding: 6px 0 max(6px, env(safe-area-inset-bottom)); }
+  .photo-series .controls output { min-width: 56px; text-align: center; }
+  .photo-series .controls button:disabled { opacity: .3; cursor: default; }
+  @media (hover:hover) { .photo-series dialog button:enabled:hover { color: #f6c445; } }
+  @media (max-width: 700px) { .photo-series { margin-bottom: 40px; } }
+</style>
+<figure class="photo-series">
+  <div class="prints">
+    {photos.map((photo, i) =>
+      <a href={photo.large.src} aria-label={`${ui.view} ${i+1} / ${photos.length} · ${photo[lang]}`}>
+        <Image src={photo.image} alt={photo[lang]} widths={[180, 360, 540]} sizes="(max-width: 640px) 30vw, 190px" quality={85} loading="lazy" />
+      </a>
+    )}
+  </div>
+  <figcaption>
+    {series[lang]}
+    <button class="expand" type="button" hidden>
+      {ui.view}
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M2 9v5h5M14 2 2 14"/></svg>
+    </button>
+  </figcaption>
+  <dialog aria-label={series[lang]}>
+    <div class="bar">
+      <span>{series[lang]}</span>
+      <form method="dialog"><button aria-label={ui.close} autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button></form>
+    </div>
+    <div class="reel"></div>
+    <div class="controls">
+      <button type="button" class="prev" aria-label={ui.prev}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 4-8 8 8 8M3 12h18"/></svg>
+      </button>
+      <output aria-live="polite"></output>
+      <button type="button" class="next-photo" aria-label={ui.next}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 4 8 8-8 8M21 12H3"/></svg>
+      </button>
+    </div>
+  </dialog>
+  <script is:inline>
+    // Without dialog support (or JavaScript) every thumbnail still links to the photograph.
+    (() => {
+      const sheet = document.currentScript.closest('.photo-series');
+      const viewer = sheet.querySelector('dialog');
+      if (!viewer.showModal) return;
+      const links = [...sheet.querySelectorAll('.prints a')];
+      const expand = sheet.querySelector('.expand');
+      const reel = viewer.querySelector('.reel');
+      const count = viewer.querySelector('output');
+      const prev = viewer.querySelector('.prev');
+      const next = viewer.querySelector('.next-photo');
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+      let index = 0;
+      let frameWidth = 0;
+
+      function update(i) {
+        index = Math.max(0, Math.min(i, links.length - 1));
+        if ((document.activeElement === prev && index === 0) ||
+            (document.activeElement === next && index === links.length - 1)) {
+          viewer.querySelector('form button').focus({ preventScroll: true });
+        }
+        count.value = (index + 1) + ' / ' + links.length;
+        prev.disabled = index === 0;
+        next.disabled = index === links.length - 1;
+      }
+      function show(i, animate = false) {
+        update(i);
+        frameWidth = reel.clientWidth;
+        reel.scrollTo({ left: index * frameWidth, behavior: animate && !reduce.matches ? 'smooth' : 'instant' });
+      }
+      function open(i) {
+        if (!reel.children.length) {
+          for (const link of links) {
+            const img = new Image();
+            img.alt = link.querySelector('img').alt;
+            img.loading = 'lazy';
+            img.src = link.href;
+            reel.append(img);
+          }
+        }
+        viewer.showModal();
+        show(i);
+      }
+      links.forEach((a, i) => {
+        a.setAttribute('aria-haspopup', 'dialog');
+        a.addEventListener('click', e => {
+          if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          e.preventDefault();
+          open(i);
+        });
+      });
+      expand.hidden = false;
+      expand.onclick = () => open(0);
+      prev.onclick = () => show(index - 1, true);
+      next.onclick = () => show(index + 1, true);
+      viewer.addEventListener('keydown', e => {
+        if (e.altKey || e.ctrlKey || e.metaKey) return;
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        e.preventDefault();
+        show(index + (e.key === 'ArrowRight' ? 1 : -1), true);
+      });
+      // Snap to the current photograph if rotation interrupts a swipe.
+      new ResizeObserver(() => {
+        if (viewer.open && reel.clientWidth !== frameWidth) show(index);
+      }).observe(reel);
+      reel.addEventListener('scroll', () => {
+        if (!frameWidth || reel.clientWidth !== frameWidth) return;
+        const current = Math.round(reel.scrollLeft / reel.clientWidth);
+        if (current !== index && Math.abs(reel.scrollLeft - current * frameWidth) < 1) update(current);
+      }, { passive: true });
+    })();
+  </script>
+</figure>
