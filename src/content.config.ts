@@ -54,6 +54,7 @@ const works = defineCollection({
         city: z.object(caption).strict(),
         country: z.string().regex(/^[A-Z]{2}$/),
         organizer: z.object({ ...caption, url: z.url({ protocol: /^https$/ }) }).strict(),
+        hours: z.array(z.object(caption).strict()).min(1).optional(),
         freeAdmission: z.boolean().optional(),
       }).strict().optional(),
       time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
@@ -71,6 +72,13 @@ const works = defineCollection({
       instagram: z.string().regex(/^[\w-]+$/).optional(), // post code; a plain link, no embed
       en: text,
       zh: text,
+      statements: z.array(z.object({
+        title: z.string().min(1), artist: z.object(caption).strict(),
+        translationNote: z.string().min(1).optional(),
+        zh: z.array(z.string().min(1)).min(1), en: z.array(z.string().min(1)).min(1),
+      }).strict()).default([]),
+      mediaTitle: z.object(caption).strict().optional(),
+      audio: z.object({ file, ...caption }).strict().optional(),
       artists: z.array(profile).default([]),
       speakers: z.array(profile).default([]),
       reading: z.array(z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict()).default([]),

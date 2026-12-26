@@ -14,6 +14,8 @@ interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEn
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
 const { image, imageCaption, tags, publicEvent, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists, speakers } = work.data;
+const { statements, mediaTitle, audio } = work.data;
+const guide = statements.length > 0;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
@@ -47,7 +49,7 @@ const bylines = [
   ...work.data.contributors.map(c => ({ role: c.role, names: c[lang], alphabetical: false })),
 ];
 const orderLabel = lang === 'zh' ? '依英文姓氏字母排序' : 'Alphabetical by surname';
-const dateLabel = period && tags.includes('exhibition') ? (lang === 'zh' ? '展期' : 'Exhibition')
+const dateLabel = (period || publicEvent?.hours) && tags.includes('exhibition') ? (lang === 'zh' ? '展期' : 'Exhibition')
   : period && tags.includes('workshop') ? (lang === 'zh' ? '首堂課' : 'First session')
   : date.includes('–') ? labels.dates : labels.date;
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
@@ -66,7 +68,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
         <figcaption><Inline text={imageCaption[lang]} /></figcaption>
       </figure>
     ) : <Image class="hero" {...lead} loading="eager" />)}
-    <div class:list={['cols', { side }]}>
+    <div class:list={['cols', { side, guide }]}>
       {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
       <h1><WorkTitle title={text.title} by={text.by} /></h1>
       <div class="meta">
@@ -76,7 +78,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
             <dd class="byline">{names.split(/((?<=,) |(?<=、)| × | ?[（(]|[）)])/u).map((part, i) =>
               i % 2 || !part ? part : <span>{part}</span>)}</dd>
           </>)}
-          {profiles.map(group => <>
+          {!guide && profiles.map(group => <>
             <dt>{group.label}</dt><dd><a class="link" href={`#${group.id}`}>{group.link} ↓</a></dd>
           </>)}
           {festival && <><dt>{labels.festival}</dt><dd><Inline text={festival[lang]} /></dd></>}
@@ -87,6 +89,10 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
           </a></dd></>}
           {period && <><dt>{labels.period}</dt><dd>{period}</dd></>}
           <dt>{dateLabel}</dt><dd>{date}</dd>
+          {publicEvent?.hours && <>
+            <dt>{lang === 'zh' ? '開放時間' : 'Hours'}</dt>
+            <dd>{publicEvent.hours.map(row => <div>{row[lang]}</div>)}</dd>
+          </>}
           {time && <><dt>{labels.time}</dt><dd>{time}</dd></>}
           {place && <><dt>{placeLabel}</dt><dd class="venue">{place[lang].split(/(\b[A-Z]+-[A-Z]+\b)/).map((part, i) =>
             i % 2 ? <span>{part}</span> : part)}</dd></>}
@@ -96,6 +102,11 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
             {publicEvent.freeAdmission && <><dt>{lang === 'zh' ? '入場' : 'Admission'}</dt><dd>{lang === 'zh' ? '免費' : 'Free'}</dd></>}
           </>}
         </dl>
+        {guide && <nav class="guide-links" aria-label={lang === 'zh' ? '展覽導覽' : 'On this page'}>
+          <a class="link" href="#works">{lang === 'zh' ? '作品介紹' : 'Works'} ↓</a>
+          {mediaTitle && <a class="link" href="#media">{lang === 'zh' ? '影音節選' : 'Media'} ↓</a>}
+          {profiles.map(group => <a class="link" href={`#${group.id}`}>{group.title} ↓</a>)}
+        </nav>}
         <div class="work-tags">
           {tags.map(tag => <a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
         </div>
@@ -114,10 +125,27 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
           <h2>{lang === 'zh' ? '延伸閱讀' : 'Further reading'}</h2>
           <ul>{reading.map(item => <li><a class="link" href={item.href}><Inline text={item[lang]} /></a></li>)}</ul>
         </section>}
-        {text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
+        {!guide && text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>
-    {videos.length > 0 && <div class:list={['clips', { 'wide-pair': videos.some(v => v.widePhoto) }]}>
+    {guide && <div id="works">
+      {statements.map(item => <section class="statement">
+        <header>
+          <h2>{item.title}</h2>
+          <p>{item.artist[lang]}</p>
+        </header>
+        <div class="body">
+          {item[lang].map(p => <p><Inline prose text={p} /></p>)}
+          {lang === 'en' && item.translationNote && <p class="translation-note">{item.translationNote}</p>}
+        </div>
+      </section>)}
+    </div>}
+    {mediaTitle && <h2 id="media"><Inline text={mediaTitle[lang]} /></h2>}
+    {audio && <figure class="audio-excerpt">
+      <audio controls preload="metadata" src={file(audio.file)} aria-label={plain(audio[lang])}></audio>
+      <figcaption>{audio[lang]}</figcaption>
+    </figure>}
+    {videos.length > 0 && <div class:list={['clips', { triptych: guide && videos.length === 3, 'wide-pair': videos.some(v => v.widePhoto) }]}>
       {videos.map(v => (
         <div class:list={['clip', { landscape: v.poster.width >= v.poster.height, paired: v.beside }]}
           style={v.beside && `--photo-ratio: ${v.beside.image.width / v.beside.image.height}fr; --video-ratio: ${v.poster.width / v.poster.height}fr`}>
@@ -134,7 +162,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
             <figcaption><Inline text={v.beside[lang]} /></figcaption>
           </figure>}
           <figure class="wide">
-            <video controls playsinline preload="none" poster={v.still.src} src={file(v.file)}
+            <video controls playsinline preload={guide ? 'metadata' : 'none'} poster={v.still.src} src={file(v.file)}
               aria-label={plain(v[lang])} style={`aspect-ratio: ${v.poster.width} / ${v.poster.height}`}></video>
             <figcaption><Inline text={v[lang]} /></figcaption>
           </figure>
@@ -163,6 +191,9 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
         <div><dt><b>{name[lang]}</b></dt><dd><Inline prose text={bio[lang]} /></dd></div>
       ))}</dl>
     </section>)}
+    {guide && text.credits.length > 0 && <div class="credits guide-credits">
+      {text.credits.map(c => <p><Inline text={c} /></p>)}
+    </div>}
     {parts.length > 0 && <section class:list={['parts', { single: parts.length === 1 }]}>
       <h2>{t.parts}</h2>
       <div class="wall">{parts.map(w => <Card work={w} lang={lang} />)}</div>

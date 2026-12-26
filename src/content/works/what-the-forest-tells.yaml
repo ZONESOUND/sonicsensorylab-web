@@ -2,34 +2,94 @@ tags: [residency, exhibition]
 byRole: artists
 byPeople:
   - { sort: "Chen", en: "Yuchin Chen", zh: "陳瑜璟" }
-  - { sort: "Red", en: "Lilac Red", zh: "賈梨 Lilac Red" }
+  - { sort: "Red", en: "Lilac Red", zh: "賈梨" }
 start: "2026-12-26"
-date: "2026.12.26–12.31"
-place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
+date: "2026.12.26–2027.01.24"
+place: { en: "Sonic Sensory Lab, W102, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "聲化感官實驗室，臺北流行音樂中心文化館 1 樓 W102" }
 publicEvent:
-  street: { en: "No. 99, Sec. 7, Zhongxiao E. Rd., Nangang District", zh: "南港區忠孝東路七段 99 號" }
+  street: { en: "No. 99, Sec. 7, Zhongxiao E. Rd., Nangang District", zh: "臺北市南港區忠孝東路七段 99 號" }
   city: { en: "Taipei", zh: "臺北市" }
   country: TW
   organizer: { en: "Sonic Sensory Lab", zh: "聲化感官實驗室", url: "https://sonicsensorylab.art/" }
   freeAdmission: true
-image: ../../assets/works/what-the-forest-tells.jpg
-poster: false
+  hours:
+    - { zh: "週三至週五 12:00–17:00", en: "Wed–Fri 12:00–17:00" }
+    - { zh: "週六、週日 13:00–18:00", en: "Sat–Sun 13:00–18:00" }
+image: ../../assets/works/forest-poster.jpg
+poster: true
+cardPosition: top
 partOf: subterranea
 en:
-  title: "What the forest tells"
-  summary: "Yuchin Chen and Lilac Red use sound recordings and 3D scans made in Latvia to imagine how a forest might communicate."
+  title: "WHAT THE FOREST TELLS"
+  summary: "Yuchin Chen and Lilac Red explore listening through poetry, video and field recordings from Latvia’s forests. On view at Sonic Sensory Lab in Taipei from 26 December 2026 to 24 January 2027."
   body:
-    - "How might a forest communicate? *What the forest tells* brings together two works based on field recordings and 3D scans that the artists made during a residency in Latvia."
-    - "**Yuchin Chen** explores how our surroundings affect our sense of time and awareness of our bodies. In *What the forest tells the machine*, points from a scan trace the shape of a forest. An artificial intelligence model writes a monologue from images and sounds recorded there. How much of its account comes from this particular forest, and how much from the language people have used to describe forests before?"
-    - "Theatre performer **Lilac Red** works with poetry, sound and video. Her sound and video installation *CHŌRA//MĒNYMA* draws on the nymphs of Greek mythology, spirits associated with forests and springs. She imagines how they might have communicated through vibration before the advent of language."
+    - "In the summer of 2025, **Yuchin Chen** and **Lilac Red** spent two months at RIXC Fields in Latvia as part of the *Subterranea* residency exchange. Both works in this exhibition began with recordings they made in the forest."
+    - "Chen turned the words that AI models used to describe the recordings into poems. In Lilac Red’s video and sound installation, a traveller’s account of the forest mingles with the sounds recorded there."
   credits:
+    - "Co-organizer: Zone Sound Creative"
+    - "Exhibition sponsor: Department of Cultural Affairs, Taipei City Government"
     - "Subterranea exchange sponsors: Ministry of Culture, Taiwan; Department of Cultural Affairs, Taipei City Government; Youth Department, New Taipei City Government; State Culture Capital Foundation of Latvia; Riga City Council"
 zh:
-  title: "What the forest tells"
-  summary: "陳瑜璟與賈梨以拉脫維亞的森林錄音與立體掃描為素材，從人工智慧生成的獨白與希臘神話想像森林如何傳遞訊息。"
+  title: "WHAT THE FOREST TELLS"
+  summary: "陳瑜璟與賈梨以拉脫維亞森林的田野錄音發展出詩作與聲音錄像裝置。2026 年 12 月 26 日至 2027 年 1 月 24 日於聲化感官實驗室展出。"
   body:
-    - "森林如何傳遞訊息？「What the forest tells」展出兩件在拉脫維亞駐村期間發展的作品，素材來自林間的田野錄音與立體掃描。"
-    - "**陳瑜璟**關注周遭環境如何影響人對身體與時間的感受。在《What the forest tells the machine》中，掃描所得的點勾勒出一片森林，人工智慧模型根據林間的影像與錄音寫出獨白。這段描述有多少來自眼前的森林，又有多少沿用了人們過去描寫森林的語言？"
-    - "劇場表演者**賈梨**的創作涵蓋詩、聲音與錄像。她在聲音與錄像裝置《CHŌRA//MĒNYMA》中，借用希臘神話裡棲居於森林與泉水的精靈寧芙，想像她們在語言出現之前如何透過振動傳遞訊息。"
+    - "2025 年夏天，**陳瑜璟**與**賈梨**參與臺灣與拉脫維亞的「潛域」駐村交流計畫，在 RIXC Fields 駐村兩個月。這次展出的兩件作品，都從她們在當地森林採集的聲音展開。"
+    - "陳瑜璟讓不同的 AI 模型描述錄音裡的聲音，再把這些描述與標籤編成詩。賈梨的聲音與錄像裝置讓林間的聲響與旅人的敘述交織，試著回到感官尚未被命名的時刻。"
   credits:
-    - "「潛域」交流計畫贊助單位：文化部、臺北市政府文化局、新北市政府青年局、拉脫維亞國家文化首都基金會、里加市議會"
+    - "協辦｜融聲創意"
+    - "展覽贊助｜臺北市政府文化局"
+    - "「潛域」交流計畫贊助單位｜文化部、臺北市政府文化局、新北市政府青年局、拉脫維亞國家文化首都基金會、里加市議會"
+statements:
+  - title: "Birds are chirping and chirping"
+    artist: { zh: "陳瑜璟", en: "Yuchin Chen" }
+    translationNote: "The final question was translated from the artist’s Chinese text for this exhibition page."
+    zh:
+      - "作為一項藝術探索，將在拉脫維亞森林中採集的長時間田野錄音，輸入至不同的 AI「聲音理解」（Audio Understanding）模型。這類模型依據各自的訓練資料庫，對聲音事件進行描述、分析與分類。此作品將這些描述與標籤重組、轉化成詩，探討當不僅跨越不同的頻率，機器更與我們用截然不同的覺知、時間、空間與網絡層次「理解聲音」，機器的「聆聽」代表什麼？這種聆聽包含著什麼？它能否聽見尚未學會辨識的事物？"
+      - "如果 AI 模型是透過以人類感知與語言所標註的聲音資料庫進行訓練，那麼它們對聲音的理解在多大程度上與我們有何不同？這種差異又如何形塑它們（本身作為非人類實體）感知並與其他非人類存在互動的能力？"
+      - "AI 模型不是人類知識與意識的集合，更像是巨大的、不透光的資訊反射場。從聲音理解模型生成描述到我重組這些文字轉化成詩，這一連串幽靈般的語言流動，彷彿希臘神話中，寧芙厄科（Echo）被希拉（Hera）詛咒失去了自主發聲的能力，只能重複別人的聲音。在這些詩的森林之中，迴盪的是資料（Data）的回音、權重（Weights）的回音、潛在空間（Latent Space）的回音、GPU 的回音。"
+    en:
+      - "“Birds are chirping and chirping” is an artistic exploration that takes long-duration field recordings collected in the forests of Latvia as input for various AI “Audio Understanding” models. These models describe, analyse, and classify various sound events according to their respective datasets."
+      - "By recomposing these descriptions and labels into poetry, this work questions: When a machine can understand sound not only across different frequencies, but also through forms of awareness, time, space, and layers that are entirely different from our own, what does it mean for a machine to listen? What does this listening entail? Can a machine hear something it has not learned to recognise?"
+      - "If AI models are trained on sound datasets annotated through human perception and language, to what extent can their understanding of sound differ from ours? And how might this difference shape the ability of AI models, themselves nonhuman entities, to perceive and interact with other nonhuman beings?"
+      - "AI models are not repositories of human knowledge and consciousness, they are vast, opaque fields of informational reflections. From the descriptions generated by audio understanding models to my recomposition of these words into poetry, the ghostly stream of language recalls Echo, the nymph in Greek mythology, who was cursed by Hera and deprived of the ability to speak of her own accord, condemned instead to repeat the voices of others. Within the forest of these poems, what reverberates are the echoes of data, the echoes of weights, the echoes of latent space, and the echoes of GPUs."
+  - title: "CHŌRA//MĒNYMA"
+    artist: { zh: "賈梨", en: "Lilac Red" }
+    zh:
+      - "大地中的任何聲響，不僅僅是聲音，而是一種潛伏的語言。它以震動、氣息與細微的顫抖，隱於世界的表層之下，向那些願意鬆開、放下熟悉感知的人傳遞訊息。"
+      - "寧芙不只是自然的化身，她是訊息的中介——介於聲音與沉默、可見與不可見之間。她不以語言言說，而以存在本身震動。在她的領域裡，人能聽見世界未經翻譯的原初聲音——一種屬於共鳴、而非理解的交流。"
+      - "作品採集了拉脫維亞森林透露出的聲音與以旅人身分觀看森林語言。回到感官尚未被命名之前的狀態。聽覺滲入皮膚，視覺化為呼吸，感知轉化為一種內在的共振。"
+      - "聲音不再是可聽的對象，而是一種被召喚的存在——一種神諭般的訊息。它不對所有人發聲，而只對那些在靜默中、在身體重新打開的瞬間，能與自然共頻的人。"
+    en:
+      - "Every sound within the earth is more than sound—it is a latent language. It lives through vibration, breath, and subtle tremor, beneath the surface of the world, transmitting its messages to those who release the familiarity of ordinary perception."
+      - "The nymphs are not merely a figure of nature, but a mediator of messages— between sound and silence, the visible and the unseen. They do not speak through words, but through the vibration of being itself. Within their domain, one may hear the untranslatable voice of the world—a form of communion born not from understanding, but from resonance."
+      - "The work collects the sounds revealed by the forests of Latvia, alongside the language of a traveller observing the forest. And traces an attempt to return to a state before the senses were named. Hearing seeps into the skin, vision becomes breath, perception unfolds as inner resonance. Here, sound is no longer an audible object, but a summoned presence—an oracular signal."
+      - "It does not speak to everyone, but only to those who, in silence, at the moment the body opens, can attune to the frequency of nature."
+artists:
+  - name: { zh: "陳瑜璟", en: "Yuchin Chen" }
+    bio:
+      zh: "透過聲音、影像、寫作、表演及裝置等媒材，探索在個人、集體與媒介經驗之間的實驗性敘事。創作尤其關注於解構並重新檢視類比及數位媒體，思索科技、感官經驗與身體性之間的關係，並將聆聽視為連結、開啟想像的途徑。"
+      en: "Yuchin CHEN is a Taiwanese artist working across sound, video, writing, performance, and installation. Her practice explores narratives in various experimental contexts between personal, collective and mediated experiences. She is particularly interested in deconstructing and re-examining analogue and digital media, reflecting on the relationships between technology, sensory experience, and embodiment, and approaching listening as ways of connecting and opening up imagination."
+  - name: { zh: "賈梨", en: "Lilac Red" }
+    bio:
+      zh: "劇場表演者，研究者。創作方式含蓋行為、錄像、聲音、攝影、詩的單一與綜合。重心始於身體感官與內在世界的經驗與擴張，進而去探討意識的轉換、個人與他者邊界的模糊/鞏固、時序與時刻。主要作品有：現場聲響與詩集《鼻涕、鼻屎、眼淚》、錄像《La Tête dans les Nuages》、聲響《le sol lunaire》、2022 臺北藝術節：Xavier Le Roy《Temporary Title, 2015 (Taipei 2023)》、2022 臺北藝術節：鬼丘鬼鏟《不知邊際、不知所謂事件》等。"
+      en: "Theatre performer, researcher. Her artistic approach encompasses a range of mediums, including video, sound, photography, and poetry, all individually and in combination. The focus begins with the sensory and internal experiences of the body, expanding to explore the transformation of consciousness, the blurring/solidifying of boundaries between the self and others, and the notions of time and moments."
+mediaTitle:
+  zh: "賈梨《CHŌRA//MĒNYMA》影音節選"
+  en: "Excerpts from Lilac Red’s *CHŌRA//MĒNYMA*"
+audio:
+  file: chora-sound.m4a
+  zh: "聲音節選，雙聲道，28 秒。下方三段影像皆為無聲片段，可分開播放。"
+  en: "Stereo sound excerpt, 28 seconds. The three silent video excerpts below play independently."
+clips:
+  - file: chora-light.mp4
+    poster: ../../assets/works/chora-light.jpg
+    zh: "水面上的光與樹影，18 秒。"
+    en: "Light and reflections of trees on water, 18 seconds."
+  - file: chora-water.mp4
+    poster: ../../assets/works/chora-water.jpg
+    zh: "漂浮在水面的葉片，18 秒。"
+    en: "Leaves floating on the water, 18 seconds."
+  - file: chora-leaves.mp4
+    poster: ../../assets/works/chora-leaves.jpg
+    zh: "藍色枝葉間的深紅色葉片，18 秒。"
+    en: "Deep red leaves among blue foliage, 18 seconds."
