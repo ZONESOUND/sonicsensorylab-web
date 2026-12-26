@@ -56,7 +56,7 @@ const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tag
   ? labels.location : labels.venue;
 // Label a different venue immediately below the lead photograph.
 const side = !imageCaption && image.width / image.height < 1.2;
-const lead = { src: image, alt: plain(work.data[lang].title), widths: [640, 1000, 1600, 2000], sizes: '(max-width: 1400px) 100vw, 1280px' };
+const lead = { src: image, alt: work.data.imageAlt?.[lang] ?? plain(text.title), widths: [640, 1000, 1600, 2000], sizes: '(max-width: 1400px) 100vw, 1280px' };
 const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).replace(/</g, '\\u003c');
 ---
 <Base lang={lang} path={`works/${work.id}/`} title={plain(text.title)} description={description} image={image.src}>
@@ -69,7 +69,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       </figure>
     ) : <Image class="hero" {...lead} loading="eager" />)}
     <div class:list={['cols', { side, guide }]}>
-      {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
+      {side && <Image class="hero" src={image} alt={lead.alt} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
       <h1><WorkTitle title={text.title} by={text.by} /></h1>
       <div class="meta">
         <dl class="details">

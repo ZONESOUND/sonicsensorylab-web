@@ -59,6 +59,7 @@ const works = defineCollection({
       }).strict().optional(),
       time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
       image: image(),
+      imageAlt: z.object(caption).strict().optional(),
       imageCaption: z.object(caption).strict().optional(),
       cardTitle: z.object(caption).strict().optional(),
       cardImage: image().optional(), // keep the original hero on the work page

@@ -14,8 +14,11 @@ publicEvent:
   freeAdmission: true
   hours:
     - { zh: "週三至週五 12:00–17:00", en: "Wed–Fri 12:00–17:00" }
-    - { zh: "週六、週日 13:00–18:00", en: "Sat–Sun 13:00–18:00" }
+    - { zh: "週六至週日 13:00–18:00", en: "Sat–Sun 13:00–18:00" }
 image: ../../assets/works/forest-poster.jpg
+imageAlt:
+  zh: "「WHAT THE FOREST TELLS」海報。五隻手繪的鳥穿梭在兩位藝術家的名字和作品名稱之間。下方的照片裡，一束光照亮林地上的一朵褐色蘑菇。"
+  en: "WHAT THE FOREST TELLS poster. Five hand-drawn birds weave among the artists’ names and the titles of their works. A shaft of light falls on a brown mushroom on the forest floor below."
 poster: true
 cardPosition: top
 partOf: subterranea
@@ -34,7 +37,7 @@ zh:
   summary: "陳瑜璟與賈梨以拉脫維亞森林的田野錄音發展出詩作與聲音錄像裝置。2026 年 12 月 26 日至 2027 年 1 月 24 日於聲化感官實驗室展出。"
   body:
     - "2025 年夏天，**陳瑜璟**與**賈梨**參與臺灣與拉脫維亞的「潛域」駐村交流計畫，在 RIXC Fields 駐村兩個月。這次展出的兩件作品，都從她們在當地森林採集的聲音展開。"
-    - "陳瑜璟讓不同的 AI 模型描述錄音裡的聲音，再把這些描述與標籤編成詩。賈梨的聲音與錄像裝置讓林間的聲響與旅人的敘述交織，試著回到感官尚未被命名的時刻。"
+    - "陳瑜璟把錄音交給不同的 AI 模型，再將模型對聲音的描述與分類標籤編成詩。賈梨的聲音與錄像裝置讓林間的聲響與旅人的敘述交織，試著回到感官尚未被命名的時刻。"
   credits:
     - "協辦｜融聲創意"
     - "展覽贊助｜臺北市政府文化局"
