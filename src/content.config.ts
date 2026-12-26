@@ -48,6 +48,14 @@ const works = defineCollection({
       exhibition: z.object(caption).strict().optional(),
       date: z.string(), // shown on the page
       place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
+      // An explicit public listing, not inferred from a date and a venue in an archive record.
+      publicEvent: z.object({
+        street: z.object(caption).strict(),
+        city: z.object(caption).strict(),
+        country: z.string().regex(/^[A-Z]{2}$/),
+        organizer: z.object({ ...caption, url: z.url({ protocol: /^https$/ }) }).strict(),
+        freeAdmission: z.boolean().optional(),
+      }).strict().optional(),
       time: z.string().regex(/^\d{2}:\d{2}–\d{2}:\d{2}$/).optional(), // Taiwan time, single-day events
       image: image(),
       imageCaption: z.object(caption).strict().optional(),
@@ -80,7 +88,10 @@ const works = defineCollection({
         source: z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict().optional(),
         credit: z.object(caption).strict().optional(),
       }).strict()).default([]),
-    }).strict().refine(w => w.byPeople
+    }).strict().refine(w => !w.publicEvent || (w.place && w.place.en !== 'Online' && w.place.zh !== '線上'
+      && /^\d{4}\.\d+\.\d+/.test(w.date)),
+      'A public event needs a physical venue and an exact date.')
+      .refine(w => w.byPeople
       ? !!w.byRole && !w.en.by && !w.zh.by
       : !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
       'Use a role with either byPeople or both translated bylines, never both formats.')

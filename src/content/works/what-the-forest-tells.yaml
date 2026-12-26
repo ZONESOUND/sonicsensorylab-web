@@ -6,6 +6,12 @@ byPeople:
 start: "2026-12-26"
 date: "2026.12.26–12.31"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
+publicEvent:
+  street: { en: "No. 99, Sec. 7, Zhongxiao E. Rd., Nangang District", zh: "南港區忠孝東路七段 99 號" }
+  city: { en: "Taipei", zh: "臺北市" }
+  country: TW
+  organizer: { en: "Sonic Sensory Lab", zh: "聲化感官實驗室", url: "https://sonicsensorylab.art/" }
+  freeAdmission: true
 image: ../../assets/works/what-the-forest-tells.jpg
 poster: false
 partOf: subterranea

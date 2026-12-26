@@ -40,6 +40,32 @@ for (const p of pages) {
   const metadata = [...html.matchAll(/<(?:img|meta|video)\b[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].map(m => m[0]).join('');
   if (visibleText.includes('*') || metadata.includes('*')) errors.push(`${p}: unresolved editorial markup`);
   if (html.includes('<article>')) {
+    // Google Events only accepts a physical venue. Archive pages must remain indexable
+    // even when they aren't listings for an event that readers can attend.
+    const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    const page = blocks.length === 1 ? JSON.parse(blocks[0][1]) : null;
+    const canonical = origin + base + '/' + p.replace(/index\.html$/, '');
+    const trail = page?.breadcrumb?.itemListElement;
+    if (page?.['@type'] !== 'WebPage' || page.url !== canonical || !page.temporalCoverage ||
+        page.inLanguage !== (p.startsWith('zh/') ? 'zh-Hant' : 'en') ||
+        trail?.length !== 2 || trail[1].item !== canonical || trail[1].name !== page.name) {
+      errors.push(p + ': incorrect work metadata or breadcrumb');
+    }
+    const event = page?.mainEntity;
+    if (event) {
+      const location = event.location;
+      const address = location?.address;
+      if (location?.['@type'] !== 'Place' || !location.name || /^(Online|線上)$/i.test(location.name) ||
+          address?.['@type'] !== 'PostalAddress' || !address.streetAddress || !address.addressLocality ||
+          !address.addressCountry || !html.includes(address.streetAddress)) {
+        errors.push(p + ': public event needs a real venue and visible postal address');
+      }
+      if (!event.startDate || !event.endDate || event.startDate > event.endDate || !event.eventStatus ||
+          !event.organizer?.name || !event.organizer?.url || event.url !== canonical ||
+          (event.isAccessibleForFree && event.offers?.price !== 0)) {
+        errors.push(p + ': inconsistent public event details');
+      }
+    }
     if (!html.includes('<dl class="details">') || !html.includes('<dd class="venue">')) {
       errors.push(`${p}: missing labelled project details`);
     }
@@ -50,7 +76,7 @@ for (const p of pages) {
       seen.add(name);
     }
     // Credits and event metadata alone do not introduce the artists.
-    if (html.includes('"@type":"ExhibitionEvent"')) {
+    if (html.split('<div class="work-tags">')[1]?.split('</div>')[0].includes('class="sq exhibition"')) {
       const prose = body.split('<div class="credits">')[0].split('<dl')[0];
       const profiles = html.match(/<section class="profiles" id="artists">([\s\S]*?)<\/section>/)?.[1];
       if (!prose.includes('<b>') && !profiles) errors.push(p + ': introduce the exhibiting artist or team');

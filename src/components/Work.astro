@@ -8,11 +8,12 @@ import WorkGallery from './WorkGallery.astro';
 import Inline from './Inline.astro';
 import WorkTitle from './WorkTitle.astro';
 import { plain } from '../editorial';
+import { workSchema } from '../work-schema';
 import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, imageCaption, tags, start, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists, speakers } = work.data;
+const { image, imageCaption, tags, publicEvent, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists, speakers } = work.data;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
 const parts = all.filter((w) => w.data.partOf?.id === work.id);
@@ -54,23 +55,10 @@ const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tag
 // Label a different venue immediately below the lead photograph.
 const side = !imageCaption && image.width / image.height < 1.2;
 const lead = { src: image, alt: plain(work.data[lang].title), widths: [640, 1000, 1600, 2000], sizes: '(max-width: 1400px) 100vw, 1280px' };
-// Search engines read this as an event. The end date comes from the displayed range, e.g. "2024.11.16–12.1".
-const range = date.match(/^\d{4}\.\d+\.\d+–(?:(\d{4})\.)?(\d+)\.(\d+)$/);
-const end = range ? [range[1] ?? start.slice(0, 4), range[2].padStart(2, '0'), range[3].padStart(2, '0')].join('-') : start;
-const [from, to] = time ? time.split('–').map((h) => `T${h}:00+08:00`) : ['', ''];
-const absWork = new URL(url(lang, `works/${work.id}/`), Astro.site).href;
-const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': tags.includes('exhibition') ? 'ExhibitionEvent' : 'Event',
-  name: plain(text.title), url: absWork, description, startDate: start + from, endDate: end + to,
-  image: new URL(image.src, Astro.site).href,
-  location: place.en === 'Online'
-    ? { '@type': 'VirtualLocation', url: absWork }
-    : { '@type': 'Place', name: place[lang], address: place[lang] },
-}).replace(/</g, '\\u003c');
+const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).replace(/</g, '\\u003c');
 ---
 <Base lang={lang} path={`works/${work.id}/`} title={plain(text.title)} description={description} image={image.src}>
-  {event && <script is:inline type="application/ld+json" set:html={event} />}
+  <script is:inline type="application/ld+json" set:html={schema} />
   <article>
     {!side && (imageCaption ? (
       <figure class="wide captioned-hero" style={`--aspect: ${image.width / image.height}`}>
@@ -102,6 +90,11 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
           {time && <><dt>{labels.time}</dt><dd>{time}</dd></>}
           {place && <><dt>{placeLabel}</dt><dd class="venue">{place[lang].split(/(\b[A-Z]+-[A-Z]+\b)/).map((part, i) =>
             i % 2 ? <span>{part}</span> : part)}</dd></>}
+          {publicEvent && <>
+            <dt>{lang === 'zh' ? '地址' : 'Address'}</dt><dd>{publicEvent.street[lang]}</dd>
+            <dt>{lang === 'zh' ? '主辦' : 'Organizer'}</dt><dd>{publicEvent.organizer[lang]}</dd>
+            {publicEvent.freeAdmission && <><dt>{lang === 'zh' ? '入場' : 'Admission'}</dt><dd>{lang === 'zh' ? '免費' : 'Free'}</dd></>}
+          </>}
         </dl>
         <div class="work-tags">
           {tags.map(tag => <a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
