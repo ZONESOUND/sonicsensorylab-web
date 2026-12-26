@@ -3,6 +3,7 @@ import { readFileSync, existsSync, globSync } from 'node:fs';
 import { join } from 'node:path';
 import sharp from 'sharp';
 const thumbnails = new Set();
+const cardPeriod = /^\d{4}(?:–\d{4}|\.(?:0[1-9]|1[0-2])(?:–(?:0[1-9]|1[0-2]))?)?$/;
 const dist = 'dist', base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 const pages = globSync('**/*.html', { cwd: dist });
 const errors = pages.length ? [] : ['no pages: build first']; let links = 0;
@@ -79,6 +80,12 @@ for (const p of pages) {
     if (!f.startsWith(base + '/')) { errors.push(`${p}: outside base ${u}`); continue; }
     f = join(dist, f.slice(base.length)); if (f.endsWith('/')) f += 'index.html';
     if (!existsSync(f)) errors.push(`${p}: broken ${u}`);
+  }
+  for (const [card] of html.matchAll(/<a class="card"[\s\S]*?<\/a>/g)) {
+    const period = card.match(/<span class="date">([^<]+)<\/span>/)?.[1];
+    if (!period || !cardPeriod.test(period)) {
+      errors.push(p + ': expected months or years on ' + card.match(/href="([^"]+)"/)?.[1]);
+    }
   }
   for (const [tag] of html.matchAll(/<span class="pic">\s*<img[^>]+>/g)) {
     for (const [, src] of tag.matchAll(/(?:src|srcset)="([^"]+)"/g)) {

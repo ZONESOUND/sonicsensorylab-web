@@ -44,7 +44,7 @@ const works = defineCollection({
       contributors: z.array(z.object({ role, ...caption }).strict()).default([]),
       festival: z.object(caption).strict().optional(),
       programme: z.object(caption).strict().optional(),
-      period: z.string().optional(), // overall project period if date refers to its exhibition
+      period: z.string().optional(), // overall period when date refers to an exhibition or first session
       exhibition: z.object(caption).strict().optional(),
       date: z.string(), // shown on the page
       place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it

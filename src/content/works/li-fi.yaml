@@ -1,6 +1,7 @@
-tags: [workshop]
+tags: [project, workshop]
 byRole: team
 start: "2023-06-20"
+period: "2023–2024"
 date: "2023.6.20"
 place: { en: "Qingshan Elementary and Junior High School, Xizhi District, New Taipei City", zh: "新北市汐止區青山國民中小學國中部" }
 time: "09:00–12:00"
@@ -9,10 +10,11 @@ poster: false
 en:
   title: "Li-Fi: Broadcasting Sound with Light"
   by: "Zone Sound Creative"
-  summary: "Students in Xizhi explore Li-Fi (Light Fidelity) by building a receiver that turns changes in light into sound."
+  summary: "Students and teachers explore Li-Fi by building receivers that turn changes in light into sound."
   body:
-    - "This workshop introduces students to Li-Fi (Light Fidelity), a way to send information wirelessly using light. Students learn how to transmit sound by varying the brightness of a lamp."
+    - "This three-week course at Qingshan introduces students to Li-Fi (Light Fidelity), a way to send information wirelessly using light. Students learn how to transmit sound by varying the brightness of a lamp."
     - "Using a small solar panel and a speaker, students build a receiver that turns changes in brightness back into sound. They experiment with different light sources to create their own sound installations."
+    - "For the 2024 teacher workshops at Fablab Taipei and Sonic Sensory Lab, the team redesigned the kit and wrote a classroom guide."
   credits:
     - "2023 Northern Taiwan Cultural Experience Education Programme, Ministry of Culture and National Hsinchu Living Arts Center"
     - "Course design and teaching: Zone Sound Creative"
@@ -20,10 +22,11 @@ en:
 zh:
   title: "Li-Fi 實作：用光源廣播聲音的創作探索"
   by: "融聲創意"
-  summary: "在汐止青山國民中小學，學生透過 Li-Fi 認識光線如何傳送聲音，並用太陽能板和喇叭製作接收器。"
+  summary: "在校園課程與教師研習中，學員用太陽能板和喇叭製作接收器，了解光線如何傳送聲音。"
   body:
-    - "這堂工作坊帶學生了解如何用一盞燈傳送聲音。Li-Fi（Light Fidelity）是一種利用光線的明暗變化傳遞訊息的無線通訊技術。"
+    - "在青山國中小為期三週的課程中，學生學習如何用一盞燈傳送聲音。Li-Fi（Light Fidelity）是一種利用光線的明暗變化傳遞訊息的無線通訊技術。"
     - "學生會用小型太陽能板和喇叭組裝接收器，把光線的變化轉成聲音。接著，他們會比較不同光源產生的聲音，設計自己的聲音裝置。"
+    - "2024 年，團隊重新設計教具包、編寫教學手冊，並在台北自造實驗室與聲化感官實驗室舉辦教師研習。"
   credits:
     - "所屬計畫：文化部、國立新竹生活美學館「112 年北區文化體驗教育計畫」研發類"
     - "教案研發與授課：融聲創意"

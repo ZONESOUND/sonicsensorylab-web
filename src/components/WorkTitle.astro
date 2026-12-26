@@ -1,0 +1,10 @@
+---
+import Inline from './Inline.astro';
+interface Props { title: string; by?: string }
+const { title, by } = Astro.props;
+// Keep credited names together without changing the plain title in search results.
+const display = (by?.split(', ') ?? []).reduce((line, name) =>
+  line.replaceAll(name, name.replaceAll(' ', '\u00a0')), title);
+const parts = display.split(/(\n)|(?<=[：｜])(?![A-Za-z])/).filter(Boolean);
+---
+{parts.map(part => part === '\n' ? ' ' : <span class="title-part"><Inline text={part} /></span>)}

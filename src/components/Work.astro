@@ -6,6 +6,7 @@ import { filterOf } from '../tags';
 import Card from './Card.astro';
 import WorkGallery from './WorkGallery.astro';
 import Inline from './Inline.astro';
+import WorkTitle from './WorkTitle.astro';
 import { plain } from '../editorial';
 import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
@@ -45,7 +46,8 @@ const bylines = [
   ...work.data.contributors.map(c => ({ role: c.role, names: c[lang], alphabetical: false })),
 ];
 const orderLabel = lang === 'zh' ? '依英文姓氏字母排序' : 'Alphabetical by surname';
-const dateLabel = period ? (lang === 'zh' ? '展期' : 'Exhibition')
+const dateLabel = period && tags.includes('exhibition') ? (lang === 'zh' ? '展期' : 'Exhibition')
+  : period && tags.includes('workshop') ? (lang === 'zh' ? '首堂課' : 'First session')
   : date.includes('–') ? labels.dates : labels.date;
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
   ? labels.location : labels.venue;
@@ -78,7 +80,7 @@ const event = place && /^\d{4}\.\d+\.\d+/.test(date) && JSON.stringify({
     ) : <Image class="hero" {...lead} loading="eager" />)}
     <div class:list={['cols', { side }]}>
       {side && <Image class="hero" src={image} alt={plain(text.title)} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
-      <h1>{text.title.split(/\n|(?<=[：｜])(?![A-Za-z])/).map((part) => <span><Inline text={part} /></span>)}</h1>
+      <h1><WorkTitle title={text.title} by={text.by} /></h1>
       <div class="meta">
         <dl class="details">
           {bylines.map(({ role, names, alphabetical }) => <>

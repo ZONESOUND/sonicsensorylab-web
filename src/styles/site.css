@@ -95,7 +95,8 @@ html { overflow-x: clip; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 h2 { margin: 88px 0 28px; font-size: 24px; }
 
-.wall { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px var(--gap); }
+.wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px var(--gap); }
+.card { display: grid; grid-template-rows: auto 1fr; container-type: inline-size; }
 .pic { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #d6d6d6; }
 .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .over { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 22px; background: rgb(0 0 0 / 0.78); color: #fff; font-size: 14px; line-height: 1.65; opacity: 0; transition: opacity 0.25s; }
@@ -112,7 +113,6 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .squares { position: absolute; z-index: 1; top: 0; left: 0; display: flex; }
 .squares .sq { width: 18px; height: 18px; margin: 0; }
 .card[hidden] { display: none; }
-.tags { display: block; margin-top: 2px; font-size: 14px; color: var(--soft); }
 .link { text-decoration: underline; text-underline-offset: 4px; }
 .credits { margin-top: 2.4em; font-size: 14px; line-height: 1.7; color: var(--soft); }
 .sessions, .reading { margin: 1.7em 0; font-size: 0.93em; line-height: 1.6; }
@@ -195,8 +195,22 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .gallery .still-sequence img { min-width: 0; width: auto; }
 .gallery figcaption, .wide figcaption { margin-top: 10px; font-size: 14px; line-height: 1.6; color: var(--soft); }
 .publication:hover .link, .body .link:hover { text-decoration-thickness: 2px; }
-.cap { display: flex; justify-content: space-between; gap: 18px; margin-top: 12px; line-height: 1.4; }
-.date { flex: none; padding-top: 2px; font-size: 14px; color: var(--soft); }
+/* Titles use the entire measure. The metadata lines up across each row of cards. */
+.cap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: 1fr auto;
+  align-items: baseline;
+  gap: 5px 10px;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+.card-title { grid-column: 1 / -1; }
+.title-part { display: inline-block; max-width: 100%; text-wrap: balance; hyphens: none; }
+.date { font-size: 14px; color: var(--soft); }
+.cap .tags, .cap .date { color: var(--soft); font-size: clamp(12px, 4.3cqi, 14px); }
+.cap .tags { text-wrap: balance; }
+.cap .date { width: max-content; justify-self: end; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 .hero { display: block; width: 100%; height: auto; max-height: 78vh; margin-top: 12px; object-fit: contain; object-position: center; }
 .captioned-hero { max-width: calc(78vh * var(--aspect)); margin: 0 auto; }
@@ -205,7 +219,6 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .cols.side { grid-template-columns: 6fr 7fr; grid-template-rows: auto auto 1fr; margin-top: 12px; }
 .side .hero { grid-row: 1 / span 3; max-height: none; margin: 0; }
 .side h1 { grid-column: auto; }
-.cols h1 span { display: inline-block; text-wrap: balance; } /* a title breaks after its colon first */
 .meta { margin: 0; font-size: 15px; line-height: 1.8; color: var(--soft); }
 .body { max-width: min(42em, 68ch); overflow-wrap: anywhere; font-size: 17px; line-height: 1.75; }
 article:lang(zh-Hant) .body { max-width: 38em; line-height: 1.95; }
@@ -216,7 +229,7 @@ figcaption { text-wrap: balance; }
 .next a:last-child { text-align: right; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; margin-top: 120px; padding-bottom: 56px; font-size: 14px; color: #333; }
 
-@media (max-width: 1000px) { .wall { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1000px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px), (max-height: 520px) and (pointer: coarse) {
   .wrap { padding-inline: 20px; }
   .site-header { flex-wrap: wrap; gap: 14px; padding-block: 22px 18px; }
@@ -260,10 +273,6 @@ figcaption { text-wrap: balance; }
     .home:lang(en) .filter { display: grid; grid-template-columns: auto auto auto; font-size: 14px; }
     .home:lang(zh-Hant) .filter { font-size: 13px; }
   }
-  .home .cap { flex-wrap: wrap; row-gap: 2px; }
-  .home .cap > span:first-child { text-wrap: pretty; }
-  .home .date { font-variant-numeric: tabular-nums; }
-  .home .tags { font-size: 13px; }
   .wall { grid-template-columns: 1fr; gap: 32px; }
   .gallery .photo-row, .clips { display: block; max-width: none; margin: 0; }
   .gallery figure, .clips figure { margin: 0 auto 28px; }

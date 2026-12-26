@@ -1,6 +1,6 @@
 ---
-import Inline from './Inline.astro';
-import { plain } from '../editorial';
+import WorkTitle from './WorkTitle.astro';
+import { cardPeriod, plain } from '../editorial';
 import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { filterOf } from '../tags';
@@ -9,6 +9,8 @@ interface Props { work: CollectionEntry<'works'>; lang: Lang; eager?: boolean }
 const { work, lang, eager = false } = Astro.props;
 const { image, cardImage, cardCrop, cardPosition, poster, date, tags } = work.data;
 const text = work.data[lang];
+const title = work.data.cardTitle?.[lang] ?? text.title;
+const period = cardPeriod(work.data.period ?? date);
 const source = cardImage ?? image;
 // Export real 4:3 thumbnails without enlarging small originals.
 const width = 4 * Math.floor(Math.min(1000, source.width, source.height * 4 / 3) / 4);
@@ -24,6 +26,9 @@ const sizes = '(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 420px';
     <span class="squares" aria-hidden="true">{[...new Set(tags.map(filterOf))].map((f) => <i class={`sq ${f}`}></i>)}</span>
     <span class="over" aria-hidden="true"><span>{plain(text.summary ?? text.body[0])}</span></span>
   </span>
-  <span class="cap"><span><Inline text={work.data.cardTitle?.[lang] ?? text.title} /></span><span class="date">{work.data.period ?? date}</span></span>
-  <span class="tags">{tags.map((tag) => ui[lang].tags[tag]).join(lang === 'zh' ? '、' : ', ')}</span>
+  <span class="cap">
+    <span class="card-title"><WorkTitle title={title} by={text.by} /></span>
+    <span class="tags">{tags.map((tag) => ui[lang].tags[tag]).join(lang === 'zh' ? '、' : ', ')}</span>
+    <span class="date">{period}</span>
+  </span>
 </a>
