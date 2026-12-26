@@ -47,13 +47,84 @@ const publications = [
   </div>
   <section class="publications" aria-labelledby="publications">
     <h2 id="publications">{t.publication}</h2>
-    {publications.map(({ cover, title, year, file, en, zh }) => (
-      <a class="publication" href={url('en', file)} type="application/pdf">
-        <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 760px) 100px, 160px" />
-        <span>{title}</span>
-        <span class="pub-desc"><Inline prose text={lang === 'zh' ? zh : en} /></span>
-        <span class="date">{year} · <span class="link">PDF <span aria-hidden="true">↗</span></span></span>
-      </a>
+    {publications.map(({ cover, title, year, file, en, zh }, i) => (
+      <div class="book">
+        <div class="book-face">
+          <a class="publication" href={url('en', file)} type="application/pdf" aria-describedby={`book-note-${i}`}>
+            <Image src={cover} alt="" widths={[260, 520, 780]} sizes="(max-width: 560px) 46vw, 260px" />
+            <span class="book-title">{title}</span>
+            <span class="date">{year} · <span class="link">PDF <span aria-hidden="true">↗</span></span></span>
+          </a>
+          <button type="button" class="book-info" hidden aria-expanded="false" aria-controls={`book-note-${i}`}
+            aria-label={lang === 'zh' ? `${title} 簡介` : `Info about ${title}`}>
+            {lang === 'zh' ? '簡介' : 'Info'} <span aria-hidden="true"></span>
+          </button>
+        </div>
+        <p id={`book-note-${i}`} class="pub-desc"><Inline prose text={lang === 'zh' ? zh : en} /></p>
+      </div>
     ))}
   </section>
 </Base>
+
+<script>
+  const shelf = document.querySelector<HTMLElement>('.publications')!;
+  const books = shelf.querySelectorAll<HTMLElement>('.book');
+  const compact = matchMedia('(max-width: 950px)');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let timer: number | undefined;
+  let active: HTMLElement | undefined;
+
+  function closeNote() {
+    clearTimeout(timer);
+    if (!active) return;
+    delete active.dataset.note;
+    active.querySelector('button')!.setAttribute('aria-expanded', 'false');
+    active = undefined;
+  }
+
+  function showNote(book: HTMLElement, state: 'preview' | 'open') {
+    closeNote();
+    active = book;
+    book.dataset.note = state;
+    book.querySelector('button')!.setAttribute('aria-expanded', String(state === 'open'));
+  }
+
+  for (const book of books) {
+    const link = book.querySelector('a')!;
+    const button = book.querySelector('button')!;
+    const note = book.querySelector<HTMLElement>('.pub-desc')!;
+    button.hidden = false;
+
+    // Only a click pins a note. Hovering another cover must not dismiss it.
+    link.addEventListener('pointerenter', e => {
+      if (e.pointerType !== 'mouse' || compact.matches || active?.dataset.note === 'open') return;
+      clearTimeout(timer);
+      timer = window.setTimeout(() => showNote(book, 'preview'), 160);
+    });
+    link.addEventListener('pointerleave', () => clearTimeout(timer));
+    book.addEventListener('pointerleave', () => {
+      if (book.dataset.note === 'preview' && !link.matches(':focus-visible')) closeNote();
+    });
+    link.addEventListener('focus', () => {
+      if (link.matches(':focus-visible') && !compact.matches && active?.dataset.note !== 'open')
+        showNote(book, 'preview');
+    });
+    book.addEventListener('focusout', e => {
+      if (book.dataset.note === 'preview' && !book.contains(e.relatedTarget as Node)) closeNote();
+    });
+    button.addEventListener('click', () => {
+      if (book.dataset.note === 'open') return closeNote();
+      showNote(book, 'open');
+      // Reveal the description without scrolling the controls out of reach.
+      const delta = Math.min(note.getBoundingClientRect().bottom + 16 - innerHeight,
+        button.getBoundingClientRect().top - 16);
+      if (compact.matches && delta > 0)
+        window.scrollBy({top: delta, behavior: reduceMotion.matches ? 'instant' : 'smooth'});
+    });
+  }
+  shelf.classList.add('interactive');
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNote(); });
+  document.addEventListener('click', e => { if (active && !active.contains(e.target as Node)) closeNote(); });
+  compact.addEventListener('change', closeNote);
+  window.addEventListener('pagehide', closeNote);
+</script>
