@@ -32,7 +32,9 @@ export function workSchema(work: CollectionEntry<'works'>, lang: Lang, site: URL
   // talks, school visits and multi-site projects still have their own WebPage metadata.
   const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Taipei' }).format(new Date());
   const event = listing && physical && endDate.slice(0, 10) >= today ? {
-    '@type': data.tags.includes('exhibition') ? 'ExhibitionEvent' : 'Event',
+    // Google's Rich Results Test recognizes Event as the primary type.
+    '@type': 'Event',
+    additionalType: data.tags.includes('exhibition') ? 'https://schema.org/ExhibitionEvent' : undefined,
     '@id': page + '#event', ...common, startDate, endDate,
     eventStatus: 'https://schema.org/EventScheduled',
     location: {

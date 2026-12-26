@@ -60,7 +60,8 @@ for (const p of pages) {
           !address.addressCountry || !html.includes(address.streetAddress)) {
         errors.push(p + ': public event needs a real venue and visible postal address');
       }
-      if (!event.startDate || !event.endDate || event.startDate > event.endDate || !event.eventStatus ||
+      if (event['@type'] !== 'Event' || !event.name || !event.startDate || !event.endDate ||
+          event.startDate > event.endDate || !event.eventStatus ||
           !event.organizer?.name || !event.organizer?.url || event.url !== canonical ||
           (event.isAccessibleForFree && event.offers?.price !== 0)) {
         errors.push(p + ': inconsistent public event details');
