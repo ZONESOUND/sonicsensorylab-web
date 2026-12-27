@@ -35,6 +35,7 @@ const works = defineCollection({
   schema: ({ image }) => {
     const photo = z.object({
       image: image(), ...caption, subject: subject.optional(),
+      alt: z.object(caption).strict().optional(),
       wide: z.boolean().optional(),
       print: print.optional(),
       sequence: z.array(image()).min(1).optional(), // extra stills sharing one caption

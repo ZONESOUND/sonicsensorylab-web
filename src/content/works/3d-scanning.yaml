@@ -9,12 +9,15 @@ contributors:
     zh: "陳盈棻"
     en: "Ying-Fen Chen"
     note:
-      zh: "北科大建築系，劉人傑的碩士論文指導老師"
-      en: "Liu Ren-Jie’s thesis advisor in the Department of Architecture at Taipei Tech"
+      zh: "助理教授"
+      en: "Assistant Professor"
 start: "2024-06-15"
 date: "2024.6.15"
 place: { en: "Design Building, National Taipei University of Technology, Taipei", zh: "臺北市大安區，國立臺北科技大學設計館" }
 image: ../../assets/works/3d-scanning.jpg
+imageAlt:
+  zh: "北科大「3D 掃描檔案編輯與應用」工作坊海報"
+  en: "Poster for the 3D scanning workshop at Taipei Tech"
 imageSubject: poster
 poster: true
 en:
@@ -39,10 +42,13 @@ gallery:
     print: { light: daylight, roll: -0.5, lean: 0.6 }
     en: "Editing a model in Blender at Taipei Tech."
     zh: "學員在北科大設計館用 Blender 編輯模型。"
-  - image: ../../assets/works/3d-scanning-models.webp
+  - image: ../../assets/works/3d-scanning-clock-radio.webp
     subject: material
-    en: "Scans from Po-Hao Chi and Fifi Hu’s workshop slides, including a scooter and a wall lined with potted plants."
-    zh: "紀柏豪與胡貽斐在課堂上展示的掃描範例，包括滑板車和擺著盆栽的牆面。"
+    alt:
+      zh: "收音機鬧鐘的 3D 模型，左側顯示表面材質，右側顯示三角網格。"
+      en: "A clock radio model with its surface texture on the left and a wireframe on the right."
+    en: "Sample 3D scan."
+    zh: "3D 掃描範例。"
 speakers:
   - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
     bio:

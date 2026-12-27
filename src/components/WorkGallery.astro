@@ -30,18 +30,18 @@ addRows(group);
     {row.map(g => <figure data-subject={g.subject} style={`--share: ${ratio(g)}`}>
       {g.sequence ? (
         <div class="still-sequence">
-          {[g.image, ...g.sequence].map(still => (
-            <Image src={still} alt="" quality={93} style={`flex: ${still.width / still.height} 1 0px`} />
+          {[g.image, ...g.sequence].map((still, i) => (
+            <Image src={still} alt={i === 0 ? g.alt?.[lang] ?? '' : ''} quality={93} style={`flex: ${still.width / still.height} 1 0px`} />
           ))}
         </div>
       ) : g.frame ? (
         <div class="photo-frame">
-          <Image src={g.image} alt="" widths={[...[640, 1000, 1600].filter(w => w < g.image.width), Math.min(2200, g.image.width)]}
+          <Image src={g.image} alt={g.alt?.[lang] ?? ''} widths={[...[640, 1000, 1600].filter(w => w < g.image.width), Math.min(2200, g.image.width)]}
             sizes={g.wide ? '(max-width: 1400px) 165vw, 2100px' : '(max-width: 700px) 100vw, 600px'}
             style={`width: ${10000 / g.frame.width}%; transform: translate(-${g.frame.x}%, -${g.frame.y}%)`} />
         </div>
       ) : <PhotoPrint settings={g.print} aspect={ratio(g)}>
-        <Image src={g.image} alt=""
+        <Image src={g.image} alt={g.alt?.[lang] ?? ''}
           widths={g.wide ? [640, 1000, 1400, g.image.width] : [640, 1000, 1600]}
           quality={g.wide ? 91 : g.print ? 86 : undefined}
           sizes={g.wide ? '(max-width: 1400px) 100vw, 1280px' : '(max-width: 700px) 100vw, 65vw'} />
