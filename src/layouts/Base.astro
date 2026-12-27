@@ -12,8 +12,7 @@ const { lang, path = '', title, description, image, current, home = false } = As
 const t = ui[lang];
 const other: Lang = lang === 'en' ? 'zh' : 'en';
 const abs = (p: string) => new URL(p, Astro.site).href;
-const full = title ? `${title.replace(/\s+/g, ' ')} | ${t.name}` :
-  lang === 'zh' ? '聲化感官實驗室｜臺北聲音藝術展覽與工作坊' : 'Sonic Sensory Lab | Sound Art Exhibitions and Workshops in Taipei';
+const full = title ? `${title.replace(/\s+/g, ' ')} | ${t.name}` : t.homeTitle;
 const root = abs(url('en'));
 const org = root + '#lab';
 const identity = home && {
@@ -21,7 +20,7 @@ const identity = home && {
   '@graph': [
     { '@type': 'WebSite', '@id': root + '#website', url: root, name: ui.en.name, alternateName: ui.zh.name,
       inLanguage: ['en', 'zh-Hant'], publisher: { '@id': org } },
-    { '@type': 'Organization', '@id': org, name: ui.en.name, alternateName: ui.zh.name, url: root,
+    { '@type': 'Organization', '@id': org, name: ui.en.name, alternateName: ui.zh.name, url: root, description,
       sameAs: [contact.instagram], email: contact.email, foundingDate: '2023',
       parentOrganization: { '@type': 'Organization', name: ui.en.company, url: contact.site } },
   ],
