@@ -62,7 +62,10 @@ const works = defineCollection({
       entries: z.array(record).min(1),
     }).strict();
     return z.object({
-      tags: z.array(z.enum(tags)).min(1),
+      tags: z.array(z.enum(tags)).min(1)
+        .refine(items => new Set(items).size === items.length, 'Use each category once.')
+        .refine(items => items.some(tag => tag !== 'exchange'), 'Include the format of an international exchange.')
+        .refine(items => !items.includes('residency') || items.includes('project'), 'Include the project category for a residency programme.'),
       start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
       byRole: role.optional(),
       // Keep translations paired. The credit supplies its own key for compound surnames and aliases.

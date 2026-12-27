@@ -9,6 +9,7 @@ h1, h2 { font-weight: 400; }
 
 .site-header { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 32px; }
 .brand { font-size: 22px; }
+.site-header .brand, .site-header nav > a:not(.lang) { position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 36px; }
 .site-header nav { display: flex; align-items: center; gap: 40px; font-size: 15px; }
 .site-header nav a:not(.lang):hover, [aria-current], .site-footer a:hover, .meta a:hover, .next a:hover { text-decoration: underline; text-underline-offset: 6px; }
 .lang { border: 1px solid var(--ink); border-radius: 99px; padding: 5px 16px; }
@@ -103,11 +104,15 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .over > span { text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; }
 @media (hover: hover) { .card:hover .over, .card:focus-visible .over { opacity: 1; } }
 .filter { display: flex; flex-wrap: wrap; gap: 12px 30px; margin-bottom: 34px; font-size: 15px; }
+.filter a { white-space: nowrap; }
+.residency-scope { display: flex; gap: 12px; align-items: baseline; margin: -18px 0 26px; font-size: 14px; }
+.residency-scope[hidden] { display: none; }
+.residency-scope a { text-underline-offset: 4px; text-decoration: underline; }
 .filter a:hover { text-decoration: underline; text-underline-offset: 6px; }
 /* One colour per filter. The filter row is the legend; the words stay, so colour is never the only cue. */
 .sq { display: inline-block; width: 11px; height: 11px; margin-right: 8px; }
 .sq.project { background: #e4532b; }
-.sq.residency { background: #2b62d9; }
+.sq.exchange { background: #2b62d9; }
 .sq.exhibition { background: #8c8c8c; }
 .sq.event { background: #12906f; }
 .squares { position: absolute; z-index: 1; top: 0; left: 0; display: flex; }
@@ -169,7 +174,7 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .venue span, .body > p:lang(zh-Hant) b { white-space: nowrap; }
 .details .venue { text-wrap: balance; }
 .work-tags { display: flex; flex-wrap: wrap; gap: 0 1.1em; margin-top: .8em; font-size: 14px; }
-.work-tags a { white-space: nowrap; }
+.work-tags a { display: inline-flex; align-items: center; min-height: 32px; white-space: nowrap; }
 .work-tags + .link { display: inline-block; margin-top: .35em; font-size: 14px; }
 @container (max-width: 268px) {
   .details { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
@@ -246,6 +251,8 @@ figcaption { text-wrap: balance; }
   .wrap { padding-inline: 20px; }
   .site-header { flex-wrap: wrap; gap: 14px; padding-block: 22px 18px; }
   .site-header nav { gap: 22px; width: 100%; }
+  .site-header nav > a:not(.lang), .work-tags a { min-height: 44px; }
+  body:not(.home) .site-header nav > a:not(.lang) { padding-inline: 6px; margin-inline: -6px; }
   .lang { margin-left: auto; }
   h1 { margin-top: 20px; }
   .intro { margin-bottom: 24px; }
@@ -281,8 +288,14 @@ figcaption { text-wrap: balance; }
   .home:lang(zh-Hant) .filter { justify-content: space-between; column-gap: 4px; }
   .home:lang(en) .filter { justify-content: space-between; gap: 0 6px; font-size: clamp(12px, 3.28vw, 14px); }
   .home:lang(en) .filter .sq { width: 8px; height: 8px; margin-right: 4px; }
+  .home .residency-scope { margin: -10px 0 18px; }
+  .home .residency-scope a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (min-width: 375px) and (max-width: 540px) {
+    .home:lang(en) .filter .long-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  }
   @media (max-width: 374px) {
     .home:lang(en) .filter { display: grid; grid-template-columns: auto auto auto; font-size: 14px; }
+    .home:lang(en) .filter a[data-tag="exchange"] { grid-column: span 2; }
     .home:lang(zh-Hant) .filter { font-size: 13px; }
   }
   .wall { grid-template-columns: 1fr; gap: 32px; }

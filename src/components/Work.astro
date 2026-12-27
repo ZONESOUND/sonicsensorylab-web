@@ -2,7 +2,7 @@
 import { Image, getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { filterOf } from '../tags';
+import { displayTags, filterOf } from '../tags';
 import Card from './Card.astro';
 import WorkGallery from './WorkGallery.astro';
 import PhotoPrint from './PhotoPrint.astro';
@@ -133,7 +133,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
           <a class="link" href="#events">{lang === 'zh' ? '展場與相關活動' : 'Exhibitions and events'} ↓</a>
         </nav>}
         <div class="work-tags">
-          {tags.map(tag => <a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
+          {displayTags(tags).map(tag => <a href={`${url(lang)}#${tag === 'residency' ? tag : filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
         </div>
         {instagram && <a class="link" href={`https://www.instagram.com/p/${instagram}/`}>{t.post}</a>}
       </div>
@@ -225,8 +225,8 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       <div class="wall">{parts.map(w => <Card work={w} lang={lang} />)}</div>
     </section>}
   </article>
-  <nav class="next">
-    <a href={url(lang)}>← {t.work}</a>
+  <nav class="next" aria-label={lang === 'zh' ? '作品導覽' : 'Work navigation'}>
+    <a href={url(lang) + '#all'}>← {t.work}</a>
     <a href={url(lang, `works/${next.id}/`)}><Inline text={next.data[lang].title} /> →</a>
   </nav>
 </Base>

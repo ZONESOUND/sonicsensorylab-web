@@ -1,8 +1,10 @@
-// What a work is (exhibition, workshop, talk), plus the larger frame it belongs to (project, residency).
-// A work can have several. Its page and card name them exactly.
-export const tags = ['project', 'residency', 'exhibition', 'workshop', 'talk'] as const;
+// An exchange is a relationship, not a medium. Only actual residency programmes
+// carry the residency tag. Their exhibitions and talks keep their own formats.
+export const tags = ['project', 'residency', 'exhibition', 'workshop', 'talk', 'exchange'] as const;
 export type Tag = (typeof tags)[number];
-
-// Filters on the home page, in this order. Workshops, talks and any later kind of gathering share "event".
-export const filters = ['project', 'residency', 'exhibition', 'event'] as const;
-export const filterOf = (tag: Tag): (typeof filters)[number] => (tag === 'workshop' || tag === 'talk' ? 'event' : tag);
+export const filters = ['project', 'exhibition', 'event', 'exchange'] as const;
+export const filterOf = (tag: Tag): (typeof filters)[number] =>
+  tag === 'workshop' || tag === 'talk' ? 'event' : tag === 'residency' ? 'project' : tag;
+// Keep both filters available while displaying the more specific label once.
+export const displayTags = (items: Tag[]) =>
+  items.filter(tag => tag !== 'project' || !items.includes('residency'));

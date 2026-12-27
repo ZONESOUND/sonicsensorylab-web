@@ -13,25 +13,52 @@ const all = await works();
     <div class="art"><h1 class="big">{t.name}</h1></div>
     <p class="intro"><Inline prose text={t.lead.replace(t.name, '**'+t.name+'**')} /></p>
   </div>
-  <nav class="filter" aria-label={t.filter}>
+  <nav class="filter" id="all" aria-label={t.filter}>
     <a href="#all" data-tag="">{t.all}</a>
-    {filters.map((f) => <a href={`#${f}`} data-tag={f}><i class={`sq ${f}`}></i>{t.filters[f]}</a>)}
+    {filters.map((f) => <a href={`#${f}`} data-tag={f}><i class={`sq ${f}`}></i>{
+      lang === 'en' && f === 'exchange' ? <span>International<span class="long-label"> exchange</span></span> : t.filters[f]
+    }</a>)}
   </nav>
+  <div class="residency-scope" hidden>
+    <span hidden>{lang === 'zh' ? '駐村計畫' : 'Residencies'}</span>
+    <a href="#residency" data-all={lang === 'zh' ? '所有計畫' : 'All projects'}>
+      {lang === 'zh' ? '只看駐村計畫' : 'Residencies only'}
+    </a>
+  </div>
   <div class="wall">{all.map((work, i) => <Card work={work} lang={lang} eager={i < 3} />)}</div>
 </Base>
 <script>
-  // Categories live in the URL (#residency), so a filtered view can be shared. Without JS everything shows.
-  const links = [...document.querySelectorAll<HTMLAnchorElement>('.filter a')];
+  // Keep the older #residency links as a narrower view of Projects.
+  const filter = document.querySelector<HTMLElement>('nav.filter')!;
+  const links = [...filter.querySelectorAll<HTMLAnchorElement>('a')];
   const cards = [...document.querySelectorAll<HTMLElement>('.card')];
-  const show = (tag: string) => {
-    if (!links.some((a) => a.dataset.tag === tag)) tag = '';
-    for (const a of links) a.dataset.tag === tag ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
-    for (const c of cards) c.hidden = tag !== '' && !c.dataset.tags!.split(' ').includes(tag);
-  };
-  const read = () => show(location.hash.slice(1));
-  for (const a of links) a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', a.hash); read(); });
+  const scope = document.querySelector<HTMLElement>('.residency-scope')!;
+  const toggle = scope.querySelector('a')!;
+  const narrow = toggle.textContent!.trim();
+  const language = document.querySelector<HTMLAnchorElement>('.site-header .lang')!;
+  const valid = new Set(['all', 'residency', ...links.map(a => a.dataset.tag)]);
+  function read() {
+    const key = location.hash.slice(1);
+    const tag = valid.has(key) && key !== 'all' ? key : '';
+    const residency = tag === 'residency';
+    const active = residency ? 'project' : tag;
+    for (const a of links) a.dataset.tag === active ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+    scope.hidden = active !== 'project';
+    scope.querySelector('span')!.hidden = !residency;
+    toggle.setAttribute('href', residency ? '#project' : '#residency');
+    toggle.textContent = residency ? toggle.dataset.all! : narrow;
+    for (const c of cards) {
+      c.hidden = residency ? !c.hasAttribute('data-residency') : !!tag && !c.dataset.tags!.split(' ').includes(tag);
+    }
+    language.hash = valid.has(key) ? key : '';
+  }
+  for (const a of [...links, toggle]) a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    history.replaceState(null, '', a.hash);
+    read();
+  });
   addEventListener('hashchange', read);
   read();
-  // Arriving from a category link on another page: go straight to the filtered wall.
-  if (location.hash.length > 1) document.querySelector('.filter')!.scrollIntoView();
+  if (location.hash && valid.has(location.hash.slice(1))) filter.scrollIntoView();
 </script>

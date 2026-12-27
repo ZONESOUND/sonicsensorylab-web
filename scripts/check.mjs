@@ -19,6 +19,7 @@ if (!base && (!robots.includes('Sitemap: ' + origin + '/sitemap.xml') || robots.
 }
 const titles = new Set(), descriptions = new Set();
 const root = origin + base + '/';
+const indexes = new Map(['', 'zh/'].map(home => [home, readFileSync(join(dist, home, 'index.html'), 'utf8')]));
 const production = root === 'https://sonicsensorylab.art/';
 let measurementId;
 const clean = s => decodeHTML(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
@@ -193,7 +194,7 @@ for (const p of pages) {
   if (html.includes('<header ') && !/<style id="site-layout">[\s\S]+?\.site-header[^{]*\{/.test(html)) {
     errors.push(`${p}: missing inline layout`);
   }
-  for (const [, u] of html.matchAll(/\s(?:href|src|poster)="([^"#]+)"/g)) {
+  for (const [, u] of html.matchAll(/\s(?:href|src|poster)="([^"#]+)(?:#[^"]*)?"/g)) {
     if (/^(https?:|mailto:|tel:|data:)/.test(u)) continue;
     links++;
     let f = decodeURIComponent(u);
@@ -202,9 +203,27 @@ for (const p of pages) {
     if (!existsSync(f)) errors.push(`${p}: broken ${u}`);
   }
   for (const [card] of html.matchAll(/<a class="card"[\s\S]*?<\/a>/g)) {
+    // A residency is a narrower view of Projects. Every visible category
+    // must take readers back to a list that includes this work.
+    const href = card.match(/href="([^"]+)"/)?.[1];
+    const filters = card.match(/data-tags="([^"]+)"/)?.[1].split(' ') ?? [];
+    const residency = /\sdata-residency(?:=|\s)/.test(card);
+    const home = p.startsWith('zh/') ? 'zh/' : '';
+    const index = indexes.get(home);
+    const page = href && join(dist, href.slice(base.length), 'index.html');
+    if (page && existsSync(page)) {
+      const labels = readFileSync(page, 'utf8').split('<div class="work-tags">')[1]?.split('</div>')[0] ?? '';
+      const targets = [...labels.matchAll(/href="([^"#]+)#([^"]+)"/g)];
+      const detail = new Set(targets.map(([, , tag]) => tag === 'residency' ? 'project' : tag));
+      if (targets.some(([, parent]) => origin + parent !== root + home) ||
+          !filters.length || filters.length !== detail.size || filters.some(tag => !detail.has(tag) || !index.includes('data-tag="' + tag + '"')) ||
+          residency !== targets.some(([, , tag]) => tag === 'residency')) {
+        errors.push(p + ': mismatched category links for ' + href);
+      }
+    }
     const period = card.match(/<span class="date">([^<]+)<\/span>/)?.[1];
     if (!period || !cardPeriod.test(period)) {
-      errors.push(p + ': expected months or years on ' + card.match(/href="([^"]+)"/)?.[1]);
+      errors.push(p + ': expected months or years on ' + href);
     }
   }
   for (const [tag] of html.matchAll(/<span class="pic">\s*<img[^>]+>/g)) {
