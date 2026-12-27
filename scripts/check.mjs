@@ -76,8 +76,18 @@ for (const p of pages) {
       if (seen.has(name)) errors.push(`${p}: name emphasised twice: ${name}`);
       seen.add(name);
     }
+    const tags = html.split('<div class="work-tags">')[1]?.split('</div>')[0] ?? '';
+    if (tags.includes('class="sq event"')) {
+      const profiles = html.match(/<section class="profiles" id="speakers">([\s\S]*?)<\/section>/)?.[1] ?? '';
+      const names = [...profiles.matchAll(/<dt><b>([^<]+)<\/b><\/dt><dd>(?!<\/dd>)/g)].map(m => m[1]);
+      if (!names.length || !html.includes('href="#speakers"')) errors.push(p + ': missing event profiles or link');
+      for (const [figure] of html.matchAll(/<figure\b[^>]*data-subject="speakers"[^>]*>[\s\S]*?<\/figure>/g)) {
+        const caption = figure.match(/<figcaption>([\s\S]*?)<\/figcaption>/)?.[1] ?? '';
+        if (!names.some(name => caption.includes(name))) errors.push(p + ': missing speaker in rendered caption');
+      }
+    }
     // Credits and event metadata alone do not introduce the artists.
-    if (html.split('<div class="work-tags">')[1]?.split('</div>')[0].includes('class="sq exhibition"')) {
+    if (tags.includes('class="sq exhibition"')) {
       const prose = body.split('<div class="credits">')[0].split('<dl')[0];
       const profiles = html.match(/<section class="profiles" id="artists">([\s\S]*?)<\/section>/)?.[1];
       if (!prose.includes('<b>') && !profiles) errors.push(p + ': introduce the exhibiting artist or team');

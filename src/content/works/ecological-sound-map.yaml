@@ -8,12 +8,16 @@ date: "2024.4.28"
 time: "10:00–16:00"
 place: { en: "University Cafe and the Minfu neighbourhood, Songshan District, Taipei", zh: "臺北市松山區，相信世代 University Cafe 及民福里一帶" }
 image: ../../assets/works/ecological-sound-map.jpg
+imageSubject: participants
+imageCaption:
+  zh: "胡貽斐與王啟恩帶領青年志工走訪民福里，觀察眷村周邊的動植物。"
+  en: "Fifi Hu and Qi-En Wang led volunteers on a walk to identify plants and animals in Minfu."
 poster: false
 en:
   title: "Ecological Sound Map Workshop"
   summary: "Young volunteers drew a map of plants and animals near Taipei Songshan Airport and connected their illustrations to recordings played by touch."
   body:
-    - "Young volunteers returned to the neighbourhood near Taipei Songshan Airport where they had made recordings in March. With **Fifi Hu** of Zone Sound Creative and **Qi-En Wang** of the Believe in Next Generation Association, they identified local plants and animals, recorded sounds and sketched what they saw."
+    - "Young volunteers returned to the neighbourhood near Taipei Songshan Airport where they had made recordings in March. With **Fifi Hu** and **Qi-En Wang**, they identified local plants and animals, recorded sounds and sketched what they saw."
     - "The team combined drawings and recordings from both workshops in a sound map at University Cafe. A touch-sensitive circuit board let visitors tap a drawing to hear a recording made at that spot."
   credits:
     - "Organizer: Zone Sound Creative"
@@ -23,26 +27,39 @@ zh:
   title: "有聲生態地圖工作坊"
   summary: "青年志工走訪松山機場附近的眷村，將沿途觀察到的動植物畫成地圖。觀眾觸碰圖案，就能聽到對應的錄音。"
   body:
-    - "延續三月的社區錄音走讀，融聲創意的**胡貽斐**與台灣相信世代發展協會的**王啟恩**帶領青年志工再訪松山機場旁的眷村。志工沿途辨認動植物，以錄音和寫生記錄所見所聞。"
+    - "延續三月的社區錄音走讀，**胡貽斐**與**王啟恩**帶領青年志工再訪松山機場旁的眷村。志工沿途辨認動植物，以錄音和寫生記錄所見所聞。"
     - "團隊將兩場工作坊的插畫與錄音製成一幅有聲地圖，在相信世代 University Cafe 展出。每幅插畫都接上觸控感應板，觀眾輕觸圖案，就能聽到在當地錄下的聲音。"
   credits:
     - "主辦單位：融聲創意"
     - "協辦單位：台灣相信世代發展協會"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+speakers:
+  - name: { zh: "胡貽斐", en: "Fifi Hu" }
+    bio:
+      zh: "融聲創意團隊成員，曾在教育部的數位機會中心擔任講師。這次她和志工將兩場走讀的錄音和插畫製成一幅有聲地圖。"
+      en: "Hu works with Zone Sound Creative and has taught at Taiwan’s Digital Opportunity Centers. She led both sessions in which volunteers combined field recordings and drawings on a neighbourhood map."
+  - name: { zh: "王啟恩", en: "Qi-En Wang" }
+    bio:
+      zh: "來自台灣相信世代發展協會，擔任這次走讀的生態講師。沿途帶領志工從動物的叫聲認識牠們的生活習性。"
+      en: "Wang, the ecology instructor from the Believe in Next Generation Association, used animal calls along the route to introduce volunteers to the habits of local wildlife."
 reading:
   - href: https://zonesoundcreative.com/portfolio/soundmap-workshop
     en: "Soundmap Workshops · Zone Sound Creative"
     zh: "融聲創意，〈有聲社區地圖工作坊〉"
 gallery:
   - image: ../../assets/works/ecology-walk.jpg
-    en: "Participants on a walk during the workshop."
-    zh: "工作坊參與者在戶外踏查。"
+    subject: participants
+    en: "Volunteers examine plants beneath a tree by the footpath."
+    zh: "志工沿著步道觀察樹下的植物。"
   - image: ../../assets/works/ecology-tree.jpg
+    subject: place
     en: "Ferns growing on a tree along the route."
     zh: "沿途樹幹上的蕨類。"
   - image: ../../assets/works/ecology-bird.jpg
+    subject: place
     en: "A bird beside the path."
     zh: "步道旁的鳥。"
   - image: ../../assets/works/ecological-sound-map-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    subject: poster
+    en: "Poster for the Ecological Sound Map Workshop."
+    zh: "「有聲生態地圖工作坊」海報。"

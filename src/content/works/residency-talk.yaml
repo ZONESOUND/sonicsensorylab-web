@@ -7,6 +7,7 @@ date: "2026.10.23"
 place: { en: "Online", zh: "線上" }
 time: "19:00–20:30"
 image: ../../assets/works/residency-talk.jpg
+imageSubject: poster
 poster: true
 instagram: Dethve-k0Ak
 partOf: subterranea
@@ -34,17 +35,34 @@ zh:
     - "主辦單位：臺北市政府文化局、聲化感官實驗室、融聲創意、鬧工作室"
 gallery:
   - image: ../../assets/works/residency-bog.webp
-    en: "Peatland and moss in Ķemeri National Park, Latvia."
-    zh: "拉脫維亞 Ķemeri 國家公園的泥炭沼澤與苔蘚。"
+    subject: place
+    en: "Peat bog and moss in Ķemeri National Park, Latvia, from Tuan Mu’s fieldwork."
+    zh: "段沐走訪拉脫維亞 Ķemeri 國家公園時記錄的泥炭沼澤與苔蘚。"
   - image: ../../assets/works/residency-ink.webp
+    subject: work
     en: "Tuan Mu combined three-dimensional scans with ink painting."
     zh: "段沐，《山水訣：苔點》系列，結合立體掃描與水墨。"
   - image: ../../assets/works/residency-coast.webp
-    en: "Remains of coastal fortifications near Liepāja."
-    zh: "Liepāja 海岸的碉堡遺跡。"
+    subject: place
+    en: "Remains of coastal fortifications near Liepāja, Latvia, from ChiaYi Chen’s fieldwork."
+    zh: "陳家翊在拉脫維亞 Liepāja 海岸考察的碉堡遺跡。"
   - image: ../../assets/works/residency-ar.webp
+    subject: work
     en: "ChiaYi Chen, *Fallen Landscapes*, seen through a phone using augmented reality."
     zh: "陳家翊，《枯景地景》，透過手機觀看的擴增實境作品。"
+speakers:
+  - name: { zh: "段沐", en: "Tuan Mu" }
+    bio:
+      zh: "以水墨與書法為創作基礎，近年透過動態影像和虛擬實境，研究東亞山水畫中的筆法如何呈現地景的變化。"
+      en: "Trained in ink painting and calligraphy, Mu works with moving images and virtual reality. His recent projects explore how the brushwork of East Asian landscape painting can convey changes in terrain."
+  - name: { zh: "陳家翊", en: "ChiaYi Chen" }
+    bio:
+      zh: "影像裝置藝術家，關注都市發展過程中農地與自然環境的變化。她透過錄像和擴增實境，觀察植物如何在建築的縫隙間生長。"
+      en: "Chen makes video installations and augmented reality works about the changing uses of land. She studies what happens to farmland as cities expand and how plants take root in built spaces."
+  - name: { zh: "賴慧珈", en: "Goat Lai" }
+    bio:
+      zh: "視覺設計與裝置創作者，曾任水谷藝術空間經理，負責國際交流及展演製作。她是「潛域」計畫研究員，主持這次駐村對談。"
+      en: "Lai is a visual designer and installation artist with a background in international arts exchanges and exhibition production. As a researcher on *Subterranea*, she moderated this conversation with the artists in residence."
 reading:
   - href: https://zonesoundcreative.com/blog/subterranea-residency-talk
     en: "Notes from the residency conversation · Zone Sound Creative"

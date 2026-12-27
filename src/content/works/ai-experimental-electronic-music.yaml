@@ -4,6 +4,7 @@ start: "2023-05-10"
 date: "2023.5.10"
 place: { en: "Taipei Music Center, Nangang District, Taipei", zh: "臺北市南港區，臺北流行音樂中心" }
 image: ../../assets/works/ai-experimental-electronic-music.jpg
+imageSubject: poster
 poster: true
 en:
   title: "AI Experimental Electronic Music Workshop"
@@ -25,7 +26,13 @@ zh:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/ai-experimental-class.jpg
+    subject: speakers
     print: { light: projection, roll: 0.5 }
     en: "Shang-Yun Wu’s electronic music workshop at Taipei Music Center."
     zh: "吳尚芸在臺北流行音樂中心帶領電子音樂實作。"
 related: [ai-tools-and-music-generation]
+speakers:
+  - name: { zh: "吳尚芸", en: "Shang-Yun Wu" }
+    bio:
+      zh: "聲音與媒體研究者、電子音樂家，曾在德國求學。她以合成器創作，也設計讓學生動手製作電子樂器的課程。"
+      en: "Wu is an electronic musician and sound and media researcher who studied in Germany. She composes with synthesizers and designs workshops in which students build their own electronic instruments."

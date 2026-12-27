@@ -5,6 +5,10 @@ date: "2024.7.6"
 place: { en: "Briefing Room, 1F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 1 樓簡報室" }
 time: "15:00–16:30"
 image: ../../assets/works/deep-sensing.jpg
+imageSubject: speakers
+imageCaption:
+  zh: "Rasa Smite（左）與 Raitis Smits（右）介紹兩人在拉脫維亞伊爾本電波望遠鏡的田野工作。"
+  en: "Rasa Smite (left) and Raitis Smits (right) present their fieldwork at the Irbene radio telescope in Latvia."
 poster: false
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
@@ -31,14 +35,26 @@ zh:
     - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/deep-sensing-1.jpg
-    en: "Rasa Smite and Raitis Smits at the talk."
-    zh: "Rasa Smite 與 Raitis Smits 於講座現場。"
+    subject: speakers
+    en: "Rasa Smite (left) and Raitis Smits take questions from the audience."
+    zh: "Rasa Smite（左）與 Raitis Smits 回答觀眾提問。"
   - image: ../../assets/works/deep-sensing-2.jpg
-    en: "The talk in the Technology Building, Taipei."
-    zh: "講座現場，科技大樓。"
+    subject: speakers
+    en: "Rasa Smite presents the duo’s work at the Science and Technology Building in Taipei."
+    zh: "Rasa Smite 在臺北科技大樓介紹兩人的創作。"
   - image: ../../assets/works/convergence-poster.jpg
+    subject: poster
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"
+speakers:
+  - name: { zh: "Rasa Smite", en: "Rasa Smite" }
+    bio:
+      zh: "拉脫維亞媒體藝術家、研究者，早期參與里加的網路廣播實驗。她與 Raitis Smits 合作的《大氣森林》將瑞士阿爾卑斯山松林的長期觀測資料轉為虛擬實境作品。"
+      en: "Smite is a Latvian media artist and researcher whose early work included experiments in internet radio in Riga. In *Atmospheric Forest*, she and Raitis Smits used long-term observations of a pine forest in the Swiss Alps to create a virtual reality environment."
+  - name: { zh: "Raitis Smits", en: "Raitis Smits" }
+    bio:
+      zh: "媒體藝術家、策展人，擔任里加 RIXC 新媒體文化中心藝術總監。他研究以網路為媒介的作品在軟硬體更新後如何保存與再展出。"
+      en: "Smits is an artist, curator and artistic director of RIXC in Riga. He studies how museums can preserve and exhibit internet art as the software and hardware it relies on change."
 reading:
   - href: https://zonesoundcreative.com/blog/deep-sensing
     en: "The making of *Deep Sensing* · Zone Sound Creative"

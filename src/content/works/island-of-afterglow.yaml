@@ -4,6 +4,10 @@ start: "2025-06-21"
 date: "2025.6.21–6.22"
 place: { en: "Jiugang Island, Hsinchu City, Taiwan", zh: "新竹市北區舊港島" }
 image: ../../assets/works/island-of-afterglow.jpg
+imageSubject: participants
+imageCaption:
+  zh: "紀柏豪與島港豐巢邀請舊港島居民分享河口的生活經驗。"
+  en: "Po-Hao Chi and Dao Gang Feng Chao invited residents of Jiugang Island to share their experiences of life at the river mouth."
 poster: false
 programme: { en: "*Song of the Wind*", zh: "「風之歌」" }
 en:
@@ -42,6 +46,15 @@ sessions:
   - when: "6.22 13:00–15:30"
     zh: "舊港里活動中心，島嶼模型製作、故事分享與立體掃描。"
     en: "Model making, storytelling and 3D scanning at Jiugang Village Activity Centre."
+speakers:
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家。他在新竹舊港島與汐止基隆河沿岸從事田野調查，透過錄音、走讀與居民訪談，研究人們如何適應河川水位的變化。"
+      en: "Chi is a sound artist. In his fieldwork on Jiugang Island and along the Keelung River in Xizhi, he uses recordings, walks and interviews to study how people live with changing water levels."
+  - name: { zh: "島港豐巢", en: "Dao Gang Feng Chao" }
+    bio:
+      zh: "新竹舊港島的社區營造團隊。團隊與居民從過去捕魚的路徑和聚落的淹水經驗，整理出這次走讀的路線。"
+      en: "This community group works with residents of Jiugang Island in Hsinchu. Together they drew on old fishing routes and memories of flooding to plan the walks."
 reading:
   - href: "https://hy-phen.space/journal/issue-4/island-of-afterglow/"
     en: "Po-Hao Chi, “Island of Afterglow: Attuning to Rhythms at the Edge of Water,” *Hyphen Journal*, issue 4, 2025"
@@ -51,8 +64,10 @@ reading:
     zh: "〈在舊港島練習節奏分析：從 Lefebvre 的 Rhythmanalysis 談起〉，融聲創意"
 gallery:
   - image: ../../assets/works/island-of-afterglow-map.jpg
+    subject: material
     en: "A participant’s notes on a map of Jiugang Island."
     zh: "參與者在舊港島手繪地圖上留下的走讀筆記。"
   - image: ../../assets/works/island-of-afterglow-scan.jpg
+    subject: participants
     en: "A participant scans a model of the island with a phone."
     zh: "參與者用手機掃描自己做的島嶼模型。"

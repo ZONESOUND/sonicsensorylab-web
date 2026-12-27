@@ -8,12 +8,16 @@ date: "2024.3.23"
 time: "10:00–16:00"
 place: { en: "University Cafe and the Minfu neighbourhood, Songshan District, Taipei", zh: "臺北市松山區，相信世代 University Cafe 及民福里一帶" }
 image: ../../assets/works/community-sound-map.jpg
+imageSubject: work
+imageCaption:
+  zh: "志工把沿途的街景畫進民福里的聲音地圖。"
+  en: "Volunteers’ drawings of the streets of Minfu on their sound map."
 poster: false
 en:
   title: "Community Sound Map Workshop"
   summary: "Young volunteers mapped the everyday sounds of a former military dependants’ village near Taipei Songshan Airport."
   body:
-    - "Young volunteers recorded everyday sounds in a former military dependants’ village near Taipei Songshan Airport. **Andy Chang**, secretary-general of the Believe in Next Generation Association, and **Fifi Hu** of Zone Sound Creative led the walk."
+    - "Young volunteers recorded everyday sounds in a former military dependants’ village near Taipei Songshan Airport. **Andy Chang** of the Believe in Next Generation Association and **Fifi Hu** of Zone Sound Creative led the walk."
     - "At University Cafe, a community space in a former military family home, volunteers shared their memories of the neighbourhood. They marked the locations of their recordings on a map and drew the people and places they remembered from the walk."
   credits:
     - "Organizer: Zone Sound Creative"
@@ -23,27 +27,40 @@ zh:
   title: "聲音化社區生活地圖工作坊"
   summary: "青年志工沿著松山機場附近眷村的街巷錄音、繪製聲音地圖，從日常聲響認識社區的變遷。"
   body:
-    - "台灣相信世代發展協會秘書長**張翰文**與融聲創意的**胡貽斐**帶領青年志工走訪松山機場旁的老眷村，沿著民福里的街巷錄下日常聲響。"
+    - "台灣相信世代發展協會的**張翰文**與融聲創意的**胡貽斐**帶領青年志工走訪松山機場旁的老眷村，沿著民福里的街巷錄下日常聲響。"
     - "志工在眷村老屋改建的社區空間 University Cafe 分享對這一帶的記憶。他們在地圖上標記錄音的位置，畫下沿途印象深刻的人物與街景。"
   credits:
     - "主辦單位：融聲創意"
     - "協辦單位：台灣相信世代發展協會"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+speakers:
+  - name: { zh: "張翰文", en: "Andy Chang" }
+    bio:
+      zh: "台灣相信世代發展協會秘書長。協會在眷村老屋經營 University Cafe，邀請青年志工與居民一起記錄社區的歷史。"
+      en: "Chang is secretary-general of the Believe in Next Generation Association. The association runs University Cafe in a former military family home, where young volunteers and residents document the history of the neighbourhood."
+  - name: { zh: "胡貽斐", en: "Fifi Hu" }
+    bio:
+      zh: "融聲創意團隊成員，曾在金門多個社區任教。她的工作坊結合聲音與圖像，參與者包括兒童與長者。"
+      en: "Hu works with Zone Sound Creative and has taught in several communities in Kinmen. Her workshops for children and older adults combine sound and illustration."
 reading:
   - href: https://zonesoundcreative.com/portfolio/soundmap-workshop
     en: "Soundmap Workshops · Zone Sound Creative"
     zh: "融聲創意，〈有聲社區地圖工作坊〉"
 gallery:
   - image: ../../assets/works/map-walk.jpg
-    en: "Exploring the neighbourhood on foot."
-    zh: "步行踏查社區。"
+    subject: participants
+    en: "A volunteer records street sounds in Minfu on a walk led by Andy Chang and Fifi Hu."
+    zh: "志工在張翰文與胡貽斐帶領的走讀途中，錄下民福里的街巷聲響。"
   - image: ../../assets/works/map-table.jpg
-    en: "Participants mark locations on a shared map."
-    zh: "參與者在地圖上標記位置。"
+    subject: participants
+    en: "Volunteers mark where they made each recording."
+    zh: "志工在地圖上標出各段錄音的位置。"
   - image: ../../assets/works/map-detail.jpg
+    subject: work
     en: "Detail of the map made in the workshop."
     zh: "工作坊製作的地圖局部。"
   - image: ../../assets/works/community-sound-map-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    subject: poster
+    en: "Poster for the Community Sound Map Workshop."
+    zh: "「聲音化社區生活地圖工作坊」海報。"
 related: [ecological-sound-map]

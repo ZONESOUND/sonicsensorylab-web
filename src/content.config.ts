@@ -1,12 +1,12 @@
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { tags } from './tags';
+import { filterOf, tags } from './tags';
 
 // Both languages are required: a work missing either one fails the build.
 const role = z.enum([
   'artist', 'artists', 'collective', 'instructor', 'instructors', 'speaker', 'speakers', 'scientists',
-  'facilitators', 'moderator', 'panelist', 'panelists', 'curator', 'director', 'filmIntroduction', 'partner', 'advisor', 'team',
+  'facilitators', 'moderator', 'panelist', 'panelists', 'curator', 'director', 'filmIntroduction', 'partner', 'advisor', 'team', 'teachingAssistant',
 ]);
 const text = z.object({
   title: z.string().min(1),
@@ -16,7 +16,9 @@ const text = z.object({
   credits: z.array(z.string().min(1)).default([]),
 }).strict();
 
-const caption = { en: z.string().min(1), zh: z.string().min(1) };
+const caption = { en: z.string().trim().min(1), zh: z.string().trim().min(1) };
+// The card and the actual lead image can have different subjects.
+const subject = z.enum(['speakers', 'participants', 'material', 'poster', 'work', 'place']);
 // Only for photographs. Do not apply the display treatment to artwork or facsimiles.
 const print = z.object({
   light: z.enum(['gallery', 'daylight', 'projection']),
@@ -32,7 +34,7 @@ const works = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/works' }),
   schema: ({ image }) => {
     const photo = z.object({
-      image: image(), ...caption,
+      image: image(), ...caption, subject: subject.optional(),
       wide: z.boolean().optional(),
       print: print.optional(),
       sequence: z.array(image()).min(1).optional(), // extra stills sharing one caption
@@ -73,6 +75,7 @@ const works = defineCollection({
       image: image(),
       imageAlt: z.object(caption).strict().optional(),
       imageCaption: z.object(caption).strict().optional(),
+      imageSubject: subject.optional(),
       imagePrint: print.optional(),
       cardTitle: z.object(caption).strict().optional(),
       cardImage: image().optional(), // keep the original hero on the work page
@@ -140,7 +143,46 @@ const works = defineCollection({
         const roles = w.contributors.map(c => c.role);
         if (w.byRole) roles.push(w.byRole);
         return new Set(roles).size === roles.length;
-      }, 'Group names with the same role on one line.');
+      }, 'Group names with the same role on one line.')
+      .superRefine((w, ctx) => {
+        if (!w.tags.some(tag => filterOf(tag) === 'event')) return;
+        const issue = (path: (string | number)[], message: string) =>
+          ctx.addIssue({ code: 'custom', path, message });
+        if (!w.byRole || !w.speakers.length) issue(['speakers'], 'Credit and introduce the people leading the event.');
+
+        // A group in the programme can have a different order from the bios.
+        // A thesis advisor in the credits does not imply attendance.
+        const names = w.speakers.map(s => s.name);
+        const credits = [...(w.byPeople ?? [{ zh: w.zh.by ?? '', en: w.en.by ?? '' }]),
+          ...w.contributors.filter(c => c.role !== 'advisor')];
+        for (const credit of credits) {
+          const zh = credit.zh.split('、'), en = credit.en.split(', ');
+          if (zh.length !== en.length) issue(['speakers'], 'Check the number of names in ' + credit.en);
+          for (const [i, name] of zh.entries()) {
+            if (!names.some(n => n.zh === name && n.en === en[i]))
+              issue(['speakers'], 'Missing or mismatched profile for ' + name + ' / ' + en[i]);
+          }
+        }
+        for (const lang of ['zh', 'en'] as const) {
+          if (new Set(names.map(n => n[lang])).size !== names.length)
+            issue(['speakers'], 'Duplicate profile name in ' + lang);
+        }
+
+        function checkPhoto(kind: z.infer<typeof subject> | undefined,
+          text: { zh: string; en: string } | undefined, path: (string | number)[]) {
+          if (!kind) issue(path, 'Classify this event image, including posters and fieldwork.');
+          const zh = names.filter(n => text?.zh.includes(n.zh));
+          const en = names.filter(n => text?.en.includes(n.en));
+          if (kind === 'speakers' && (!zh.length || !en.length))
+            issue(path, 'Name the verified speaker in both captions.');
+          if (zh.length !== en.length || zh.some(n => !en.includes(n)))
+            issue(path, 'The two captions credit different people.');
+        }
+        checkPhoto(w.imageSubject, w.imageCaption, ['imageSubject']);
+        w.gallery.forEach((g, i) => checkPhoto(g.subject, g, ['gallery', i]));
+        w.supplements.forEach((s, j) => s.gallery.forEach((g, i) =>
+          checkPhoto(g.subject, g, ['supplements', j, 'gallery', i])));
+      });
   },
 });
 

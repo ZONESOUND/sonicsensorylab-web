@@ -4,6 +4,7 @@ start: "2024-02-26"
 date: "2024.2.26"
 place: { en: "Online", zh: "線上" }
 image: ../../assets/works/ai-tools-and-music-generation.jpg
+imageSubject: poster
 cardImage: ../../assets/works/ai-tools-and-music-generation-card.webp
 poster: true
 en:
@@ -11,7 +12,7 @@ en:
   by: "Po-Hao Chi"
   summary: "In Po-Hao Chi’s online workshop, participants used MusicGen and other AI tools to compose ambient music for an everyday activity."
   body:
-    - "**Po-Hao Chi**, artistic director of Zone Sound Creative, led an online workshop on composing ambient music for an everyday activity. Participants described the sounds they had in mind and used artificial intelligence tools such as MusicGen to generate musical sketches."
+    - "**Po-Hao Chi** led an online workshop on composing ambient music for an everyday activity. Participants described the sounds they had in mind and used artificial intelligence tools such as MusicGen to generate musical sketches."
     - "The group compared how the tools handled rhythm, melody and harmony. Musicians and record label representatives were invited to comment on the finished pieces."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
@@ -20,11 +21,17 @@ zh:
   by: "紀柏豪"
   summary: "紀柏豪帶領學員以文字描述想像中的聲音，使用 MusicGen 等工具，為日常生活中的一個情境創作氛圍音樂。"
   body:
-    - "在這場線上工作坊中，融聲創意藝術總監**紀柏豪**帶領學員為日常生活中的一個情境創作氛圍音樂。學員以文字描述想像中的聲音，再用 MusicGen 等人工智慧工具生成音樂片段。"
+    - "在這場線上工作坊中，**紀柏豪**帶領學員為日常生活中的一個情境創作氛圍音樂。學員以文字描述想像中的聲音，再用 MusicGen 等人工智慧工具生成音樂片段。"
     - "學員比較各種工具如何處理節奏、旋律與和聲。工作坊也邀請音樂工作者與廠牌代表回應學員的作品。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/ai-tools-lesson.webp
-    en: "A slide from the online workshop on how computers represent rhythm, melody, harmony and timbre."
-    zh: "線上課程簡報，介紹電腦如何表示節奏、旋律、和聲與音色。"
+    subject: material
+    en: "A slide from Po-Hao Chi’s online workshop on how computers represent rhythm, melody, harmony and timbre."
+    zh: "紀柏豪的課程簡報，說明電腦如何表示節奏、旋律、和聲與音色。"
+speakers:
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家、融聲創意藝術總監。他為音樂片段設計組合規則，讓電腦在演出過程中即時編排聲音。"
+      en: "Chi is a sound artist and artistic director of Zone Sound Creative. In his work with generative music, he writes rules that let software arrange musical phrases during a performance."

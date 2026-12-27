@@ -7,6 +7,10 @@ start: "2024-09-07"
 date: "2024.9.7–9.15"
 place: { en: "Taiwan Contemporary Culture Lab (C-LAB), Taipei", zh: "臺北市大安區，空總臺灣當代文化實驗場 C-LAB" }
 image: ../../assets/works/place-making-music.jpg
+imageSubject: participants
+imageCaption:
+  zh: "「聲徜音樂節」期間，觀眾從空總臺灣當代文化實驗場騎著聲響單車出發。"
+  en: "Visitors set off on sonic bikes from C-LAB during the *Wandering Music Festival*."
 poster: false
 festival: { en: "*Wandering Music Festival*", zh: "「聲徜音樂節」" }
 en:
@@ -24,6 +28,7 @@ en:
     - "Sponsors: Department of Cultural Affairs, Taipei City Government; TSMC Education and Culture Foundation; Cycling Life-Style Foundation"
     - "Partners: Goethe-Institut Taipei; Berlin Senate"
     - "Technical consultant: Chen Bo-Yu"
+    - "Workshop assistants: Fifi Hu, Chen Min-Ching, Hou Sih-Yi, Lin Ting-Hui"
     - "Workshop documentary: Lin Ting-Hui"
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
@@ -55,29 +60,46 @@ clips:
       zh: "五組參與者共同編寫的樂譜。騎行地圖上的色塊標示每段聲音的播放範圍。"
 gallery:
   - image: ../../assets/works/place-making-music-3.jpg
+    subject: speakers
     en: "Kaffe Matthews introduces the Bicrophonic Research Institute at the workshop."
     zh: "Kaffe Matthews 在工作坊介紹移動聲音研究中心。"
   - image: ../../assets/works/bike-pairs.jpg
+    subject: participants
     en: "Participants working in pairs at C-LAB."
     zh: "參與者在 C-LAB 分組討論。"
   - image: ../../assets/works/bike-zones.jpg
+    subject: participants
     en: "Comparing the five groups’ sound zones on a single map."
     zh: "五組參與者一起檢視各組劃出的聲音區域。"
   - image: ../../assets/works/place-making-music-2.jpg
+    subject: material
     en: "Editing the boundaries of a sound zone in Sonic Bikes Mapper."
     zh: "在 Sonic Bikes Mapper 編輯聲音區域的邊界。"
   - image: ../../assets/works/bike-presentation.jpg
+    subject: participants
     en: "A pair presents their section of the score."
     zh: "參與者介紹兩人共同編寫的段落。"
   - image: ../../assets/works/place-making-music-1.jpg
+    subject: work
     en: "A sonic bike with speakers on the handlebars."
     zh: "車把上裝有喇叭的聲響單車。"
   - image: ../../assets/works/place-making-music-4.jpg
+    subject: work
     en: "Bikes ready at the workshop."
     zh: "工作坊現場的單車。"
   - image: ../../assets/works/bike-rides.jpg
+    subject: participants
     en: "Public rides during the *Wandering Music Festival*."
     zh: "「聲徜音樂節」公眾騎乘。"
+speakers:
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "臺灣聲音藝術家、融聲創意創辦人。從可攜式風弦琴到聲響單車，他的創作關注人在街道上移動時，行進路線與速度如何改變音樂。"
+      en: "Chi is a Taiwanese sound artist and founder of Zone Sound Creative. In projects with portable wind harps and sonic bikes, he explores how a person’s route and pace can shape a piece of music."
+  - name: { zh: "Kaffe Matthews", en: "Kaffe Matthews" }
+    bio:
+      zh: "英國作曲家、聲音藝術家。2013 年與 Dave Griffiths 共同創立移動聲音研究中心，與藝術家、工程師及程式設計師合作，為不同城市創作聲響單車作品。"
+      en: "Matthews is a British composer and sound artist. In 2013 she and Dave Griffiths founded the Bicrophonic Research Institute, where artists, engineers and programmers develop sonic bike works for particular places."
 reading:
   - href: https://sonicbikes.net/placemakingmusic2_2024/
     en: "Workshop notes and participants · Bicrophonic Research Institute"

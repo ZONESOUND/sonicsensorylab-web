@@ -1,10 +1,13 @@
 tags: [workshop]
 byRole: instructor
+contributors:
+  - { role: teachingAssistant, zh: "胡貽斐", en: "Fifi Hu" }
 start: "2023-12-23"
 date: "2023.12.23"
 place: { en: "Online", zh: "線上" }
 time: "10:00–12:00"
 image: ../../assets/works/max-for-live-rnbo.jpg
+imageSubject: poster
 poster: true
 en:
   title: "Max for Live + RNBO Workshop"
@@ -28,11 +31,22 @@ zh:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/max-live-editor.webp
-    en: "Editing a Max for Live device in Ableton Live."
-    zh: "在 Ableton Live 中編輯 Max for Live 裝置。"
+    subject: material
+    en: "Po-Hao Chi’s demonstration of how to edit a Max for Live device in Ableton Live."
+    zh: "紀柏豪示範如何在 Ableton Live 中編輯 Max for Live 裝置。"
   - image: ../../assets/works/rnbo-editor.webp
+    subject: material
     en: "Connections between sound modules in RNBO."
     zh: "RNBO 中各個聲音模組的連接方式。"
+speakers:
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家、融聲創意創辦人。他以 Max 設計數位樂器，讓演奏者用影像或感測器的訊號即時控制音色。"
+      en: "Chi is a sound artist and the founder of Zone Sound Creative. He uses Max to build digital instruments that let performers change timbre with video or sensor signals."
+  - name: { zh: "胡貽斐", en: "Fifi Hu" }
+    bio:
+      zh: "工作坊助教。畢業於國立臺北藝術大學新媒體藝術學系，曾在教育部的數位機會中心擔任講師。"
+      en: "Hu assisted with the workshop. She studied new media art at Taipei National University of the Arts and has taught at Taiwan’s Digital Opportunity Centers."
 reading:
   - href: https://zonesoundcreative.com/blog/m4l-rnbo-workshop
     en: "Max for Live and RNBO demonstrations · Zone Sound Creative"

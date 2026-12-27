@@ -7,6 +7,7 @@ date: "2024.6.23"
 place: { en: "Online", zh: "線上" }
 time: "15:00–16:00"
 image: ../../assets/works/nodal-narratives-of-the-deep-sea.jpg
+imageSubject: poster
 cardImage: ../../assets/works/nodal-card.webp
 poster: true
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
@@ -15,7 +16,7 @@ en:
   by: "Aarti Sunder"
   summary: "Aarti Sunder and Po-Hao Chi discuss the routes of undersea cables and the politics and ecology of communication between continents."
   body:
-    - "Indian artist **Aarti Sunder** uses drawing, video and writing to explore the labour and infrastructure behind digital communication. In *Nodal Narratives of the Deep Sea*, she used maps, drawings and models to trace the paths of undersea cables between continents."
+    - "In *Nodal Narratives of the Deep Sea*, Indian artist **Aarti Sunder** used maps, drawings and models to trace the paths of undersea cables between continents."
     - "In her talk, Sunder traced the history of gutta-percha, a material from Southeast Asian trees used to insulate early submarine telegraph cables. She and *Convergence* curator **Po-Hao Chi** discussed how artists can draw on fiction and scientific accounts to explore the colonial history of these networks."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
@@ -26,12 +27,21 @@ zh:
   by: "Aarti Sunder"
   summary: "藝術家 Aarti Sunder 與策展人紀柏豪從海底電纜的路徑，討論跨洲通訊、海洋生態與地緣政治的關係。"
   body:
-    - "印度藝術家 **Aarti Sunder** 透過繪畫、錄像與寫作，探討維繫數位通訊的勞動與基礎設施。她在《深海節點故事》中以地圖、插畫與模型，描繪連接各大洲的海底電纜路徑。"
+    - "印度藝術家 **Aarti Sunder** 在《深海節點故事》中，用地圖、插畫與模型描繪連接各大洲的海底電纜路徑。"
     - "早期的海底電報線以東南亞樹木所產的馬來膠作為絕緣材料。Sunder 從這段歷史談起，與「匯聚」策展人**紀柏豪**討論藝術家如何透過虛構故事與科學文獻，探究殖民時期通訊網絡的形成。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
     - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
+speakers:
+  - name: { zh: "Aarti Sunder", en: "Aarti Sunder" }
+    bio:
+      zh: "印度藝術家，以錄像、繪畫與寫作探討數位網路背後的勞動。為了製作錄像《鬼影剪輯：許多黑盒中的清晰像素》，她訪談了在網路上承接影像標記工作的接案者。"
+      en: "Sunder is an Indian artist working in video, drawing and writing. For her film *Ghost Cut: Some Clear Pixels Amongst Many Black Boxes*, she interviewed people who label images for machine learning systems."
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家、「匯聚」策展人。策劃「網絡編織」單元時，他從海底電纜、銅礦與網路勞動等議題切入，探討數位通訊仰賴的材料與人力。"
+      en: "Chi is a sound artist and the curator of *Convergence*. For the Network Weaving section, he brought together work on undersea cables, copper mining and online labour to examine the materials and people that digital communication depends on."
 reading:
   - href: https://zonesoundcreative.com/blog/nodal-narratives-of-the-deep-sea
     en: "Aarti Sunder on the history of submarine cables · Zone Sound Creative"
@@ -44,12 +54,15 @@ reading:
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
 gallery:
   - image: ../../assets/works/nodal-cables.webp
+    subject: speakers
     en: "Aarti Sunder tracing undersea cable routes in the online talk."
     zh: "Aarti Sunder 在線上講座中說明海底電纜的分布。"
     wide: true
   - image: ../../assets/works/nodal-drawings.webp
-    en: "Drawings from *Nodal Narratives of the Deep Sea*."
-    zh: "《深海節點故事》圖稿。"
+    subject: work
+    en: "Aarti Sunder’s drawings for *Nodal Narratives of the Deep Sea*."
+    zh: "Aarti Sunder 為《深海節點故事》繪製的圖稿。"
   - image: ../../assets/works/convergence-poster.jpg
+    subject: poster
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"

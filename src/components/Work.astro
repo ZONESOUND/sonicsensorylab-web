@@ -35,10 +35,20 @@ const description = plain(text.summary ?? text.body[0]);
 const related = all.filter(w => w.id !== work.id &&
   (work.data.related.some(ref => ref.id === w.id) || w.data.related.some(ref => ref.id === work.id)));
 const labels = t.details;
+function profileTitle() {
+  const zh = lang === 'zh';
+  if (!tags.includes('workshop')) return zh ? '講者簡介' : speakers.length === 1 ? 'About the speaker' : 'About the speakers';
+  if (byRole === 'artists') return zh ? '藝術家簡介' : 'About the artists';
+  if (byRole === 'facilitators') return zh ? '帶領者簡介' : 'About the facilitators';
+  if (work.data.contributors.some(c => c.role === 'moderator' || c.role === 'panelist'))
+    return zh ? '講師與座談來賓簡介' : 'Instructors and guests';
+  if (speakers.length === 1) return zh ? '講師簡介' : 'About the instructor';
+  return zh ? '教學團隊簡介' : 'About the teaching team';
+}
+const speakerTitle = profileTitle();
 const profiles = [
-  { id: 'speakers', people: speakers, label: t.roles.speakers,
-    title: lang === 'zh' ? '講者簡介' : 'About the speakers',
-    link: lang === 'zh' ? `查看 ${speakers.length} 位講者簡介` : `View ${speakers.length} speaker profiles` },
+  { id: 'speakers', people: speakers, label: lang === 'zh' ? '簡介' : 'Profiles',
+    title: speakerTitle, link: speakerTitle },
   { id: 'artists', people: artists, label: t.roles.artists,
     title: lang === 'zh' ? '參展藝術家' : 'Exhibiting artists',
     link: lang === 'zh' ? `查看 ${artists.length} 位藝術家簡介` : `View ${artists.length} artist profiles` },
@@ -67,7 +77,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
   <script is:inline type="application/ld+json" set:html={schema} />
   <article>
     {!side && (imageCaption ? (
-      <figure class="wide captioned-hero" style={`--aspect: ${image.width / image.height}`}>
+      <figure class="wide captioned-hero" data-subject={work.data.imageSubject} style={`--aspect: ${image.width / image.height}`}>
         <PhotoPrint settings={work.data.imagePrint} aspect={image.width / image.height}>
           <Image class="hero" {...lead} loading="eager" />
         </PhotoPrint>
@@ -85,7 +95,8 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
               i % 2 || !part ? part : <span>{part}</span>)}{note && <small>{note}</small>}</dd>
           </>)}
           {!guide && profiles.map(group => <>
-            <dt>{group.label}</dt><dd><a class="link" href={`#${group.id}`}>{group.link} ↓</a></dd>
+            <dt class:list={{ 'sr-only': group.id === 'speakers' }}>{group.label}</dt>
+            <dd class:list={{ 'profile-jump': group.id === 'speakers' }}><a class="link" href={`#${group.id}`}>{group.link} ↓</a></dd>
           </>)}
           {festival && <><dt>{labels.festival}</dt><dd><Inline text={festival[lang]} /></dd></>}
           {exhibition && <><dt>{labels.exhibition}</dt><dd><Inline text={exhibition[lang]} /></dd></>}
@@ -192,7 +203,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
     </p>}
     {profiles.map(group => <section class="profiles" id={group.id}>
       <h2>{group.title}</h2>
-      <dl>{group.people.map(({ name, bio }) => (
+      <dl class:list={{ 'short-profiles': group.id === 'speakers' && group.people.length % 2 === 1 }}>{group.people.map(({ name, bio }) => (
         <div><dt><b>{name[lang]}</b></dt><dd><Inline prose text={bio[lang]} /></dd></div>
       ))}</dl>
     </section>)}

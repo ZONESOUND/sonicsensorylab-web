@@ -27,7 +27,7 @@ addRows(group);
 ---
 {rows.length > 0 && <div class="gallery">{rows.map(row => (
   <div class:list={['photo-row', { panorama: row[0].wide }]} style={`--ratio: ${row.reduce((n, g) => n + ratio(g), 0)}`}>
-    {row.map(g => <figure style={`--share: ${ratio(g)}`}>
+    {row.map(g => <figure data-subject={g.subject} style={`--share: ${ratio(g)}`}>
       {g.sequence ? (
         <div class="still-sequence">
           {[g.image, ...g.sequence].map(still => (

@@ -10,35 +10,72 @@ date: "2024.6.22"
 place: { en: "Conference Room 13, 2F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 2 樓第 13 會議室" }
 time: "16:00–19:00"
 image: ../../assets/works/forkonomy.jpg
+imageSubject: speakers
+imageCaption:
+  zh: "圓桌論壇現場，左起為陳佩甄、陳牧民與李紫彤。"
+  en: "From left, Pei-Jean Chen, Mumin Chen and Tzu-Tung Lee at the roundtable in Taipei."
 poster: false
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Starting from *Forkonomy()*: Queerness, South China Sea and Peer-to-Peer Networks"
-  summary: "Who can own a millilitre of the South China Sea? Artists Tzu-Tung Lee and Winnie Soon discuss Forkonomy() with three scholars."
+  summary: "Who can own a millilitre of water from the South China Sea? Artists Tzu-Tung Lee and Winnie Soon discuss Forkonomy() with three scholars."
   body:
-    - "Who can own a millilitre of the South China Sea? In their project *Forkonomy()*, artists **Tzu-Tung Lee** and **Winnie Soon** invited participants to negotiate a contract for the ownership and exchange of seawater. At the roundtable, they discussed who gets to write those rules and how people might share control of the sea."
-    - "Literary scholar **Pei-Jean Chen** discussed how queer theory informs her research on gender in Taiwan and South Korea. Anthropologist **Yu-Ping Chen** described the role of local knowledge in marine conservation in Palau. Political scientist **Mumin Chen** shared examples of how his students designed their own projects to explore international politics."
+    - "What rights and responsibilities would come with buying a millilitre of water from the South China Sea? In 2020, artists **Tzu-Tung Lee** and **Winnie Soon** launched *Forkonomy()* by inviting marine researchers, Indigenous rights advocates and members of the open-source community to draft a contract. The group agreed to hold the seawater in common through a cooperative."
+    - "During *Convergence*, Sonic Sensory Lab invited the artists and three scholars to discuss who sets the rules for using the sea. Lee and Soon described how participants negotiated the terms of the contract and how the artists later translated it into code. Soon also gave examples of how open-source communities participate in public policymaking."
+    - "**Pei-Jean Chen** discussed how queer theory informs her reading of Taiwanese and Korean literature. **Yu-Ping Chen** drew on fieldwork in Palau to explain how local knowledge guides marine conservation. **Mumin Chen** shared examples of research projects his students had designed in his international politics classes."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
     - "Exhibition advisor: National Science and Technology Council"
     - "Public programme sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
 zh:
   title: "從《岔經濟（）》開始：酷兒、南海與對等網路"
-  summary: "誰能擁有一毫升的南海？藝術家李紫彤與孫詠怡從《岔經濟（）》出發，與三位學者討論海洋的所有權與管理。"
+  summary: "誰能擁有一毫升南海海水？藝術家李紫彤與孫詠怡從《岔經濟（）》出發，與三位學者討論海洋的所有權與管理。"
   body:
-    - "誰能擁有一毫升的南海？藝術家**李紫彤**與**孫詠怡**在《岔經濟（）》的工作坊中，邀請參與者共同擬定持有與交換海水的契約。兩人在圓桌論壇上從契約的制定過程談起，討論誰有權決定海洋的使用方式。"
-    - "文學研究者**陳佩甄**談如何運用酷兒理論研究臺灣與韓國的性別議題。人類學者**陳玉苹**以帛琉為例，說明當地居民的知識如何影響海洋保育。研究南亞政治的**陳牧民**則介紹課堂上由學生自行設計的國際政治專題。"
+    - "如果你買下一毫升來自南海的海水，會有哪些權利，又要承擔什麼責任？2020 年，藝術家**李紫彤**與**孫詠怡**發起《岔經濟（）》，邀請海洋研究者、原住民權益倡議者和開放原始碼社群成員一起擬訂合約。參與者決定以合作社的形式共同持有這些海水。"
+    - "「匯聚」展覽期間，聲化感官實驗室邀請兩位藝術家與三位學者，從這份合約談起，討論誰有權訂定海洋的使用規則。李紫彤與孫詠怡回顧參與者協商條款的過程，並介紹兩人如何將合約寫成程式碼。孫詠怡也分享了開放原始碼社群參與公共政策的案例。"
+    - "**陳佩甄**分享她如何從酷兒理論的角度閱讀臺灣與韓國文學。**陳玉苹**以在帛琉的田野調查為例，說明當地居民的海洋知識如何影響保育工作。**陳牧民**則介紹他在國際政治課堂上讓學生自行選題、規劃研究的做法。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
     - "展覽指導單位：國家科學及技術委員會"
     - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
+  - image: ../../assets/works/forkonomy-contract.jpg
+    subject: material
+    zh: "與會者閱讀《岔經濟（）》的〈南海合約〉。"
+    en: "A participant reads the “South China Sea Contract” from *Forkonomy()*."
   - image: ../../assets/works/forkonomy-panel.jpg
-    en: "Panel discussion on *Forkonomy()*."
-    zh: "《岔經濟（）》座談現場。"
+    subject: speakers
+    zh: "陳佩甄（左）在綜合討論時發言，右為陳牧民。"
+    en: "Pei-Jean Chen (left) speaks during the closing discussion, with Mumin Chen on the right."
+  - image: ../../assets/works/forkonomy-online.jpg
+    subject: speakers
+    zh: "孫詠怡（螢幕左側）與陳玉苹（右側）透過視訊參與座談。"
+    en: "Winnie Soon (left on screen) and Yu-Ping Chen (right) joined by video."
   - image: ../../assets/works/forkonomy-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    subject: poster
+    en: "The *Forkonomy()* roundtable poster for the Weekend of Network Weaving."
+    zh: "「網絡編織週」《岔經濟（）》圓桌論壇海報。"
+speakers:
+  - name: { zh: "李紫彤", en: "Tzu-Tung Lee" }
+    bio:
+      zh: "臺灣觀念藝術家、策展人。結合田野調查與參與式創作，關注原住民族與酷兒社群如何爭取土地和文化的自主權。"
+      en: "Lee is a Taiwanese conceptual artist and curator. Their fieldwork and participatory projects explore how Indigenous and queer communities challenge existing claims to land and cultural ownership."
+  - name: { zh: "孫詠怡", en: "Winnie Soon" }
+    bio:
+      zh: "出生於香港的藝術家與研究者，以程式設計探討網路上的言論審查與資訊流通。與 Geoff Cox 合著《美學程式設計》，開放讀者改寫書中的程式與文字。"
+      en: "Soon is a Hong Kong-born artist and researcher who uses code to examine online censorship and the circulation of information. With Geoff Cox, they wrote *Aesthetic Programming*, a book that readers can revise and republish."
+  - name: { zh: "陳佩甄", en: "Pei-Jean Chen" }
+    bio:
+      zh: "任教於國立政治大學台灣文學研究所，研究性別與情感的歷史。她在《愛的文化政治》中，從日本殖民統治下的臺灣與朝鮮文學探討當時的戀愛觀與婚姻觀。"
+      en: "Chen teaches at the Graduate Institute of Taiwanese Literature at National Chengchi University. Her research draws on literature from Taiwan and Korea under Japanese colonial rule to trace changing ideas about love and marriage."
+  - name: { zh: "陳玉苹", en: "Yu-Ping Chen" }
+    bio:
+      zh: "人類學者，論壇舉辦時擔任逢甲大學亞太博物館學與文化研究中心主任。長期在帛琉從事田野調查，研究土地、傳統貨幣與社會關係。"
+      en: "Chen is an anthropologist whose fieldwork in Palau examines how land and traditional forms of money shape social ties. At the time of the forum, she led a research centre for museum and cultural studies at Feng Chia University."
+  - name: { zh: "陳牧民", en: "Mumin Chen" }
+    bio:
+      zh: "國立中興大學國際政治研究所教授，研究南亞區域安全、族群衝突與臺印關係，曾任臺灣駐印度代表處副代表。"
+      en: "Chen is a professor at the Graduate Institute of International Politics at National Chung Hsing University. He studies regional security in South Asia, ethnic conflict and relations between Taiwan and India. He served as Taiwan’s deputy representative to India."
 reading:
   - href: https://zonesoundcreative.com/blog/forkonomy
     en: "Roundtable on *Forkonomy()* · Zone Sound Creative"
@@ -46,6 +83,9 @@ reading:
   - href: https://www.tzutung.com/2019-2021
     en: "*Forkonomy()* · Project documentation by Tzu-Tung Lee"
     zh: "《岔經濟（）》計畫紀錄 · 李紫彤（英文）"
+  - href: https://map.tfam.museum/content/Commoning1_article1
+    en: "Tzu-Tung Lee on the different versions of *Forkonomy()* · Taipei Fine Arts Museum (in Chinese)"
+    zh: "李紫彤，〈航行於海盜藝術之海〉，《現代美術＋》"
   - href: https://zonesoundcreative.com/blog/convergence-events
     en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
     zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動

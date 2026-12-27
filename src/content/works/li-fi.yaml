@@ -1,11 +1,20 @@
 tags: [project, workshop]
 byRole: team
+contributors:
+  - role: instructor
+    zh: "陳旻靖"
+    en: "Chen Min-Ching"
+    note: { zh: "2024 年教師研習", en: "Teacher workshops in 2024" }
 start: "2023-06-20"
 period: "2023–2024"
 date: "2023.6.20"
 place: { en: "Qingshan Elementary and Junior High School, Xizhi District, New Taipei City", zh: "新北市汐止區青山國民中小學國中部" }
 time: "09:00–12:00"
 image: ../../assets/works/li-fi.jpg
+imageSubject: material
+imageCaption:
+  zh: "學員將喇叭裝進木製外殼，組裝融聲創意設計的光訊號接收器。"
+  en: "A participant fits a speaker into the wooden case of a Li-Fi receiver designed by Zone Sound Creative."
 poster: false
 en:
   title: "Li-Fi: Broadcasting Sound with Light"
@@ -14,7 +23,7 @@ en:
   body:
     - "This three-week course at Qingshan introduces students to Li-Fi (Light Fidelity), a way to send information wirelessly using light. Students learn how to transmit sound by varying the brightness of a lamp."
     - "Using a small solar panel and a speaker, students build a receiver that turns changes in brightness back into sound. They experiment with different light sources to create their own sound installations."
-    - "For the 2024 teacher workshops at Fablab Taipei and Sonic Sensory Lab, the team redesigned the kit and wrote a classroom guide."
+    - "In 2024, Zone Sound Creative redesigned the kit and wrote a classroom guide. **Chen Min-Ching** led workshops for teachers at Fablab Taipei and Sonic Sensory Lab."
   credits:
     - "2023 Northern Taiwan Cultural Experience Education Programme, Ministry of Culture and National Hsinchu Living Arts Center"
     - "Course design and teaching: Zone Sound Creative"
@@ -26,26 +35,39 @@ zh:
   body:
     - "在青山國中小為期三週的課程中，學生學習如何用一盞燈傳送聲音。Li-Fi（Light Fidelity）是一種利用光線的明暗變化傳遞訊息的無線通訊技術。"
     - "學生會用小型太陽能板和喇叭組裝接收器，把光線的變化轉成聲音。接著，他們會比較不同光源產生的聲音，設計自己的聲音裝置。"
-    - "2024 年，團隊重新設計教具包、編寫教學手冊，並在台北自造實驗室與聲化感官實驗室舉辦教師研習。"
+    - "2024 年，融聲創意重新設計教具包、編寫教學手冊，由**陳旻靖**在台北自造實驗室與聲化感官實驗室帶領教師研習。"
   credits:
     - "所屬計畫：文化部、國立新竹生活美學館「112 年北區文化體驗教育計畫」研發類"
     - "教案研發與授課：融聲創意"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/li-fi-class.jpg
+    subject: participants
     print: { light: daylight, lean: -0.45 }
-    en: "The Li-Fi class at Qingshan in October 2023."
-    zh: "2023 年 10 月，青山國中小的 Li-Fi 課程。"
+    en: "Zone Sound Creative’s Li-Fi class at Qingshan Elementary and Junior High School in October 2023."
+    zh: "2023 年 10 月，融聲創意在青山國中小帶領 Li-Fi 課程。"
   - image: ../../assets/works/li-fi-kit.jpg
+    subject: material
     print: { light: daylight, roll: -0.8 }
     en: "The kit and assembly instructions used in class in November 2023."
     zh: "2023 年 11 月課堂使用的教具包與組裝說明。"
   - image: ../../assets/works/li-fi-solder.jpg
+    subject: participants
     en: "Soldering components during the Li-Fi workshop."
     zh: "Li-Fi 工作坊的元件焊接過程。"
   - image: ../../assets/works/li-fi-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    subject: poster
+    en: "Poster for the first Li-Fi class at Qingshan."
+    zh: "青山國中小首堂 Li-Fi 實作課海報。"
+speakers:
+  - name: { zh: "融聲創意", en: "Zone Sound Creative" }
+    bio:
+      zh: "聲音設計與藝術教育團隊。團隊開發電子樂器與聲音裝置的教具，讓學生在課堂上組裝和改造樂器。"
+      en: "Zone Sound Creative is a sound design studio that develops teaching kits for schools. Students use the kits to build and modify electronic instruments and sound installations."
+  - name: { zh: "陳旻靖", en: "Chen Min-Ching" }
+    bio:
+      zh: "融聲創意團隊成員，擔任兩場教師研習的講師，帶領教師組裝接收器，嘗試用不同光源製作聲音裝置。"
+      en: "Chen led both teacher workshops for Zone Sound Creative in 2024. Teachers built receivers and experimented with different light sources to create sound installations."
 reading:
   - href: https://zonesoundcreative.com/portfolio/lifi-project
     en: Building a light transmitter and a solar receiver · Zone Sound Creative

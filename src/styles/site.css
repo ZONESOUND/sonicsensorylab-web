@@ -129,6 +129,14 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .profiles dt { border-top: 1px solid #aaa; padding-top: .8em; }
 .profiles dd { margin: .4em 0 0; line-height: 1.75; text-wrap: pretty; }
 .profiles:lang(zh-Hant) dd { line-height: 1.9; }
+.profiles .short-profiles > div:only-child { max-width: 68ch; }
+@media (min-width: 1024px) {
+  /* Keep the final three short profiles together, after any pairs. */
+  .profiles .short-profiles { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .profiles .short-profiles > div { grid-column: span 3; }
+  .profiles .short-profiles > div:nth-last-child(-n+3) { grid-column: span 2; }
+  .profiles .short-profiles > div:only-child { grid-column: 1 / -1; }
+}
 .parts { margin-bottom: 72px; }
 .wide { margin: 0 0 56px; }
 .wide video, .film img { display: block; width: 100%; height: auto; border: 0; background: #d6d6d6; }
@@ -154,6 +162,8 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .name-order { display: inline-block; margin-inline-start: .45em; font-size: .8em; white-space: nowrap; }
 .details dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; text-wrap: pretty; }
 .details .byline { font-weight: 600; }
+.details .profile-jump { grid-column: -2 / -1; font-size: 14px; margin-bottom: .4em; }
+.profile-jump .link { display: inline-block; padding-block: .2em; text-decoration-color: #888; }
 .byline span { display: inline-block; max-width: 100%; }
 .byline small { display: block; color: var(--soft); font-size: .9em; font-weight: 400; line-height: 1.55; text-wrap: pretty; }
 .venue span, .body > p:lang(zh-Hant) b { white-space: nowrap; }

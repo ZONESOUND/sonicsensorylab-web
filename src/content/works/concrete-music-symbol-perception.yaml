@@ -4,6 +4,7 @@ start: "2023-09-08"
 date: "2023.9.8"
 place: { en: "Rongyu Campus, National University of Tainan, Tainan", zh: "臺南市東區，國立臺南大學榮譽校區" }
 image: ../../assets/works/concrete-music-symbol-perception.jpg
+imageSubject: poster
 poster: true
 en:
   title: "Concrete Music & Symbol Perception Practice"
@@ -25,6 +26,12 @@ zh:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/concrete-music-tainan.jpg
+    subject: speakers
     print: { light: daylight, roll: -0.65, lean: 0.3 }
     en: "Po-Hao Chi introduces musique concrète at the Rongyu Campus of the National University of Tainan."
     zh: "紀柏豪在國立臺南大學榮譽校區介紹具象音樂。"
+speakers:
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家，常帶著自製樂器走訪街區。在「尺度・訊號・光譜」計畫中，他與 Chucho Ocampo 用風弦琴測試街道上的氣流如何改變琴聲。"
+      en: "Chi is a sound artist who builds instruments to play on the move. For *Scale, Signal, Spectrum*, he and Chucho Ocampo took wind harps into the street to hear how air currents changed their sound."

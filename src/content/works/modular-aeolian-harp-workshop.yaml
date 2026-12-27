@@ -7,6 +7,10 @@ start: "2023-07-12"
 date: "2023.7.12–8.6"
 place: { en: "CHU Resort, Fenglin, Hualien County, and Fablab Taipei", zh: "花蓮縣鳳林鎮丘丘森旅、台北自造實驗室" }
 image: ../../assets/works/harp-hualien.jpg
+imageSubject: participants
+imageCaption:
+  zh: "在紀柏豪與 Chucho Ocampo 帶領的花蓮場工作坊裡，家長和孩子一起組裝風弦琴。"
+  en: "Families assemble wind harps at a workshop led by Po-Hao Chi and Chucho Ocampo in Hualien."
 poster: false
 partOf: scale-signal-spectrum
 en:
@@ -25,20 +29,32 @@ zh:
     - "花蓮場的親子用日常材料一起做琴。臺北場的學員則在台北自造實驗室加工零件，組裝後帶到戶外，邊走邊試風向和步伐如何影響琴聲。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+speakers:
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "臺灣聲音藝術家。他與墨西哥團隊 dériveLAB 合作，在克雷塔羅的街道與郊外測試可以一邊走路、一邊演奏的樂器。"
+      en: "Chi is a Taiwanese sound artist. In collaboration with dériveLAB in Mexico, he tested instruments that could be played while walking through the streets and countryside of Querétaro."
+  - name: { zh: "Chucho Ocampo", en: "Chucho Ocampo" }
+    bio:
+      zh: "墨西哥建築師、藝術家，BEMA 文化中心共同創辦人。他與 dériveLAB 團隊在墨西哥克雷塔羅經營藝術家駐村及工作空間。"
+      en: "Ocampo is a Mexican architect and artist who co-founded BEMA, a cultural centre in Querétaro that provides studios and residencies for artists."
 reading:
   - href: https://zonesoundcreative.com/blog/khanun
     en: "Chucho Ocampo’s *Khanun*, an installation using harps from the workshops · Zone Sound Creative"
     zh: "融聲創意，〈感知風的語言，環境共鳴的藝術探索：卡努〉"
 gallery:
   - image: ../../assets/works/harp-taipei.jpg
+    subject: material
     en: "Strings and laser-cut parts at Fablab Taipei."
     zh: "台北自造實驗室的琴弦與雷射切割零件。"
   - image: ../../assets/works/modular-aeolian-harp-workshop.jpg
-    en: "Workshop at CHU Resort in Hualien."
-    zh: "花蓮丘丘森旅工作坊現場。"
+    subject: participants
+    en: "Families set up their harps on the worktable at CHU Resort in Hualien."
+    zh: "參與者在花蓮丘丘森旅的工作桌上架起風弦琴。"
   - image: ../../assets/works/modular-aeolian-harp-workshop-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    subject: poster
+    en: "Poster for the harp workshops in Hualien and Taipei."
+    zh: "「模組風弦琴工作坊」花蓮與臺北場海報。"
 sessions:
   - when: 7.12–7.13
     en: Family workshops at CHU Resort, Hualien

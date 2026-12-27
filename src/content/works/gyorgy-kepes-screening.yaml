@@ -7,6 +7,10 @@ date: "2024.7.28"
 place: { en: "Conference Room 13, 2F, Science and Technology Building, Da’an District, Taipei", zh: "臺北市大安區，科技大樓 2 樓第 13 會議室" }
 time: "15:00–17:00"
 image: ../../assets/works/kepes.jpg
+imageSubject: speakers
+imageCaption:
+  zh: "導演 Márton Orosz 在映後透過視訊回答臺北觀眾的提問。"
+  en: "Director Márton Orosz answers questions by video after the Taipei screening."
 cardImage: ../../assets/works/kepes-card.webp
 poster: true
 exhibition: { en: "*Convergence*", zh: "「匯聚」" }
@@ -34,14 +38,26 @@ zh:
     - "公眾活動贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
   - image: ../../assets/works/kepes-1.jpg
-    en: "The conversation at the screening."
-    zh: "放映會座談。"
+    subject: speakers
+    en: "Tamás Szvet, who introduced the film, joins the discussion in Taipei."
+    zh: "映前導讀人 Tamás Szvet 在現場參與討論。"
   - image: ../../assets/works/kepes-2.jpg
-    en: "Director Márton Orosz joining online."
-    zh: "導演 Márton Orosz 以視訊參與。"
+    subject: speakers
+    en: "Márton Orosz discusses how his research on György Kepes became a documentary."
+    zh: "Márton Orosz 談他如何將凱普斯的研究資料拍成紀錄片。"
   - image: ../../assets/works/convergence-poster.jpg
+    subject: poster
     en: "Poster of the exhibition *Convergence*."
     zh: "「匯聚」國際交流展海報。"
+speakers:
+  - name: { zh: "Márton Orosz", en: "Márton Orosz" }
+    bio:
+      zh: "匈牙利藝術史學家、導演，曾任匈牙利國家美術館首位攝影與媒體藝術策展人。長期研究前衛藝術家如何將光線與攝影引入創作。"
+      en: "Orosz is a Hungarian art historian and filmmaker. As founding curator of photography and media art at the Hungarian National Gallery, he studied how avant-garde artists worked with light and photography."
+  - name: { zh: "Tamás Szvet", en: "Tamás Szvet" }
+    bio:
+      zh: "匈牙利藝術家與教育工作者，放映會舉辦時居住於新竹。他以光線與光學裝置探索人眼的視覺極限，並長期研究凱普斯的作品與教學。"
+      en: "Szvet is a Hungarian artist and educator who was living in Hsinchu when the film screened. He works with light and optical devices to explore the limits of human vision and has studied Kepes’s art and teaching."
 reading:
   - href: https://zonesoundcreative.com/blog/gyorgy-kepes
     en: "Film introduction and conversation with the director · Zone Sound Creative"

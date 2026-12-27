@@ -12,6 +12,10 @@ date: "2023.5.13"
 place: { en: "Room 306, Department of Geography, National Taiwan University, Taipei", zh: "臺北市大安區，國立臺灣大學地理系館 306 教室" }
 time: "14:00–17:00"
 image: ../../assets/works/voice-of-mobility.jpg
+imageSubject: speakers
+imageCaption:
+  zh: "紀柏豪在臺大地理系介紹資料聲音化的做法。"
+  en: "Po-Hao Chi introduces data sonification at National Taiwan University’s Department of Geography."
 cardImage: ../../assets/works/voice-of-mobility-poster.jpg
 poster: true
 en:
@@ -36,11 +40,38 @@ zh:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
   - image: ../../assets/works/mobility-talk.jpg
-    en: "Workshop at the Department of Geography, National Taiwan University."
-    zh: "臺灣大學地理系館工作坊現場。"
+    subject: speakers
+    en: "Hui-Chun Yang presents examples of artists working with data in her session “What Is Data?”"
+    zh: "楊惠鈞在「認識資料」單元介紹資料聲音化的創作案例。"
+  - image: ../../assets/works/mobility-max.jpg
+    subject: speakers
+    zh: "陳瑜璟與紀柏豪帶領學員在 Max 裡用捷運資料控制合成器。"
+    en: "Participants use metro data to control a synthesizer in the Max session led by Yuchin Chen and Po-Hao Chi."
   - image: ../../assets/works/voice-of-mobility-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    subject: poster
+    en: "Poster for the Voice of Mobility workshop."
+    zh: "「Voice of Mobility 資料聲音化工作坊」海報。"
+speakers:
+  - name: { zh: "陳瑜璟", en: "Yuchin Chen" }
+    bio:
+      zh: "以錄像、聲音與裝置創作，關注人在不同空間裡對時間的感受。這次與紀柏豪一起帶領聲音合成練習。"
+      en: "Chen works with video, sound and installation to explore how people experience time in different spaces. She taught the sound synthesis exercises with Po-Hao Chi."
+  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
+    bio:
+      zh: "聲音藝術家、融聲創意創辦人。他以程式設計樂器和聲音裝置，將資料的變化轉換成音高、節奏與音色。"
+      en: "Chi is a sound artist and founder of Zone Sound Creative. He builds digital instruments and installations that translate changes in data into pitch, rhythm and timbre."
+  - name: { zh: "楊惠鈞", en: "Hui-Chun Yang" }
+    bio:
+      zh: "創作者，主講「認識資料」。她以地圖上的即時路況為例，討論人們如何依據交通資訊改變行車路線。"
+      en: "Yang is an artist who led the session on data. She used live traffic maps to discuss how information on a screen can change the routes people take."
+  - name: { zh: "溫在弘", en: "Tzai-Hung Wen" }
+    bio:
+      zh: "國立臺灣大學地理環境資源學系教授，研究人群移動與傳染病的空間分布，以地圖和統計模型分析疾病傳播。"
+      en: "Wen is a professor of geography at National Taiwan University. He uses maps and statistical models to study how the movement of people affects the spread of infectious diseases."
+  - name: { zh: "施雅恬", en: "Ya-Tien Shih" }
+    bio:
+      zh: "獨立策展人、藝文編輯。她的策展研究關注藝術家如何記錄聲音，以及如何透過文字與影像傳達聽覺經驗。"
+      en: "Shih is an independent curator and arts editor. Her research explores how artists document sound and convey what they hear through writing and images."
 reading:
   - href: https://zonesoundcreative.com/blog/workshop-sonification
     en: Workshop notes and examples (in Chinese)
