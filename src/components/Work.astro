@@ -7,6 +7,7 @@ import Card from './Card.astro';
 import WorkGallery from './WorkGallery.astro';
 import PhotoPrint from './PhotoPrint.astro';
 import ArchiveGuide from './ArchiveGuide.astro';
+import ArchiveWall from './ArchiveWall.astro';
 import WorkLinks from './WorkLinks.astro';
 import PhotoSeries from './PhotoSeries.astro';
 import Inline from './Inline.astro';
@@ -33,7 +34,8 @@ const text = work.data[lang];
 const description = plain(text.summary);
 // Cross-links work in both directions. Formal project membership is listed separately.
 const related = all.filter(w => w.id !== work.id &&
-  (work.data.related.some(ref => ref.id === w.id) || w.data.related.some(ref => ref.id === work.id)));
+  (work.data.related.some(ref => ref.id === w.id) || w.data.related.some(ref => ref.id === work.id)
+    || w.data.archive?.venues.some(v => v.events.some(ref => ref.id === work.id))));
 const labels = t.details;
 function profileTitle() {
   const zh = lang === 'zh';
@@ -69,14 +71,15 @@ const dateLabel = (period || publicEvent?.hours || runs) && tags.includes('exhib
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
   ? labels.location : labels.venue;
 // Label a different venue immediately below the lead photograph.
-const side = !imageCaption && image.width / image.height < 1.2;
+const side = !archive && !imageCaption && image.width / image.height < 1.2;
 const lead = { src: image, alt: work.data.imageAlt?.[lang] ?? plain(text.title), widths: [640, 1000, 1600, 2000], sizes: '(max-width: 1400px) 100vw, 1280px' };
 const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).replace(/</g, '\\u003c');
 ---
 <Base lang={lang} path={`works/${work.id}/`} title={plain(text.title)} description={description} image={image.src}>
   <script is:inline type="application/ld+json" set:html={schema} />
   <article>
-    {!side && (imageCaption ? (
+    {archive && <ArchiveWall {archive} {lang} />}
+    {!archive && !side && (imageCaption ? (
       <figure class="wide captioned-hero" data-subject={work.data.imageSubject} style={`--aspect: ${image.width / image.height}`}>
         <PhotoPrint settings={work.data.imagePrint} aspect={image.width / image.height}>
           <Image class="hero" {...lead} loading="eager" />
@@ -125,8 +128,9 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
           {profiles.map(group => <a class="link" href={`#${group.id}`}>{group.title} ↓</a>)}
         </nav>}
         {archive && <nav class="guide-links" aria-label={lang === 'zh' ? '檔案導覽' : 'Archive guide'}>
-          <a class="link" href="#screens">{lang === 'zh' ? '放映選輯' : 'Screen programme'} ↓</a>
-          <a class="link" href="#documents">{lang === 'zh' ? '文獻與出版品' : 'Documents and books'} ↓</a>
+          <a class="link" href="#screens">{lang === 'zh' ? '放映選輯' : 'Films'} ↓</a>
+          <a class="link" href="#documents">{lang === 'zh' ? '海報與文獻' : 'Posters and documents'} ↓</a>
+          <a class="link" href="#events">{lang === 'zh' ? '展場與相關活動' : 'Exhibitions and events'} ↓</a>
         </nav>}
         <div class="work-tags">
           {tags.map(tag => <a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
@@ -181,8 +185,14 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
         </div>
       ))}
     </div>}
-    <WorkGallery gallery={gallery} lang={lang} />
-    {archive && <ArchiveGuide {archive} {lang}>
+    {!archive && <WorkGallery gallery={gallery} lang={lang} />}
+    {archive && <ArchiveGuide {archive} {lang} {all}>
+      <Fragment slot="views">
+        {gallery.length > 0 && <details class="supplement">
+          <summary>{lang === 'zh' ? '北流展場與導覽照片' : 'Installation and tour at Taipei Music Center'}</summary>
+          <WorkGallery gallery={gallery} lang={lang} />
+        </details>}
+      </Fragment>
       <WorkLinks {lang} {related} {reading} />
     </ArchiveGuide>}
     {work.data.photoSeries && <PhotoSeries series={work.data.photoSeries} lang={lang} />}

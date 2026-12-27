@@ -1,95 +1,114 @@
 ---
+import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
-import type { Lang } from '../i18n';
+import { url, type Lang } from '../i18n';
+import ArchiveRecord from './ArchiveRecord.astro';
 import Inline from './Inline.astro';
+import viewer from '../scripts/archive.js?raw';
 
+type Work = CollectionEntry<'works'>;
 interface Props {
-  archive: NonNullable<CollectionEntry<'works'>['data']['archive']>;
+  archive: NonNullable<Work['data']['archive']>;
   lang: Lang;
+  all: Work[];
 }
-const { archive: { screens, groups }, lang } = Astro.props;
+const { archive: { source, history, screens, groups, venues }, lang, all } = Astro.props;
 const zh = lang === 'zh';
 const total = groups.reduce((count, group) => count + group.entries.length, 0);
+function event(id: string) {
+  const w = all.find(item => item.id === id);
+  if (!w) throw new Error('Missing archive event: ' + id);
+  return { href: url(lang, 'works/' + id + '/'), title: w.data[lang].title,
+    date: w.data.date, image: w.data.cardImage ?? w.data.image };
+}
+const ui = zh
+  ? { close: '關閉', prev: '上一件', next: '下一件', all: '全部', types: '篩選文獻', viewer: '圖像與介紹' }
+  : { close: 'Close', prev: 'Previous item', next: 'Next item', all: 'All', types: 'Filter documents', viewer: 'Image and description' };
 ---
 <div class="archive-guide">
+  {history.length > 0 && <div class="archive-history" role="group" aria-label={zh ? 'CAVS 歷史照片' : 'CAVS photographs'}>
+    {history.map(entry => <ArchiveRecord {entry} {lang} {source} kind="history" />)}
+  </div>}
   <section id="screens" aria-labelledby="screens-title">
-    <h2 id="screens-title">{zh ? '放映選輯' : 'Screen programme'}</h2>
-    {screens.map((screen, index) => (
-      <div class="programme-row">
-        <h3>
-          <small>{zh ? '螢幕' : 'Screen'} {String(index + 1).padStart(2, '0')}</small>
-          <Inline text={screen.title[lang]} />
-        </h3>
-        <div class="body">
-          {screen.notes.map(note => <p><Inline prose text={note[lang]} /></p>)}
-        </div>
-      </div>
-    ))}
+    <h2 id="screens-title">{zh ? '放映選輯' : 'Films'}</h2>
+    <p class="guide-note">{zh ? '展場以三個螢幕放映五部作品。點選劇照可閱讀介紹。' : 'Five films played across three screens in the gallery. Select a still to read about the work.'}</p>
+    <div class="programmes">
+      {screens.map((screen, index) => (
+        <section class="programme" style={{'--films': screen.entries.length}}>
+          <h3><small>{zh ? '螢幕' : 'Screen'} {index + 1}</small>{screen.heading[lang]}</h3>
+          <div class="stills">
+            {screen.entries.map(entry => <ArchiveRecord {entry} {lang} {source} kind="film" />)}
+          </div>
+        </section>
+      ))}
+    </div>
   </section>
   <section id="documents" aria-labelledby="documents-title">
-    <h2 id="documents-title">{zh ? '文獻與出版品' : 'Documents and books'}
-      <small>{zh ? `選錄 ${total} 項` : `${total} selections`}</small>
-    </h2>
-    {groups.map(group => (
-      <details>
-        <summary>
-          <span>{group.heading[lang]}</span>
-          <small>{zh ? `${group.entries.length} 項` : `${group.entries.length} entries`}</small>
-          <span class="toggle" aria-hidden="true"></span>
-        </summary>
-        <dl>
-          {group.entries.map(entry => (
-            <div class="catalogue-row">
-              <dt><Inline text={entry.title[lang]} /></dt>
-              <dd><Inline prose text={entry[lang]} /></dd>
-            </div>
-          ))}
-        </dl>
-      </details>
-    ))}
+    <h2 id="documents-title">{zh ? '海報、文獻與出版品' : 'Posters and publications'}</h2>
+    <div class="record-filters" role="group" aria-label={ui.types} hidden>
+      <button type="button" data-filter="all" aria-pressed="true">{ui.all} <small>{total}</small></button>
+      {groups.map((g,i) =>
+        <button type="button" data-filter={i} aria-pressed="false">
+          {g.heading[lang]} <small>{g.entries.length}</small>
+        </button>
+      )}
+    </div>
+    <div class="sheets">
+      {groups.map((g,i) => g.entries.map(entry => <ArchiveRecord {entry} {lang} {source} group={i} />))}
+    </div>
   </section>
+  <section id="events" aria-labelledby="events-title">
+    <h2 id="events-title">{zh ? '展場與相關活動' : 'Exhibitions and events'}</h2>
+    <div class="archive-venues">
+      {venues.map(v => (
+        <section>
+          <h3>{v.heading[lang]}</h3>
+          <figure>
+            <Image src={v.image} alt={v.alt[lang]} widths={[440, 700, 1000, 1360]} sizes="(max-width: 700px) 90vw, (max-width: 1400px) 45vw, 635px" loading="lazy" />
+            <figcaption><Inline text={v[lang]} /></figcaption>
+          </figure>
+          <h4>{v.programme[lang]}</h4>
+          <ul class="programme-links">{v.events.map(ref => event(ref.id)).map(e =>
+            <li><a href={e.href}>
+              <Image src={e.image} alt="" width={224} height={168} widths={[112, 224, 336]} sizes="(max-width: 700px) 80px, 110px" fit="cover" loading="lazy" />
+              <div><small>{e.date}</small><span><Inline text={e.title} /></span></div>
+            </a></li>
+          )}</ul>
+          {v.more.length > 0 && <details class="other-events">
+            <summary>{zh ? '「匯聚」其他放映、講座與論壇' : 'More screenings and talks from Convergence'} ({v.more.length})</summary>
+            <ul>{v.more.map(ref => event(ref.id)).map(e =>
+              <li><a href={e.href}><small>{e.date}</small><span><Inline text={e.title} /></span></a></li>
+            )}</ul>
+          </details>}
+        </section>
+      ))}
+    </div>
+  </section>
+  <slot name="views" />
   <div class="archive-sources"><slot /></div>
+  <dialog class="archive-viewer" aria-label={ui.viewer} aria-labelledby="record-title">
+    <div class="viewer-bar">
+      <button type="button" data-step="-1" aria-label={ui.prev}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 4-8 8 8 8M3 12h18"/></svg>
+      </button>
+      <output></output>
+      <button type="button" data-step="1" aria-label={ui.next}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 4 8 8-8 8M21 12H3"/></svg>
+      </button>
+      <form method="dialog">
+        <button aria-label={ui.close} autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="viewer-page">
+      <div class="viewer-images"></div>
+      <div class="viewer-caption" aria-live="polite" aria-atomic="true">
+        <h3 id="record-title"></h3>
+        <div class="record-label"></div>
+        <div class="record-text"></div>
+      </div>
+    </div>
+  </dialog>
+  <script is:inline set:html={viewer} />
 </div>
-<style>
-  .archive-guide { margin: 0 0 84px; }
-  .archive-sources { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--gap); }
-  section { scroll-margin-top: 24px; }
-  section + section { margin-top: 56px; }
-  h2, h3, dt, dd, dl { margin: 0; }
-  h2 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 20px; margin-bottom: 24px; font-size: clamp(24px, 2.3vw, 32px); }
-  h3 { font-weight: 400; font-size: clamp(20px, 1.7vw, 24px); line-height: 1.4; text-wrap: balance; }
-  small { display: block; font-size: 14px; color: var(--soft); }
-  h3 small { margin-bottom: .65em; }
-  .programme-row, details { border-top: 1px solid #919191; }
-  .programme-row, .catalogue-row {
-    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    gap: 14px var(--gap); padding-block: 26px; overflow-wrap: anywhere;
-  }
-  .body p:last-child { margin-bottom: 0; }
-  summary {
-    display: grid; grid-template-columns: 1fr auto 18px; align-items: center;
-    gap: clamp(12px, 2.4vw, 32px); padding: 18px 3px 18px 0;
-    font-size: clamp(17px, 1.6vw, 21px); cursor: pointer; list-style: none; text-wrap: balance;
-  }
-  summary::-webkit-details-marker { display: none; }
-  summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-  .toggle, .toggle::after { display: block; width: 18px; height: 1.5px; background: currentColor; }
-  details:not([open]) .toggle::after { content: ''; transform: rotate(90deg); }
-  details:last-child { border-bottom: 1px solid #919191; }
-  dl { padding-bottom: 16px; }
-  .catalogue-row { border-top: 1px solid #bebebe; padding-block: 16px; }
-  dt { font-size: 17px; text-wrap: balance; }
-  dd { max-width: min(42em,68ch); text-wrap: pretty; line-height: 1.75; }
-  dd:lang(zh-Hant) { max-width: 38em; line-height: 1.9; }
-  @media (hover: hover) { summary:hover .toggle { color: #2b62d9; } }
-  @media (max-width: 700px) {
-    .archive-guide { margin: 46px 0 56px; }
-    .archive-sources { display: block; }
-    .programme-row, .catalogue-row { grid-template-columns: minmax(0, 1fr); }
-    .catalogue-row { row-gap: 6px; }
-    .programme-row { padding-block: 22px; }
-    h3 small { margin-bottom: .35em; }
-    h2 { margin-bottom: 16px; }
-    section + section { margin-top: 32px; }
-  }
-</style>

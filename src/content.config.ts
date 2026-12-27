@@ -46,6 +46,21 @@ const works = defineCollection({
       }).strict().refine(r => r.x + r.width <= 100 && r.y + r.height <= 100).optional(),
     }).strict().refine(p => !(p.print && (p.frame || p.sequence)),
       'Apply a print treatment only to an unframed photograph.');
+    const archiveSource = z.object({ ...caption, href: z.url({ protocol: /^https$/ }) }).strict();
+    const record = z.object({
+      id: z.string().regex(/^[a-z0-9-]+$/),
+      title: z.object(caption).strict(),
+      label: z.object(caption).strict(),
+      image: image(),
+      alt: z.object(caption).strict(),
+      second: z.object({ image: image(), alt: z.object(caption).strict() }).strict().optional(),
+      source: archiveSource.optional(),
+      ...caption,
+    }).strict();
+    const selection = z.object({
+      heading: z.object(caption).strict(),
+      entries: z.array(record).min(1),
+    }).strict();
     return z.object({
       tags: z.array(z.enum(tags)).min(1),
       start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), // sorting only
@@ -100,18 +115,21 @@ const works = defineCollection({
       artists: z.array(profile).default([]),
       speakers: z.array(profile).default([]),
       archive: z.object({
-        screens: z.array(z.object({
-          title: z.object(caption).strict(),
-          notes: z.array(z.object(caption).strict()).min(1),
+        source: archiveSource,
+        history: z.array(record).default([]),
+        screens: z.array(selection).min(1),
+        groups: z.array(selection).min(1),
+        venues: z.array(z.object({
+          heading: z.object(caption).strict(), image: image(), alt: z.object(caption).strict(),
+          programme: z.object(caption).strict(),
+          ...caption,
+          events: z.array(reference('works')).min(1),
+          more: z.array(reference('works')).default([]),
         }).strict()).min(1),
-        groups: z.array(z.object({
-          heading: z.object(caption).strict(),
-          entries: z.array(z.object({
-            title: z.object(caption).strict(),
-            ...caption,
-          }).strict()).min(1),
-        }).strict()).min(1),
-      }).strict().optional(),
+      }).strict().refine(({ history, screens, groups }) => {
+        const ids = [...history, ...[...screens, ...groups].flatMap(s => s.entries)].map(e => e.id);
+        return ids.length === new Set(ids).size;
+      }, 'Each archive entry needs a unique anchor.').optional(),
       reading: z.array(z.object({ href: z.url({ protocol: /^https$/ }), ...caption }).strict()).default([]),
       sessions: z.array(z.object({ when: z.string().min(1), ...caption }).strict()).default([]),
       clips: z.array(z.object({

@@ -1,0 +1,55 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../i18n';
+import Inline from './Inline.astro';
+
+type Archive = NonNullable<CollectionEntry<'works'>['data']['archive']>;
+interface Props {
+  entry: Archive['groups'][number]['entries'][number];
+  source: Archive['source'];
+  lang: Lang;
+  group?: number;
+  kind?: 'history' | 'film' | 'document';
+}
+const { entry, source, lang, group, kind = 'document' } = Astro.props;
+const film = kind === 'film';
+const zh = lang === 'zh';
+const credit = entry.source ?? source;
+const images = entry.second ? [entry, entry.second] : [entry];
+const full = zh ? '開啟大圖' : 'Full image';
+const sizes = kind === 'history'
+  ? '(max-width: 700px) 90vw, (max-width: 1400px) 30vw, 410px'
+  : film
+  ? '(max-width: 700px) 46vw, (max-width: 940px) 40vw, (max-width: 1400px) 18vw, 240px'
+  : '(max-width: 560px) 44vw, (max-width: 870px) 30vw, (max-width: 1120px) 22vw, 235px';
+---
+<details class="archive-record" id={'item-' + entry.id} data-kind={kind} data-group={group}>
+  <summary>
+    <span class:list={['plate', { pair: entry.second }]}>
+      {images.map(({ image, alt }) =>
+        <Image src={image} alt={alt[lang]} loading="lazy" decoding="async" quality={87}
+          widths={[...[220, 360, 510].filter(w => w < image.width), Math.min(image.width, 720)]} sizes={sizes} />
+      )}
+    </span>
+    <span class="record-heading">
+      <span class="record-name"><Inline text={entry.title[lang]} /></span>
+      <span class="record-label">{entry.label[lang]}</span>
+    </span>
+  </summary>
+  <div class="record-text">
+    <p class="record-note"><Inline text={entry[lang]} prose /></p>
+    <p class="record-credit">
+      {film ? (zh ? '影片截圖出處' : 'Film still from') : (zh ? '圖像出處' : 'Image source')}
+      <a class="link" href={credit.href}><Inline text={credit[lang]} /></a>
+    </p>
+    <div class="record-files">
+      {images.map(({image, alt}, i) =>
+        <a class="link" href={image.src} target="_blank" rel="noopener"
+          data-alt={alt[lang]} data-width={image.width} data-height={image.height}>
+          {full}{images.length > 1 ? ' ' + (i+1) : ''} ↗
+        </a>
+      )}
+    </div>
+  </div>
+</details>

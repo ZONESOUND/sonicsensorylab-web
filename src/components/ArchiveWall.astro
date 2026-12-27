@@ -1,0 +1,41 @@
+---
+import styles from '../styles/archive.css?inline';
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../i18n';
+import { plain } from '../editorial';
+
+interface Props {
+  archive: NonNullable<CollectionEntry<'works'>['data']['archive']>;
+  lang: Lang;
+}
+const { archive, lang } = Astro.props;
+const zh = lang === 'zh';
+const posters = archive.groups.flatMap(group => group.entries);
+// A second hanging for narrow screens. Positions are relative to the wall's width.
+// The actual pictures double as links to their catalogue records, even without JS.
+const sheets = [
+  'nora-post', 'jon-rubin', 'spring-1976', 'under-aquarius',
+  'fall-1974', 'sky-art', 'weather', 'icarus', 'skydance',
+].map(id => {
+  const sheet = posters.find(entry => entry.id === id);
+  if (!sheet) throw new Error('Missing poster for archive wall: ' + id);
+  return sheet;
+});
+---
+<style is:inline set:html={styles} />
+<figure class="archive-cover">
+  <div class="archive-posters">
+    {sheets.map(entry => (
+      <a href={'#item-' + entry.id} data-poster={entry.id} aria-label={plain(entry.title[lang])}>
+        <Image src={entry.image} alt={entry.alt[lang]} loading="eager" quality={84}
+          widths={[180, 300, 450, 640, 840].filter(w => w <= entry.image.width)}
+          sizes="(max-width: 700px) 40vw, (max-width: 1400px) 28vw, 380px" />
+      </a>
+    ))}
+  </div>
+  <figcaption>
+    <span>{zh ? '海報選自' : 'Posters from the '}<a class="link" href={archive.source.href}>{zh ? '麻省理工學院 CAVS 特藏' : 'MIT CAVS Special Collection'}</a></span>
+    <span>{zh ? '點選海報看大圖與介紹' : 'Select a poster to explore'}</span>
+  </figcaption>
+</figure>

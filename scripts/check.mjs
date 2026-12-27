@@ -93,7 +93,29 @@ for (const p of pages) {
       errors.push(p + ': incorrect work metadata or breadcrumb');
     }
     const hero = html.match(/<img\b[^>]*class="hero"[^>]*>/)?.[0];
-    if (!hero?.match(/\balt="([^"]*)"/)?.[1].trim()) errors.push(p + ': missing lead image alt text');
+    const hasAlt = img => !!img?.match(/\balt="([^"]*)"/)?.[1].trim();
+    if (html.includes('class="archive-guide"')) {
+      const records = [...html.matchAll(/<details class="archive-record" id="([^"]+)"[^>]*>([\s\S]*?)<\/details>/g)];
+      const ids = new Set(records.map(m => m[1]));
+      const posters = [...html.matchAll(/<a href="#([^"]+)" data-poster="([^"]+)"[^>]*>\s*(<img\b[^>]*>)/g)];
+      if (!posters.length || ids.size !== records.length ||
+          posters.some(([, id, key, img]) => !ids.has(id) || id !== 'item-' + key || !hasAlt(img))) {
+        errors.push(p + ': invalid poster wall or missing image description');
+      }
+      for (const [, id, content] of records) {
+        const photos = content.match(/<img\b[^>]*>/g) ?? [];
+        if (!photos.length || !photos.every(hasAlt) || !content.includes('class="record-note"') ||
+            !/class="record-credit"[^>]*>[^<]*<a [^>]*href="https:/.test(content) ||
+            photos.length !== (content.match(/ data-alt="/g) ?? []).length) {
+          errors.push(p + ': incomplete archive entry ' + id);
+        }
+      }
+      for (const id of ['screens', 'documents', 'events']) {
+        if (!html.includes('href="#' + id + '"') || !html.includes('<section id="' + id + '"')) {
+          errors.push(p + ': missing archive section ' + id);
+        }
+      }
+    } else if (!hasAlt(hero)) errors.push(p + ': missing lead image alt text');
     const event = page?.mainEntity;
     if (event) {
       const location = event.location;
@@ -153,7 +175,7 @@ for (const p of pages) {
   if (html.includes('<header ') && !/<style id="site-layout">[\s\S]+?\.site-header[^{]*\{/.test(html)) {
     errors.push(`${p}: missing inline layout`);
   }
-  for (const [, u] of html.matchAll(/(?:href|src|poster)="([^"#]+)"/g)) {
+  for (const [, u] of html.matchAll(/\s(?:href|src|poster)="([^"#]+)"/g)) {
     if (/^(https?:|mailto:|tel:|data:)/.test(u)) continue;
     links++;
     let f = decodeURIComponent(u);
