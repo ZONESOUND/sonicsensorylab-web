@@ -23,7 +23,7 @@ export function workSchema(work: CollectionEntry<'works'>, lang: Lang, site: URL
   const page = new URL(url(lang, 'works/' + work.id + '/'), site).href;
   const common = {
     name: plain(text.title).replace(/\s+/g, ' '), url: page,
-    description: plain(text.summary ?? text.body[0]), image: new URL(data.image.src, site).href,
+    description: plain(text.summary), image: new URL(data.image.src, site).href,
   };
   const { startDate, endDate } = interval(date, time);
   const coverage = period ? interval(period) : { startDate, endDate };

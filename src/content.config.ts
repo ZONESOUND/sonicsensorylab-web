@@ -11,7 +11,7 @@ const role = z.enum([
 const text = z.object({
   title: z.string().min(1),
   by: z.string().optional(),
-  summary: z.string().min(1).optional(),
+  summary: z.string().trim().min(1),
   body: z.array(z.string().min(1)).min(1),
   credits: z.array(z.string().min(1)).default([]),
 }).strict();

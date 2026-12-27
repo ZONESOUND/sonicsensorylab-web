@@ -1,6 +1,7 @@
 // Checks the built site: links resolve, both languages pair up, English pages contain no stray Chinese.
 import { readFileSync, existsSync, globSync } from 'node:fs';
 import { join } from 'node:path';
+import { decodeHTML } from 'entities';
 import sharp from 'sharp';
 const thumbnails = new Set();
 const cardPeriod = /^\d{4}(?:–\d{4}|\.(?:0[1-9]|1[0-2])(?:–(?:0[1-9]|1[0-2]))?)?$/;
@@ -17,6 +18,8 @@ if (!base && (!robots.includes('Sitemap: ' + origin + '/sitemap.xml') || robots.
   errors.push('Invalid production robots.txt');
 }
 const titles = new Set(), descriptions = new Set();
+const root = origin + base + '/';
+const clean = s => decodeHTML(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 for (const p of pages) {
   const html = readFileSync(join(dist, p), 'utf8');
   // Search Console serves a single verification file at the site root.
@@ -24,15 +27,53 @@ for (const p of pages) {
     if (html.trim() !== 'google-site-verification: ' + p) errors.push(p + ': invalid verification file');
     continue;
   }
+  const path = root + p.replace(/index\.html$/, '');
+  const head = html.split('</head>', 1)[0];
+  const description = decodeHTML(head.match(/<meta name="description" content="([^"]+)"/)?.[1] ?? '').trim();
+  const image = head.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+  const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)].map(m => clean(m[1]));
   if (html.includes('<header ')) {
-    const path = origin + base + '/' + p.replace(/index\.html$/, '');
     if (!remaining.delete(path)) errors.push(p + ': missing in sitemap');
-    if (!html.includes(`rel="canonical" href="${path}"`)) errors.push(p + ': wrong canonical');
-    if (!base && html.includes('content="noindex"')) errors.push(p + ': unexpected noindex');
-    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
-    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
-    if (!title || titles.has(title)) errors.push(p + ': missing or repeated title');
-    if (!description || descriptions.has(description)) errors.push(p + ': missing or repeated description');
+    const rel = p.replace(/^zh\//, '').replace(/index\.html$/, '');
+    const zh = p.startsWith('zh/');
+    if (!head.includes(zh ? '<html lang="zh-Hant"' : '<html lang="en"')) errors.push(p + ': incorrect language');
+    const canonical = [...head.matchAll(/<link rel="canonical" href="([^"]+)"/g)];
+    if (canonical.length !== 1 || canonical[0][1] !== path) errors.push(p + ': wrong canonical');
+    if (!base && /<meta name="(?:robots|googlebot)" content="[^"]*\b(?:noindex|none)\b/i.test(head)) {
+      errors.push(p + ': unexpected noindex');
+    }
+    const alternates = [...head.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)];
+    const expected = { en: root + rel, 'zh-Hant': root + 'zh/' + rel, 'x-default': root + rel };
+    for (const [language, href] of Object.entries(expected)) {
+      const matches = alternates.filter(m => m[1] === language);
+      if (matches.length !== 1 || matches[0][2] !== href) errors.push(p + ': wrong hreflang ' + language);
+    }
+    const title = clean(head.match(/<title>([^<]+)<\/title>/)?.[1] ?? '');
+    if (!title || titles.has(title) || head.split('<title>').length !== 2) errors.push(p + ': missing or repeated title');
+    if (!description || descriptions.has(description) || head.split('<meta name="description"').length !== 2) {
+      errors.push(p + ': missing or repeated description');
+    }
+    if (headings.length !== 1 || !headings[0]) errors.push(p + ': expected one descriptive h1');
+    const og = Object.fromEntries([...head.matchAll(/<meta property="og:([^"]+)" content="([^"]*)"/g)]
+      .map(m => [m[1], decodeHTML(m[2])]));
+    if (!og.site_name || og.url !== path || og.title !== title || og.description !== description || og.locale !== (zh ? 'zh_TW' : 'en_US')) {
+      errors.push(p + ': inconsistent sharing metadata');
+    }
+    if (rel && title !== headings[0] + ' | ' + og.site_name) errors.push(p + ': title differs from page heading');
+    if (!image?.startsWith(root) || image === root || !existsSync(join(dist, decodeURIComponent(image.slice(root.length))))) {
+      errors.push(p + ': missing share image');
+    }
+    if ((!rel || rel === 'about/') && image !== root + 'sonic-sensory-lab.png') {
+      errors.push(p + ': expected the lab mark for the site preview');
+    }
+    if (!rel) {
+      const data = head.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+      const graph = data ? JSON.parse(data)['@graph'] : [];
+      const lab = graph?.find(item => item['@type'] === 'Organization');
+      if (lab?.description !== description || lab?.url !== root || og.site_name !== headings[0]) {
+        errors.push(p + ': inconsistent lab identity');
+      }
+    }
     titles.add(title);
     descriptions.add(description);
   }
@@ -44,13 +85,15 @@ for (const p of pages) {
     // even when they aren't listings for an event that readers can attend.
     const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
     const page = blocks.length === 1 ? JSON.parse(blocks[0][1]) : null;
-    const canonical = origin + base + '/' + p.replace(/index\.html$/, '');
     const trail = page?.breadcrumb?.itemListElement;
-    if (page?.['@type'] !== 'WebPage' || page.url !== canonical || !page.temporalCoverage ||
+    if (page?.['@type'] !== 'WebPage' || page.url !== path || !page.temporalCoverage ||
+        page.name !== headings[0] || page.description !== description || page.image !== image ||
         page.inLanguage !== (p.startsWith('zh/') ? 'zh-Hant' : 'en') ||
-        trail?.length !== 2 || trail[1].item !== canonical || trail[1].name !== page.name) {
+        trail?.length !== 2 || trail[1].item !== path || trail[1].name !== page.name) {
       errors.push(p + ': incorrect work metadata or breadcrumb');
     }
+    const hero = html.match(/<img\b[^>]*class="hero"[^>]*>/)?.[0];
+    if (!hero?.match(/\balt="([^"]*)"/)?.[1].trim()) errors.push(p + ': missing lead image alt text');
     const event = page?.mainEntity;
     if (event) {
       const location = event.location;
@@ -62,7 +105,7 @@ for (const p of pages) {
       }
       if (event['@type'] !== 'Event' || !event.name || !event.startDate || !event.endDate ||
           event.startDate > event.endDate || !event.eventStatus ||
-          !event.organizer?.name || !event.organizer?.url || event.url !== canonical ||
+          !event.organizer?.name || !event.organizer?.url || event.url !== path ||
           (event.isAccessibleForFree && event.offers?.price !== 0)) {
         errors.push(p + ': inconsistent public event details');
       }
@@ -144,5 +187,5 @@ for (const url of thumbnails) {
   const { width, height } = await sharp(file).metadata();
   if (width * 3 !== height * 4) errors.push(`Expected 4:3 thumbnail at ${url}, got ${width}x${height}`);
 }
-console.log(`${pages.length} pages, ${links} links, ${thumbnails.size} thumbnails, ${errors.length} problems`);
+console.log(`${pages.length} pages, ${titles.size} SEO checks, ${links} links, ${thumbnails.size} thumbnails, ${errors.length} problems`);
 if (errors.length) { console.log(errors.join('\n')); process.exit(1); }

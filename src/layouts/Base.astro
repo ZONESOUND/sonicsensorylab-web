@@ -14,6 +14,7 @@ const other: Lang = lang === 'en' ? 'zh' : 'en';
 const abs = (p: string) => new URL(p, Astro.site).href;
 const full = title ? `${title.replace(/\s+/g, ' ')} | ${t.name}` : t.homeTitle;
 const root = abs(url('en'));
+const mark = root + 'sonic-sensory-lab.png';
 const org = root + '#lab';
 const identity = home && {
   '@context': 'https://schema.org',
@@ -21,7 +22,7 @@ const identity = home && {
     { '@type': 'WebSite', '@id': root + '#website', url: root, name: ui.en.name, alternateName: ui.zh.name,
       inLanguage: ['en', 'zh-Hant'], publisher: { '@id': org } },
     { '@type': 'Organization', '@id': org, name: ui.en.name, alternateName: ui.zh.name, url: root, description,
-      sameAs: [contact.instagram], email: contact.email, foundingDate: '2023',
+      logo: root + 'favicon.svg', sameAs: [contact.instagram], email: contact.email, foundingDate: '2023',
       parentOrganization: { '@type': 'Organization', name: ui.en.company, url: contact.site } },
   ],
 };
@@ -47,7 +48,12 @@ const identity = home && {
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={abs(url(lang, path))} />
-    {image && <meta property="og:image" content={abs(image)} />}
+    <meta property="og:image" content={image ? abs(image) : mark} />
+    {!image && <>
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={lang === 'zh' ? '聲化感官實驗室標誌' : 'Sonic Sensory Lab logo'} />
+    </>}
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body class:list={{ home, 'about-page': current === 'about' }}>

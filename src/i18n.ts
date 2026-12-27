@@ -42,7 +42,7 @@ export const ui = {
     filters: { project: '計畫', residency: '駐村交流', exhibition: '展覽', event: '活動' },
     partOf: '所屬計畫', parts: '計畫中的展覽與活動', openPdf: '開啟 PDF', watch: '在 YouTube 觀看', post: '在 Instagram 觀看', runBy: '運營單位', company: '融聲創意',
     founded: "成立於 2023 年",
-    homeTitle: "聲化感官實驗室｜支持藝術實驗的平台",
+    homeTitle: "聲化感官實驗室｜跨域聲響創作平台",
     homeDescription: "聲化感官實驗室以臺灣為基地，支持藝術家運用聲音與科技進行創作實驗。我們透過聲響化與聲音介入，探討人們如何感知周遭的世界。",
     aboutDescription: "聲化感官實驗室成立於 2023 年，是由融聲創意營運的非營利藝術實踐平台。認識我們的創作研究、國際合作與出版品。",
     lead: "聲化感官實驗室是以臺灣為基地的藝術實踐平台，聚焦聲音、科技與感知之間的關係。我們從聲響化與聲音介入的實踐出發，探究人們如何透過聲音理解世界，並重新思考自己在其中的位置。",

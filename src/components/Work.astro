@@ -30,7 +30,7 @@ const videos = await Promise.all(clips.map(async clip => ({
 })));
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
-const description = plain(text.summary ?? text.body[0]);
+const description = plain(text.summary);
 // Cross-links work in both directions. Formal project membership is listed separately.
 const related = all.filter(w => w.id !== work.id &&
   (work.data.related.some(ref => ref.id === w.id) || w.data.related.some(ref => ref.id === work.id)));

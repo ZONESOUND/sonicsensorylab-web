@@ -6,6 +6,7 @@ Static site built with Astro. English at `/`, Traditional Chinese at `/zh/`, sam
 - See [the bilingual editorial guide](EDITORIAL.md) for names, titles, captions and gallery layout.
 - Images: `src/assets/works/`.
 - `npm run dev` to preview, `npm run build && npm run check` before publishing.
+- On every edit, review the title, summary, names and image in both languages. The build requires both summaries. Before deployment, the site check compares headings, language links, canonical URLs, share previews and structured data across all published pages.
 - Pushing to `main` publishes https://sonicsensorylab.art/ via GitHub Pages. The custom domain is set in the repository’s Pages settings.
 - Legacy links `/works` and `/contact` redirect to the work list and About.
 - Work pages include their language, dates and navigation path in structured data. Add `publicEvent` only for a confirmed, public, in-person event at a single venue. See `what-the-forest-tells.yaml` for the address, organizer and verified free admission. Omit this block for online sessions, private classes, project documentation and retrospective entries. The next build after the closing date keeps the record and stops listing it as an event.

@@ -24,7 +24,7 @@ const sizes = '(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 420px';
       style={cardCrop && { transform: `translate(${cardCrop.x}%, ${cardCrop.y}%) scale(${cardCrop.zoom})` }}
       quality={poster ? 90 : 82} loading={eager ? 'eager' : 'lazy'} />
     <span class="squares" aria-hidden="true">{[...new Set(tags.map(filterOf))].map((f) => <i class={`sq ${f}`}></i>)}</span>
-    <span class="over" aria-hidden="true"><span>{plain(text.summary ?? text.body[0])}</span></span>
+    <span class="over" aria-hidden="true"><span>{plain(text.summary)}</span></span>
   </span>
   <span class="cap">
     <span class="card-title"><WorkTitle title={title} by={text.by} /></span>

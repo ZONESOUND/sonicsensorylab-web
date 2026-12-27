@@ -8,7 +8,7 @@ const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const all = await works();
 ---
-<Base lang={lang} description={t.homeDescription} image={all[0].data.image.src} current="work" home>
+<Base lang={lang} description={t.homeDescription} current="work" home>
   <div class="top">
     <div class="art"><h1 class="big">{t.name}</h1></div>
     <p class="intro"><Inline prose text={t.lead.replace(t.name, '**'+t.name+'**')} /></p>

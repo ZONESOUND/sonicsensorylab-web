@@ -15,5 +15,8 @@
     "@fontsource/sora": "^5.3.1",
     "astro": "^7.5.3",
     "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "entities": "4.5.0"
   }
 }
