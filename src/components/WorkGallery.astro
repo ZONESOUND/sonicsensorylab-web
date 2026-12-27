@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import Inline from './Inline.astro';
+import PhotoPrint from './PhotoPrint.astro';
 import type { Lang } from '../i18n';
 
 interface Props { lang: Lang; gallery: CollectionEntry<'works'>['data']['gallery'] }
@@ -39,8 +40,12 @@ addRows(group);
             sizes={g.wide ? '(max-width: 1400px) 165vw, 2100px' : '(max-width: 700px) 100vw, 600px'}
             style={`width: ${10000 / g.frame.width}%; transform: translate(-${g.frame.x}%, -${g.frame.y}%)`} />
         </div>
-      ) : <Image src={g.image} alt="" widths={g.wide ? [640, 1000, 1400, g.image.width] : [640, 1000, 1600]}
-        quality={g.wide ? 91 : undefined} sizes={g.wide ? '(max-width: 1400px) 100vw, 1280px' : '(max-width: 700px) 100vw, 65vw'} />}
+      ) : <PhotoPrint settings={g.print} aspect={ratio(g)}>
+        <Image src={g.image} alt=""
+          widths={g.wide ? [640, 1000, 1400, g.image.width] : [640, 1000, 1600]}
+          quality={g.wide ? 91 : g.print ? 86 : undefined}
+          sizes={g.wide ? '(max-width: 1400px) 100vw, 1280px' : '(max-width: 700px) 100vw, 65vw'} />
+      </PhotoPrint>}
       <figcaption><Inline text={g[lang]} /></figcaption>
     </figure>)}
   </div>

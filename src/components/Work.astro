@@ -5,6 +5,9 @@ import Base from '../layouts/Base.astro';
 import { filterOf } from '../tags';
 import Card from './Card.astro';
 import WorkGallery from './WorkGallery.astro';
+import PhotoPrint from './PhotoPrint.astro';
+import ArchiveGuide from './ArchiveGuide.astro';
+import WorkLinks from './WorkLinks.astro';
 import PhotoSeries from './PhotoSeries.astro';
 import Inline from './Inline.astro';
 import WorkTitle from './WorkTitle.astro';
@@ -15,7 +18,7 @@ interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEn
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
 const { image, imageCaption, tags, publicEvent, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists, speakers } = work.data;
-const { statements, mediaTitle, audio } = work.data;
+const { statements, mediaTitle, audio, archive, runs } = work.data;
 const guide = statements.length > 0;
 const all = await works();
 const parent = partOf && all.find((w) => w.id === partOf.id);
@@ -46,11 +49,11 @@ const people = work.data.byPeople?.toSorted((a, b) =>
   order.compare(a.sort, b.sort) || order.compare(a.en, b.en));
 const by = people?.map(person => person[lang]).join(lang === 'zh' ? '、' : ', ') ?? text.by;
 const bylines = [
-  ...(byRole && by ? [{ role: byRole, names: by, alphabetical: !!people }] : []),
-  ...work.data.contributors.map(c => ({ role: c.role, names: c[lang], alphabetical: false })),
+  ...(byRole && by ? [{ role: byRole, names: by, alphabetical: !!people, note: undefined }] : []),
+  ...work.data.contributors.map(c => ({ role: c.role, names: c[lang], alphabetical: false, note: c.note?.[lang] })),
 ];
 const orderLabel = lang === 'zh' ? '依英文姓氏字母排序' : 'Alphabetical by surname';
-const dateLabel = (period || publicEvent?.hours) && tags.includes('exhibition') ? (lang === 'zh' ? '展期' : 'Exhibition')
+const dateLabel = (period || publicEvent?.hours || runs) && tags.includes('exhibition') ? (lang === 'zh' ? '展期' : 'Exhibition')
   : period && tags.includes('workshop') ? (lang === 'zh' ? '首堂課' : 'First session')
   : date.includes('–') ? labels.dates : labels.date;
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
@@ -65,7 +68,9 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
   <article>
     {!side && (imageCaption ? (
       <figure class="wide captioned-hero" style={`--aspect: ${image.width / image.height}`}>
-        <Image class="hero" {...lead} loading="eager" />
+        <PhotoPrint settings={work.data.imagePrint} aspect={image.width / image.height}>
+          <Image class="hero" {...lead} loading="eager" />
+        </PhotoPrint>
         <figcaption><Inline text={imageCaption[lang]} /></figcaption>
       </figure>
     ) : <Image class="hero" {...lead} loading="eager" />)}
@@ -74,10 +79,10 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       <h1><WorkTitle title={text.title} by={text.by} /></h1>
       <div class="meta">
         <dl class="details">
-          {bylines.map(({ role, names, alphabetical }) => <>
+          {bylines.map(({ role, names, alphabetical, note }) => <>
             <dt>{t.roles[role]}{alphabetical && <span class="name-order" title={orderLabel} aria-label={orderLabel}>A–Z</span>}</dt>
             <dd class="byline">{names.split(/((?<=,) |(?<=、)| × | ?[（(]|[）)])/u).map((part, i) =>
-              i % 2 || !part ? part : <span>{part}</span>)}</dd>
+              i % 2 || !part ? part : <span>{part}</span>)}{note && <small>{note}</small>}</dd>
           </>)}
           {!guide && profiles.map(group => <>
             <dt>{group.label}</dt><dd><a class="link" href={`#${group.id}`}>{group.link} ↓</a></dd>
@@ -89,7 +94,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
             {lang === 'zh' ? <>「{plain(parent.data.zh.title)}」</> : <cite>{plain(parent.data.en.title)}</cite>}
           </a></dd></>}
           {period && <><dt>{labels.period}</dt><dd>{period}</dd></>}
-          <dt>{dateLabel}</dt><dd>{date}</dd>
+          <dt>{dateLabel}</dt><dd>{runs ? runs.map(run => <div>{run}</div>) : date}</dd>
           {publicEvent?.hours && <>
             <dt>{lang === 'zh' ? '開放時間' : 'Hours'}</dt>
             <dd>{publicEvent.hours.map(row => <div>{row[lang]}</div>)}</dd>
@@ -108,6 +113,10 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
           {mediaTitle && <a class="link" href="#media">{lang === 'zh' ? '影音節選' : 'Media'} ↓</a>}
           {profiles.map(group => <a class="link" href={`#${group.id}`}>{group.title} ↓</a>)}
         </nav>}
+        {archive && <nav class="guide-links" aria-label={lang === 'zh' ? '檔案導覽' : 'Archive guide'}>
+          <a class="link" href="#screens">{lang === 'zh' ? '放映選輯' : 'Screen programme'} ↓</a>
+          <a class="link" href="#documents">{lang === 'zh' ? '文獻與出版品' : 'Documents and books'} ↓</a>
+        </nav>}
         <div class="work-tags">
           {tags.map(tag => <a href={`${url(lang)}#${filterOf(tag)}`}><i class={`sq ${filterOf(tag)}`}></i>{t.tags[tag]}</a>)}
         </div>
@@ -116,16 +125,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       <div class="body">{text.body.map((p) => <p><Inline prose text={p} /></p>)}
         {sessions.length > 0 && <dl class="sessions">{sessions.map(item =>
           <><dt>{item.when}</dt><dd><Inline text={item[lang]} /></dd></>)}</dl>}
-        {related.length > 0 && <section class="reading related">
-          <h2>{lang === 'zh' ? '相關作品與活動' : 'Related work'}</h2>
-          <ul>{related.map(w => <li><a class="link" href={url(lang, `works/${w.id}/`)}>
-            <Inline text={w.data[lang].title} />
-          </a></li>)}</ul>
-        </section>}
-        {reading.length > 0 && <section class="reading">
-          <h2>{lang === 'zh' ? '延伸閱讀' : 'Further reading'}</h2>
-          <ul>{reading.map(item => <li><a class="link" href={item.href}><Inline text={item[lang]} /></a></li>)}</ul>
-        </section>}
+        {!archive && <WorkLinks {lang} {related} {reading} />}
         {!guide && text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>
@@ -171,6 +171,9 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       ))}
     </div>}
     <WorkGallery gallery={gallery} lang={lang} />
+    {archive && <ArchiveGuide {archive} {lang}>
+      <WorkLinks {lang} {related} {reading} />
+    </ArchiveGuide>}
     {work.data.photoSeries && <PhotoSeries series={work.data.photoSeries} lang={lang} />}
     {work.data.supplements.map(item => (
       <details class="supplement">

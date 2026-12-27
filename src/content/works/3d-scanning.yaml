@@ -5,6 +5,12 @@ byPeople:
   - { sort: "Hu", en: "Fifi Hu", zh: "胡貽斐" }
 contributors:
   - { role: partner, zh: "劉人傑", en: "Liu Ren-Jie" }
+  - role: advisor
+    zh: "陳盈棻"
+    en: "Ying-Fen Chen"
+    note:
+      zh: "北科大建築系，劉人傑的碩士論文指導老師"
+      en: "Liu Ren-Jie’s thesis advisor in the Department of Architecture at Taipei Tech"
 start: "2024-06-15"
 date: "2024.6.15"
 place: { en: "Design Building, National Taipei University of Technology, Taipei", zh: "臺北市大安區，國立臺北科技大學設計館" }
@@ -14,16 +20,28 @@ en:
   title: "3D Scanning Workshop"
   summary: "Po-Hao Chi, Fifi Hu and Liu Ren-Jie explored how 3D scanning can document familiar buildings and objects in a changing neighbourhood."
   body:
-    - "What can a 3D scan tell us about a building once it is gone? Landscape designer **Liu Ren-Jie**, co-founder of the local history group Rexizhi, drew on examples from the changing streets of Xizhi."
-    - "**Po-Hao Chi** and **Fifi Hu** of Zone Sound Creative taught participants to scan objects, examine the digital models from different angles and correct their shapes."
+    - "Landscape designer **Liu Ren-Jie** co-founded Rexizhi, a group that documents the history of Xizhi. Drawing on changes to the neighbourhood, he and the participants discussed what a 3D model can preserve when a familiar building disappears."
+    - "**Po-Hao Chi** and **Fifi Hu** of Zone Sound Creative showed how to build a model from overlapping photographs of an object. Participants opened their scans in Blender, a 3D modelling program, to correct distortions and experiment with lighting and camera angles for an animated poster."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "科技跨域工作坊：3D 掃描"
   summary: "紀柏豪、胡貽斐與返腳咖的劉人傑從汐止的街區變遷談起，帶領學員探索立體掃描能為地方留下哪些紀錄。"
   body:
-    - "熟悉的建築消失後，立體模型能為地方留下哪些紀錄？景觀設計師**劉人傑**是文史團隊返腳咖的共同創辦人。他以汐止的街區變遷為例，和學員討論這個問題。"
-    - "融聲創意的**紀柏豪**與**胡貽斐**帶領學員掃描日常物件，從不同角度檢視立體模型，修正掃描時產生的變形。"
+    - "景觀設計師**劉人傑**是汐止文史團隊返腳咖的共同創辦人。他從汐止的街區變遷談起，和學員討論熟悉的建築拆除後，立體模型能為地方留下哪些紀錄。"
+    - "融聲創意的**紀柏豪**與**胡貽斐**帶領學員從不同角度拍攝日常物件，利用照片中重疊的部分重建立體模型。學員再用建模軟體 Blender 修正掃描時產生的變形，調整燈光與鏡頭角度，練習製作動態海報。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+gallery:
+  - image: ../../assets/works/3d-scanning-class.jpg
+    print: { light: daylight, roll: -0.5, lean: 0.6 }
+    en: "Editing a model in Blender at Taipei Tech."
+    zh: "學員在北科大設計館用 Blender 編輯模型。"
+  - image: ../../assets/works/3d-scanning-models.webp
+    en: "Six examples from the workshop slides, including a scooter and a wall lined with potted plants."
+    zh: "課程簡報中的六件掃描範例，包括滑板車和擺著盆栽的牆面。"
+reading:
+  - href: https://hdl.handle.net/11296/un6785
+    zh: "劉人傑，〈初探數位工具導入民眾參與式設計機制–以三維空間掃描建模為例〉"
+    en: "Liu Ren-Jie’s master’s thesis on 3D scanning in participatory design (in Chinese)"
 related: [traceability]

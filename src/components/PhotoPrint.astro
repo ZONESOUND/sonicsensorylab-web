@@ -1,0 +1,40 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  settings: CollectionEntry<'works'>['data']['imagePrint'];
+  aspect: number;
+}
+const { settings, aspect } = Astro.props;
+// Keep all four edges covered when levelling an image, even in a fluid grid.
+const { roll = 0, lean = 0 } = settings ?? {};
+const radians = Math.PI / 180;
+const bleed = Math.abs(Math.sin(roll * radians)) * Math.max(aspect, 1 / aspect);
+const width = 1 + bleed + Math.abs(Math.tan(lean * radians)) / aspect;
+const correction = `rotate(${roll}deg) skewX(${lean}deg) scale(${width}, ${1 + bleed})`;
+---
+{settings ? (
+  <div class:list={['photo-print', 'light-' + settings.light]} style={{ '--level': correction }}>
+    <slot />
+  </div>
+) : <slot />}
+<style>
+  .photo-print { position: relative; overflow: hidden; }
+  .photo-print :global(img) {
+    display: block;
+    margin: 0;
+    transform: var(--level);
+    filter: var(--light);
+  }
+  .light-gallery { --light: contrast(1.085) brightness(.966) saturate(1.035); }
+  .light-daylight { --light: contrast(1.06) brightness(.987) saturate(1.03); }
+  .light-projection { --light: contrast(1.035) brightness(1.04) saturate(.975); }
+  .photo-print::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse closest-corner at 50% 48%, transparent 53%, rgb(12 10 8 / 9%)),
+      url('../assets/grain.svg') repeat;
+  }
+  .light-projection::after { opacity: .5; }
+</style>

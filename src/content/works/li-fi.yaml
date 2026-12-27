@@ -32,6 +32,14 @@ zh:
     - "教案研發與授課：融聲創意"
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 gallery:
+  - image: ../../assets/works/li-fi-class.jpg
+    print: { light: daylight, lean: -0.45 }
+    en: "The Li-Fi class at Qingshan in October 2023."
+    zh: "2023 年 10 月，青山國中小的 Li-Fi 課程。"
+  - image: ../../assets/works/li-fi-kit.jpg
+    print: { light: daylight, roll: -0.8 }
+    en: "The kit and assembly instructions used in class in November 2023."
+    zh: "2023 年 11 月課堂使用的教具包與組裝說明。"
   - image: ../../assets/works/li-fi-solder.jpg
     en: "Soldering components during the Li-Fi workshop."
     zh: "Li-Fi 工作坊的元件焊接過程。"

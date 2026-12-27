@@ -23,3 +23,8 @@ zh:
     - "具象音樂以錄音為作曲素材，例如反覆播放幾個腳步聲就能組成一段節奏。學生延續先前「互動媒體設計工作坊」的走讀經驗，從沿途收集的素材發展在城市中移動演出的構想。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+gallery:
+  - image: ../../assets/works/concrete-music-tainan.jpg
+    print: { light: daylight, roll: -0.65, lean: 0.3 }
+    en: "Po-Hao Chi introduces musique concrète at the Rongyu Campus of the National University of Tainan."
+    zh: "紀柏豪在國立臺南大學榮譽校區介紹具象音樂。"

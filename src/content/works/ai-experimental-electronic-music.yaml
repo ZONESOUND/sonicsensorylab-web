@@ -23,4 +23,9 @@ zh:
     - "吳尚芸以法國聲學與音樂研究協調中心開發的模型為例，說明訓練素材如何影響生成的音色，並示範如何用 Max 軟體設計聲音處理工具。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
+gallery:
+  - image: ../../assets/works/ai-experimental-class.jpg
+    print: { light: projection, roll: 0.5 }
+    en: "Shang-Yun Wu’s electronic music workshop at Taipei Music Center."
+    zh: "吳尚芸在臺北流行音樂中心帶領電子音樂實作。"
 related: [ai-tools-and-music-generation]

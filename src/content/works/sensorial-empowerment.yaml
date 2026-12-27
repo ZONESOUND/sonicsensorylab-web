@@ -7,7 +7,13 @@ byPeople:
 start: "2024-10-19"
 date: "2024.10.19–11.10"
 place: { en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室" }
-image: ../../assets/works/sensorial-empowerment.jpg
+image: ../../assets/works/deep-sensing-point-cloud.webp
+imageAlt:
+  en: "Blue, gold and white points form overlapping arcs against a black background."
+  zh: "藍、金、白三色的光點在黑色背景上交疊成弧線。"
+imageCaption:
+  en: "Rasa Smite and Raitis Smits, *Deep Sensing*. Image from the artists’ 2024 presentation."
+  zh: "Rasa Smite 與 Raitis Smits《深度感知》，取自兩位藝術家 2024 年的講座簡報。"
 cardImage: ../../assets/works/sensorial-empowerment-poster.jpg
 cardPosition: top
 poster: true
@@ -33,18 +39,20 @@ zh:
     - "《虛擬禁閉》共同製作：張孟泰、紀柏豪。互動程式設計：駱若瑀。"
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
 gallery:
-  - image: ../../assets/works/sensorial-2.jpg
-    en: "The Irbene antenna in *Deep Sensing*."
-    zh: "《深度感知》影像中的伊爾本電波望遠鏡。"
   - image: ../../assets/works/confinement-room.webp
-    en: "The isolation room in *Virtual Confinement*, a still from the virtual environment."
-    zh: "《虛擬禁閉》的虛擬實境畫面，重現治療中心的禁閉室。"
-  - image: ../../assets/works/sensorial-1.jpg
-    en: "Exhibition view at Sonic Sensory Lab."
-    zh: "聲化感官實驗室展出現場。"
+    en: "Mengtai Zhang, *Virtual Confinement*. A still of the reconstructed isolation room."
+    zh: "張孟泰《虛擬禁閉》，以虛擬實境重現治療中心的禁閉室。"
   - image: ../../assets/works/sensorial-empowerment-poster.jpg
-    en: "Poster."
-    zh: "海報。"
+    en: "*Sensorial Empowerment* exhibition poster."
+    zh: "「感官賦能」展覽海報。"
+  - image: ../../assets/works/sensorial-2.jpg
+    print: { light: gallery, roll: -0.25 }
+    en: "A visitor watches *Deep Sensing* at Sonic Sensory Lab."
+    zh: "觀眾在聲化感官實驗室觀看《深度感知》。"
+  - image: ../../assets/works/sensorial-1.jpg
+    print: { light: gallery, lean: 0.6 }
+    en: "A visitor explores *Virtual Confinement* with a VR headset."
+    zh: "觀眾戴上虛擬實境頭戴裝置，體驗《虛擬禁閉》。"
 reading:
   - href: https://zonesoundcreative.com/blog/deep-sensing
     en: "Rasa Smite and Raitis Smits on *Deep Sensing*"

@@ -54,8 +54,11 @@ export function workSchema(work: CollectionEntry<'works'>, lang: Lang, site: URL
     ...common, inLanguage: t.htmlLang,
     isPartOf: { '@id': root + '#website' },
     publisher: { '@type': 'Organization', '@id': root + '#lab', name: t.name, url: root },
-    temporalCoverage: coverage.startDate === coverage.endDate ? coverage.startDate
-      : coverage.startDate + '/' + coverage.endDate,
+    temporalCoverage: data.runs?.map(run => {
+      const bounds = interval(run);
+      return bounds.startDate + '/' + bounds.endDate;
+    }) ?? (coverage.startDate === coverage.endDate ? coverage.startDate
+      : coverage.startDate + '/' + coverage.endDate),
     contentLocation: physical ? { '@type': 'Place', name: place[lang] } : undefined,
     breadcrumb: {
       '@type': 'BreadcrumbList', itemListElement: [

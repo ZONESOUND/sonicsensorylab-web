@@ -1,0 +1,21 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { url, type Lang } from '../i18n';
+import Inline from './Inline.astro';
+interface Props {
+  lang: Lang;
+  related: CollectionEntry<'works'>[];
+  reading: CollectionEntry<'works'>['data']['reading'];
+}
+const { lang, related, reading } = Astro.props;
+---
+{related.length > 0 && <section class="reading related">
+  <h2>{lang === 'zh' ? '相關作品與活動' : 'Related work'}</h2>
+  <ul>{related.map(w => <li><a class="link" href={url(lang, `works/${w.id}/`)}>
+    <Inline text={w.data[lang].title} />
+  </a></li>)}</ul>
+</section>}
+{reading.length > 0 && <section class="reading">
+  <h2>{lang === 'zh' ? '延伸閱讀' : 'Further reading'}</h2>
+  <ul>{reading.map(item => <li><a class="link" href={item.href}><Inline text={item[lang]} /></a></li>)}</ul>
+</section>}

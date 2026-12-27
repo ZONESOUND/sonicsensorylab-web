@@ -1,0 +1,95 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../i18n';
+import Inline from './Inline.astro';
+
+interface Props {
+  archive: NonNullable<CollectionEntry<'works'>['data']['archive']>;
+  lang: Lang;
+}
+const { archive: { screens, groups }, lang } = Astro.props;
+const zh = lang === 'zh';
+const total = groups.reduce((count, group) => count + group.entries.length, 0);
+---
+<div class="archive-guide">
+  <section id="screens" aria-labelledby="screens-title">
+    <h2 id="screens-title">{zh ? '放映選輯' : 'Screen programme'}</h2>
+    {screens.map((screen, index) => (
+      <div class="programme-row">
+        <h3>
+          <small>{zh ? '螢幕' : 'Screen'} {String(index + 1).padStart(2, '0')}</small>
+          <Inline text={screen.title[lang]} />
+        </h3>
+        <div class="body">
+          {screen.notes.map(note => <p><Inline prose text={note[lang]} /></p>)}
+        </div>
+      </div>
+    ))}
+  </section>
+  <section id="documents" aria-labelledby="documents-title">
+    <h2 id="documents-title">{zh ? '文獻與出版品' : 'Documents and books'}
+      <small>{zh ? `選錄 ${total} 項` : `${total} selections`}</small>
+    </h2>
+    {groups.map(group => (
+      <details>
+        <summary>
+          <span>{group.heading[lang]}</span>
+          <small>{zh ? `${group.entries.length} 項` : `${group.entries.length} entries`}</small>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <dl>
+          {group.entries.map(entry => (
+            <div class="catalogue-row">
+              <dt><Inline text={entry.title[lang]} /></dt>
+              <dd><Inline prose text={entry[lang]} /></dd>
+            </div>
+          ))}
+        </dl>
+      </details>
+    ))}
+  </section>
+  <div class="archive-sources"><slot /></div>
+</div>
+<style>
+  .archive-guide { margin: 0 0 84px; }
+  .archive-sources { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--gap); }
+  section { scroll-margin-top: 24px; }
+  section + section { margin-top: 56px; }
+  h2, h3, dt, dd, dl { margin: 0; }
+  h2 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 20px; margin-bottom: 24px; font-size: clamp(24px, 2.3vw, 32px); }
+  h3 { font-weight: 400; font-size: clamp(20px, 1.7vw, 24px); line-height: 1.4; text-wrap: balance; }
+  small { display: block; font-size: 14px; color: var(--soft); }
+  h3 small { margin-bottom: .65em; }
+  .programme-row, details { border-top: 1px solid #919191; }
+  .programme-row, .catalogue-row {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 14px var(--gap); padding-block: 26px; overflow-wrap: anywhere;
+  }
+  .body p:last-child { margin-bottom: 0; }
+  summary {
+    display: grid; grid-template-columns: 1fr auto 18px; align-items: center;
+    gap: clamp(12px, 2.4vw, 32px); padding: 18px 3px 18px 0;
+    font-size: clamp(17px, 1.6vw, 21px); cursor: pointer; list-style: none; text-wrap: balance;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .toggle, .toggle::after { display: block; width: 18px; height: 1.5px; background: currentColor; }
+  details:not([open]) .toggle::after { content: ''; transform: rotate(90deg); }
+  details:last-child { border-bottom: 1px solid #919191; }
+  dl { padding-bottom: 16px; }
+  .catalogue-row { border-top: 1px solid #bebebe; padding-block: 16px; }
+  dt { font-size: 17px; text-wrap: balance; }
+  dd { max-width: min(42em,68ch); text-wrap: pretty; line-height: 1.75; }
+  dd:lang(zh-Hant) { max-width: 38em; line-height: 1.9; }
+  @media (hover: hover) { summary:hover .toggle { color: #2b62d9; } }
+  @media (max-width: 700px) {
+    .archive-guide { margin: 46px 0 56px; }
+    .archive-sources { display: block; }
+    .programme-row, .catalogue-row { grid-template-columns: minmax(0, 1fr); }
+    .catalogue-row { row-gap: 6px; }
+    .programme-row { padding-block: 22px; }
+    h3 small { margin-bottom: .35em; }
+    h2 { margin-bottom: 16px; }
+    section + section { margin-top: 32px; }
+  }
+</style>

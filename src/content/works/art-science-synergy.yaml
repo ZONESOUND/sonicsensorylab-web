@@ -1,0 +1,151 @@
+tags: [exhibition]
+start: "2024-09-21"
+date: "2024.9.21–11.10"
+runs: ["2024.9.21–10.13", "2024.10.19–11.10"]
+place:
+  zh: "臺北市南港區，臺北流行音樂中心文化館 1 樓，聲化感官實驗室"
+  en: "Sonic Sensory Lab, 1F, Cultural Cube, Taipei Music Center, Taipei"
+image: ../../assets/works/cavs-visitor.jpg
+imagePrint: { light: gallery, roll: -0.25, lean: 0.55 }
+imageAlt:
+  zh: "觀眾站在文獻牆前戴著耳機觀看影片，螢幕穿插在海報和照片之間。"
+  en: "A visitor wearing headphones watches a small screen set among posters and photographs."
+imageCaption:
+  zh: "「科藝匯聚」展場，聲化感官實驗室，2024 年。"
+  en: "*Art-Science Synergy* at Sonic Sensory Lab, 2024."
+poster: false
+zh:
+  title: "科藝匯聚"
+  summary: "聲化感官實驗室選展麻省理工學院先進視覺研究中心的影片、海報與出版品，回顧藝術家、科學家和工程師共同創作的歷史。"
+  body:
+    - "「科藝匯聚」選展麻省理工學院先進視覺研究中心（CAVS）的影片、海報、照片與出版品，回顧藝術家、科學家與工程師如何在校園裡共同研究，並將實驗帶到公共空間。"
+    - "藝術家與教育家**喬治・凱普斯**於 1967 年創立中心，邀請不同領域的研究者一起創作。1974 年，藝術家**奧托・皮納**接任主任，將這樣的合作帶進教學。展場裡的課程表和學生展覽海報，與大型集體創作《中心光束》的紀錄片並列。影片中，團隊將雷射影像投射在蒸汽形成的霧幕上，影像的輪廓隨風改變。"
+    - "這次展出延續**紀柏豪**在國家科學及技術委員會科技大樓策劃的「匯聚：從自然到社會的藝術探索」。聲化感官實驗室在臺北流行音樂中心分兩期展出這批檔案，先後與「宇宙共生」和「感官賦能」並置。"
+  credits:
+    - "檔案來源：麻省理工學院先進視覺研究中心特藏"
+    - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
+en:
+  title: "Art-Science Synergy"
+  summary: "Films, posters and publications from MIT’s Center for Advanced Visual Studies trace how artists, scientists and engineers worked together."
+  body:
+    - "*Art-Science Synergy* brought together films, posters, photographs and books from the Center for Advanced Visual Studies (CAVS) at the Massachusetts Institute of Technology (MIT). The exhibition traced how artists, scientists and engineers took their experiments from the campus into public spaces."
+    - "Artist and educator **György Kepes** founded the centre in 1967 to bring researchers from different fields together to make art. When artist **Otto Piene** became director in 1974, he extended this approach to teaching. In the exhibition, course listings and posters for student shows hung beside a film about *Centerbeam*. In this collective work, the team projected laser images onto a curtain of steam that shifted in the wind."
+    - "The exhibition grew out of *Convergence: Artistic Explorations from Nature to Society*, curated by **Po-Hao Chi** at the Science and Technology Building in Taipei. Sonic Sensory Lab presented the archival selection at Taipei Music Center, first alongside *Cosmic Symbiosis* and then *Sensorial Empowerment*."
+  credits:
+    - "Archival material: MIT Center for Advanced Visual Studies Special Collection"
+    - "Exhibition sponsors: National Culture and Arts Foundation and Department of Cultural Affairs, Taipei City Government"
+gallery:
+  - image: ../../assets/works/cavs-display.jpg
+    print: { light: gallery, roll: -0.55, lean: 0.7 }
+    zh: "三個螢幕穿插在文獻之間，展臺上陳列《Center Poems》與《Centerbook》。"
+    en: "Three screens among the posters, with *Center Poems* and *Centerbook* on the stands below."
+  - image: ../../assets/works/cavs-tour.jpg
+    print: { light: daylight, lean: 0.65 }
+    zh: "「宇宙共生」展出期間的導覽，2024 年 10 月。"
+    en: "A tour of the display during *Cosmic Symbiosis*, October 2024."
+archive:
+  screens:
+    - title: { zh: "天空藝術與《中心光束》", en: "Sky Art and *Centerbeam*" }
+      notes:
+        - zh: "《天空藝術：氦氣活動》收錄皮納以氦氣球進行的幾次創作。1972 年慕尼黑奧運閉幕時，五條充滿氦氣的彩色長管在體育場上空展開，形成《奧林匹克彩虹》。在《天空之吻》中，大提琴家 **Charlotte Moorman** 和她的樂器一起升上空中。選輯也收錄雷射歌劇《伊卡洛斯》的片段。"
+          en: "*Sky Art: Helium Events* brings together several of Piene’s experiments with flight. Five long, helium-filled tubes formed *Olympic Rainbow* above the stadium at the close of the 1972 Munich Olympics. In *Sky Kiss*, cellist **Charlotte Moorman** took to the air with her instrument. The compilation also includes footage from the laser opera *Icarus*."
+        - zh: "《中心光束》於 1977 年在第六屆卡塞爾文獻展首度展出，隔年移至美國華盛頓國家廣場。皮納在 1978 年的紀錄片中談到，藝術家參與研究，也能讓科學家與工程師從不同的角度看待自己的工作。"
+          en: "*Centerbeam* premiered at documenta 6 in Kassel in 1977 and travelled to the National Mall in Washington, DC, the following year. In the 1978 documentary, Piene describes how an artist working alongside scientists and engineers can change the way they see their own research."
+    - title: { zh: "《光之舞》", en: "*Light Dance*" }
+      notes:
+        - zh: "曾是體操選手的 **Seth Riskin** 在中心研究光與動作的關係。他在手臂和腿上裝設小型投影器，在暗室裡轉身、伸展。觀眾看見光束掃過牆面，從光的軌跡辨認舞者的位置。展覽選播他在 1985 至 1987 年間的演出片段。"
+          en: "A former gymnast, CAVS fellow **Seth Riskin** attached small projectors to his arms and legs. As he turned and stretched in a dark room, the audience could follow his movements by the light crossing the walls. The excerpts span performances from 1985 to 1987."
+    - title: { zh: "伊莉莎白・戈德林的視覺研究", en: "Elizabeth Goldring’s research into vision" }
+      notes:
+        - zh: "詩人**伊莉莎白・戈德林**在視力逐漸衰退的過程中，與錄像藝術家 **Vin Grabill** 合作《內在之眼：從內而外》（1985），嘗試用影像表達自己所見的世界。"
+          en: "As her sight deteriorated, poet **Elizabeth Goldring** worked with video artist **Vin Grabill** on *The Inner Eye: From the Inside Out* (1985) to convey what she could see."
+        - zh: "1990 年代的紀錄片《給盲人的視覺語言》介紹她與眼科儀器發明人 **Robert Webb** 的合作。兩人使用原本供醫師檢查眼底的掃描雷射檢眼鏡，將簡單的文字和圖形投射到視網膜上仍能感光的區域。"
+          en: "The 1990s documentary *A Visual Language for the Blind* follows her work with **Robert Webb**, inventor of the scanning laser ophthalmoscope. They used this instrument, built to examine the back of the eye, to project words and shapes onto areas of the retina that could still detect light."
+  groups:
+    - heading: { zh: "課程與校園實驗", en: "Teaching and experiments on campus" }
+      entries:
+        - title: { zh: "1976 年春季課程表", en: "Spring 1976 course listing" }
+          zh: "中心與建築系合開的課程海報，列出授課教師與研究主題。"
+          en: "A poster listing subjects and instructors at the centre in collaboration with MIT’s Department of Architecture."
+        - title: { zh: "《Passages》", en: "*Passages*" }
+          zh: "六位修習 4.801 課程的學生在校內 13 號大廳共同搭建一座環境裝置。海報列出六人的姓名。"
+          en: "The poster names six students in course 4.801 who built a shared environment in MIT’s Lobby 13."
+        - title: { zh: "「Weather」", en: "*Weather*" }
+          zh: "皮納為 1973 年中心研究員與學生的聯展設計海報，將活動資訊寫進一道彩虹的色帶裡。"
+          en: "Piene set the programme for this 1973 exhibition by fellows and students inside the bands of a rainbow."
+        - title: { zh: "「Food Show」", en: "*Food Show*" }
+          zh: "麻省理工學院 7 號大廳的展覽海報，展名、地點與日期沿著四條邊排列。"
+          en: "The title, venue and dates of this exhibition in MIT’s Lobby 7 run along the four edges of the poster."
+        - title: { zh: "《Under Aquarius》", en: "*Under Aquarius*" }
+          zh: "Joan Brigham 等人在 1976 年將校友游泳池變成表演場地，燈光與投影從水面延伸到水下。"
+          en: "In 1976 Joan Brigham and her collaborators staged a performance with light and underwater projections in MIT’s Alumni Pool."
+    - heading: { zh: "天空藝術與現場演出", en: "Sky Art and live performance" }
+      entries:
+        - title: { zh: "《伊卡洛斯》", en: "*Icarus*" }
+          zh: "1982 年奧地利林茲布魯克納音樂廳的雷射歌劇海報，列出 Paul Earls、Otto Piene 與 Ron Hays 的合作。"
+          en: "A poster for the 1982 laser opera at the Brucknerhaus in Linz, Austria, with Paul Earls, Otto Piene and Ron Hays."
+        - title: { zh: "Nora Post 雙簧管演出", en: "Nora Post in concert" }
+          zh: "1982 年 10 月 31 日的節目海報。曲目包括 Paul Earls 為雙簧管與雷射創作的《Doppelgänger》。"
+          en: "The programme for 31 October 1982 includes Paul Earls’s *Doppelgänger* for oboe and laser."
+        - title: { zh: "《SkyDance / SkyTime》", en: "*SkyDance / SkyTime*" }
+          zh: "1984 年紐約古根漢美術館的跨媒體演出。作曲家 Carman Moore、藝術家 Otto Piene 與編舞家 Elaine Summers 結合雕塑、舞蹈、音樂與電影。"
+          en: "Composer Carman Moore, artist Otto Piene and choreographer Elaine Summers combined sculpture, dance, music and film at the Guggenheim Museum in New York in 1984."
+        - title: { zh: "「Sky Art」", en: "*Sky Art*" }
+          zh: "1993 年麻省理工學院博物館的展覽海報。展覽透過皮納的素描、模型、照片與繪畫回顧他的天空藝術。"
+          en: "A poster for a 1993 MIT Museum exhibition of Piene’s sketches, models, photographs and paintings for his Sky Art projects."
+    - heading: { zh: "展覽與放映", en: "Exhibitions and screenings" }
+      entries:
+        - title: { zh: "「The Arch and Other Sundials」", en: "*The Arch and Other Sundials*" }
+          zh: "Mark Favermann 的展覽海報以一座拱門與地面上的長影為主圖。"
+          en: "A photograph of an arch casting a long shadow fills the poster for Mark Favermann’s exhibition."
+        - title: { zh: "「Form and Universe」", en: "*Form and Universe*" }
+          zh: "J. M. de Prada 的海報以兩幅幾何圖形呈現直線交錯形成的曲面。"
+          en: "Two geometric drawings on J. M. de Prada’s poster suggest curved surfaces made from intersecting straight lines."
+        - title: { zh: "「Films by Jon Rubin」", en: "*Films by Jon Rubin*" }
+          zh: "1976 年 Jon Rubin 在中心舉辦放映會。海報將連續的電影膠卷畫格沿縱向排列。"
+          en: "A vertical strip of film frames advertises a 1976 screening presented by filmmaker Jon Rubin at the centre."
+        - title: { zh: "《Centersheet》", en: "*Centersheet*" }
+          zh: "Mira Cantor 於 1980 年發起的裝置與多媒體演出，海報記錄了共同參與的藝術家。"
+          en: "The poster credits the artists who took part in Mira Cantor’s 1980 installation and multimedia event."
+        - title: { zh: "「Franzheim: Water and Sky」", en: "*Franzheim: Water and Sky*" }
+          zh: "中心與巴黎藝術中心合作的展覽，展期為 1987 年 9 月 26 日至 10 月 30 日。"
+          en: "A joint exhibition with the Paris Art Center, held at CAVS from 26 September to 30 October 1987."
+    - heading: { zh: "講座、座談與會議", en: "Lectures, panels and conferences" }
+      entries:
+        - title: { zh: "「Reflections on Art, Media and Technology」", en: "“Reflections on Art, Media and Technology”" }
+          zh: "麻省理工學院視覺研究碩士班於 1980 年邀請藝術家 Douglas Davis 主講，探討人們如何透過新媒體思考。"
+          en: "A 1980 lecture by artist Douglas Davis for the graduate programme in visual studies on how people think through new media."
+        - title: { zh: "「Cerebral Art: The Art of Thought」", en: "“Cerebral Art: The Art of Thought”" }
+          zh: "1987 年座談會的文宣印有 Todd Siler 的《Cerebrarium》，一件試圖呈現大腦思考過程的模型。"
+          en: "A 1987 panel announcement reproduces Todd Siler’s *Cerebrarium*, a model of the processes involved in thought."
+        - title: { zh: "「Arttransition ’90」", en: "*Arttransition ’90*" }
+          zh: "兩張會場照片記錄中心在 1990 年舉辦的國際藝術、科學與技術會議。"
+          en: "Two photographs document the international conference on art, science and technology organised by CAVS at MIT in 1990."
+    - heading: { zh: "現場展出的書籍", en: "Books on display" }
+      entries:
+        - title: { zh: "《Center Poems》", en: "*Center Poems*" }
+          zh: "伊莉莎白・戈德林編輯的詩集，1991 年由中心出版，收錄皮納等人的詩作。"
+          en: "Edited by Elizabeth Goldring and published by the centre in 1991, this collection includes poetry by Otto Piene."
+        - title: { zh: "《Centerbook》", en: "*Centerbook*" }
+          zh: "伊莉莎白・戈德林與 Ellen Sebring 合著，2019 年出版。兩人透過作品圖像與參與者的回憶，梳理中心的成立過程與歷年創作。"
+          en: "In this 2019 book, Elizabeth Goldring and Ellen Sebring draw on photographs and first-hand accounts to trace the founding of CAVS and the work of its fellows."
+reading:
+  - href: https://act.mit.edu/special-collections/cavs-special-collection/
+    zh: "麻省理工學院先進視覺研究中心特藏"
+    en: "MIT Center for Advanced Visual Studies Special Collection"
+  - href: https://zonesoundcreative.com/portfolio/convergence
+    zh: "「匯聚：從自然到社會的藝術探索」策展論述"
+    en: "*Convergence: Artistic Explorations from Nature to Society* · Curatorial statement"
+  - href: https://zonesoundcreative.com/blog/convergence-art-review
+    zh: "施雅恬，〈科技大樓裡的當代藝術展覽〉"
+    en: "Ya-Tien Shih on the *Convergence* exhibition (in Chinese)"
+  - href: https://arts.mit.edu/qa-seth-riskin/
+    zh: "麻省理工學院訪談，Seth Riskin 談《光之舞》"
+    en: "Arts at MIT · Seth Riskin on *Light Dance*"
+  - href: https://web.mit.edu/vlb/www/introduction.html
+    zh: "伊莉莎白・戈德林《給盲人的視覺語言》計畫介紹"
+    en: "Elizabeth Goldring · *Visual Language for the Blind*"
+  - href: https://zkm.de/en/publications/centerbook
+    zh: "《Centerbook》出版資料"
+    en: "*Centerbook* · ZKM"
+related: [cosmic-symbiosis, sensorial-empowerment, gyorgy-kepes-screening, scientists-artists-prototyping-room]
