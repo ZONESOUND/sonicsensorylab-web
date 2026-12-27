@@ -10,20 +10,22 @@ image: ../../assets/cavs/poster-wall.webp
 poster: true
 zh:
   title: "科藝匯聚"
-  summary: "「科藝匯聚」展出麻省理工學院前衛視覺研究中心（CAVS）的課程海報、紀錄片與出版品，回顧藝術家、科學家與工程師如何共同創作。"
+  summary: "「科藝匯聚」透過麻省理工學院前衛視覺研究中心（CAVS）的檔案與藝術家訪談，回顧藝術家與科學家、工程師在視覺研究與城市規劃上的合作。"
   body:
-    - "前衛視覺研究中心（Center for Advanced Visual Studies，簡稱 CAVS）是麻省理工學院於 1967 年成立的藝術研究機構。創辦人**喬治・凱普斯**邀請藝術家以研究員身分長期進駐校園，與科學家和工程師共同發展公共藝術計畫。1974 年，**奧托・皮納**接任主任，任內開設了視覺研究碩士學程。"
-    - "「科藝匯聚」展出中心的課程海報、影片與出版品。《Passages》的海報列出了六位共同創作者的名字。他們在「藝術與環境」課堂上設計了這件裝置，並在校內大廳搭建。紀錄片《中心光束》則帶觀眾回到 1977 年的卡塞爾文獻展，看研究員如何以蒸汽為幕，在戶外投射雷射影像。"
+    - "1967 年，藝術家與教育家**喬治・凱普斯**在麻省理工學院創立前衛視覺研究中心（Center for Advanced Visual Studies，簡稱 CAVS）。中心隸屬建築與規劃學院，邀請藝術家以研究員身分長期進駐，與科學家和工程師共同發展研究計畫。"
+    - "中心早期關注藝術家如何參與公共建設與環境政策的討論。1970 年代初，研究員與學生在「查爾斯河計畫」中探討如何改善水質，讓波士頓與劍橋兩市的居民有更多機會親近河川。他們提出的構想之一，是以浮動步道串連平臺，將河岸公園延伸到水面。"
+    - "「科藝匯聚」透過研究文件、工作照片、藝術家訪談與影音作品，回顧麻省理工學院這段較少為人所知的藝術史。展出的《給盲人的視覺語言》記錄了詩人**伊莉莎白・戈德林**視力受損後，如何與科學家 **Robert Webb** 合作，將眼底檢查儀器用於輔助閱讀。"
     - "2024 年，**紀柏豪**在國科會科技大樓策劃「匯聚：從自然到社會的藝術探索」，展出這批檔案。同年秋天，聲化感官實驗室與麻省理工學院特藏團隊合作，在臺北流行音樂中心分兩期呈現「科藝匯聚」。"
   credits:
     - "檔案來源：麻省理工學院前衛視覺研究中心特藏"
     - "展覽贊助單位：國家文化藝術基金會、臺北市政府文化局"
 en:
   title: "Art-Science Synergy"
-  summary: "Posters, films and books from MIT’s Center for Advanced Visual Studies (CAVS) trace how artists, scientists and engineers worked together on public art."
+  summary: "Research records and interviews from MIT’s Center for Advanced Visual Studies trace how artists worked with scientists and engineers on vision research and urban planning."
   body:
-    - "The Center for Advanced Visual Studies (CAVS) at the Massachusetts Institute of Technology (MIT) brought artists, scientists and engineers together to create art for public spaces. Artist and educator **György Kepes** founded the centre in 1967 and invited artists to join MIT as research fellows. Under **Otto Piene**, who became director in 1974, the centre introduced a graduate programme in visual studies."
-    - "*Art-Science Synergy* featured posters, films and publications from the CAVS archive. A poster for *Passages* credits the six students who built the installation in a campus lobby for their Art and the Environment course. The documentary *Centerbeam* follows the team as they project laser images onto a curtain of steam at documenta 6 in Kassel, Germany, in 1977."
+    - "Artist and educator **György Kepes** founded the Center for Advanced Visual Studies (CAVS) in 1967 at the Massachusetts Institute of Technology (MIT). Based in the School of Architecture and Planning, the centre offered artists long-term fellowships to pursue research with scientists and engineers."
+    - "The *Charles River Project* grew out of the centre’s interest in the role of artists in public works and environmental policy. In the early 1970s, fellows and students proposed ways to improve water quality and give residents of Boston and Cambridge better access to the river. One proposal would have extended the riverside park onto the water with floating walkways and platforms."
+    - "*Art-Science Synergy* traced this lesser-known history of art at MIT through research documents, photographs, artist interviews, films and video works. The documentary *A Visual Language for the Blind* follows a collaboration between poet **Elizabeth Goldring** and scientist **Robert Webb**. Together they adapted an instrument Webb had invented for eye examinations to help people with limited vision read."
     - "In 2024, **Po-Hao Chi** included these materials in *Convergence: Artistic Explorations from Nature to Society*, an exhibition he curated at the Science and Technology Building in Taipei. That autumn, Sonic Sensory Lab worked with MIT’s special collections staff to present the selection in two instalments at Taipei Music Center."
   credits:
     - "Archival material: MIT Center for Advanced Visual Studies Special Collection"
@@ -172,9 +174,9 @@ archive:
           image: ../../assets/cavs/passages.webp
           title: { zh: "Passages", en: "Passages" }
           label: { zh: "學生共同創作", en: "Student installation" }
-          alt: { zh: "黑白海報上方是儀器的影像，下方是六位學生的名字與一朵花。", en: "A photograph of an instrument, the names of six students and a flower on a tall poster." }
-          zh: "六位修習「藝術與環境」的學生共同創作了《Passages》，在麻省理工學院 13 號大廳搭建這件裝置。"
-          en: "Six students in the “Art and the Environment” course designed and built *Passages* together in Lobby 13 at MIT."
+          alt: { zh: "黑白海報上方是儀器的影像，下方是創作者的署名與一朵花。", en: "A black-and-white poster with a photograph of an instrument above the artists’ names and a flower." }
+          zh: "麻省理工學院「藝術與環境」課程的學生共同設計《Passages》，在校內大廳搭建這件裝置。"
+          en: "Students in MIT’s Art and the Environment course designed and built *Passages* together in a campus lobby."
         - id: food-show
           image: ../../assets/cavs/food-show.webp
           title: { zh: "Food Show", en: "Food Show" }
@@ -332,6 +334,9 @@ reading:
   - href: https://zonesoundcreative.com/blog/convergence-art-review
     zh: "施雅恬，〈科技大樓裡的當代藝術展覽〉"
     en: "Ya-Tien Shih on the *Convergence* exhibition (in Chinese)"
+  - href: https://papiro.unizar.es/ojs/index.php/zarch/en/article/view/4298
+    zh: "Covadonga Lorenzo 談查爾斯河計畫"
+    en: "Covadonga Lorenzo on the Charles River Project"
   - href: https://arts.mit.edu/qa-seth-riskin/
     zh: "麻省理工學院訪談，Seth Riskin 談《光之舞》"
     en: "Arts at MIT · Seth Riskin on *Light Dance*"
