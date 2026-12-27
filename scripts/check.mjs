@@ -19,6 +19,8 @@ if (!base && (!robots.includes('Sitemap: ' + origin + '/sitemap.xml') || robots.
 }
 const titles = new Set(), descriptions = new Set();
 const root = origin + base + '/';
+const production = root === 'https://sonicsensorylab.art/';
+let measurementId;
 const clean = s => decodeHTML(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 for (const p of pages) {
   const html = readFileSync(join(dist, p), 'utf8');
@@ -34,6 +36,22 @@ for (const p of pages) {
   const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)].map(m => clean(m[1]));
   if (html.includes('<header ')) {
     if (!remaining.delete(path)) errors.push(p + ': missing in sitemap');
+    // Only the lab's consent-aware script may load Analytics, and only in production.
+    let analyticsTags = 0;
+    for (const [, attrs, code] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+      const lab = /\sid=["']lab-analytics["']/.test(attrs);
+      if (lab) {
+        analyticsTags++;
+        const id = attrs.match(/\sdata-measurement-id=["'](G-[A-Z0-9]{10})["']/)?.[1];
+        measurementId ??= id;
+        if (!id || id !== measurementId) errors.push(p + ': invalid or inconsistent GA4 measurement ID');
+      }
+      const configs = code.match(/\bgtag\s*\(\s*["']config["']/g) ?? [];
+      if (/(?:googletagmanager|google-analytics)\.com\//i.test(lab ? attrs : attrs + code) || configs.length > Number(lab)) {
+        errors.push(p + ': unexpected Google Analytics loader or duplicate configuration');
+      }
+    }
+    if (analyticsTags !== Number(production)) errors.push(p + (production ? ': expected one GA4 tag' : ': GA4 on preview'));
     const rel = p.replace(/^zh\//, '').replace(/index\.html$/, '');
     const zh = p.startsWith('zh/');
     if (!head.includes(zh ? '<html lang="zh-Hant"' : '<html lang="en"')) errors.push(p + ': incorrect language');

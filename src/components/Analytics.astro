@@ -1,0 +1,97 @@
+---
+import controller from '../scripts/analytics.js?raw';
+import type { Lang } from '../i18n';
+
+const { lang } = Astro.props as { lang: Lang };
+const zh = lang === 'zh';
+const settings = zh ? 'Cookie 設定' : 'Cookie settings';
+// Public web stream for sonicsensorylab.art, separate from the company site.
+const measurementId = 'G-H7XK12G3PY';
+---
+<button type="button" hidden id="analytics-settings" aria-controls="analytics-notice" aria-expanded="false">{settings}</button>
+<aside id="analytics-notice" aria-label={settings} hidden>
+  <div data-nosnippet>
+    <p>
+      {zh ? '可以使用 Google Analytics Cookie 統計流量來源、瀏覽次數和點擊情形嗎？' :
+        'May we use Google Analytics cookies to measure traffic sources, page views and clicks?'}
+      <a href={`https://policies.google.com/technologies/partner-sites?hl=${zh ? 'zh-TW' : 'en'}`} rel="noopener noreferrer" target="_blank">{zh ? '資料用途' : 'How it works'}</a>
+    </p>
+    <div class="choices">
+      <button type="button" id="analytics-decline">{zh ? '拒絕' : 'Decline'}</button>
+      <button type="button" id="analytics-allow">{zh ? '允許' : 'Allow'}</button>
+    </div>
+  </div>
+</aside>
+<script is:inline id="lab-analytics" data-measurement-id={measurementId} set:html={controller} />
+
+<style is:inline>
+  #analytics-settings, #analytics-notice button {
+    color: inherit;
+    background: none;
+    cursor: pointer;
+    font: inherit;
+    touch-action: manipulation;
+  }
+  #analytics-settings:not([hidden]) {
+    display: block;
+    margin: .4em 0 0;
+    padding: 0;
+    min-height: 28px;
+    border: 0;
+    font-size: 13px;
+    color: var(--soft);
+  }
+  #analytics-settings:hover, #analytics-notice a { text-decoration: underline; text-underline-offset: 3px; }
+  #analytics-notice {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    padding: 10px 20px calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid #aaa;
+    background: #f8f8f6;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  #analytics-notice > div { display: flex; align-items: center; justify-content: center; gap: 1.5em; }
+  #analytics-notice p { margin: 0; text-wrap: pretty; }
+  #analytics-notice a { white-space: nowrap; margin-inline-start: .25em; }
+  #analytics-notice .choices { display: flex; gap: 10px; }
+  #analytics-notice button {
+    min-width: 6em;
+    min-height: 42px;
+    padding: 4px 14px;
+    border: 1px solid;
+    border-radius: 999px;
+  }
+  #analytics-settings:focus-visible, #analytics-notice button:focus-visible { outline: 2px solid; outline-offset: 3px; }
+  #analytics-notice button[aria-pressed="true"] { background: var(--ink); color: white; }
+  @media (hover: hover) {
+    #analytics-notice button:hover { text-decoration: underline; text-underline-offset: 4px; }
+  }
+  @media (max-width: 700px) {
+    #analytics-notice { font-size: 13px; }
+    #analytics-notice > div { align-items: stretch; flex-direction: column; gap: 9px; }
+    #analytics-notice button { flex: 1; min-height: 44px; }
+    .home:has(#analytics-notice:not([hidden])) .top {
+      display: flex;
+      height: calc(100svh - var(--analytics-space, 0px) - 100px);
+      min-height: min-content;
+    }
+    .home:has(#analytics-notice:not([hidden])) .art {
+      height: auto;
+      min-height: 210px;
+      max-height: 55svh;
+    }
+  }
+  @media (min-width: 701px) and (min-height: 521px) {
+    .home .top { height: calc(100svh - var(--analytics-space, 0px)); }
+  }
+  @media (max-width: 700px) and (max-height: 680px), (pointer: coarse) and (max-height: 520px) {
+    .home:has(#analytics-notice:not([hidden])) .top { display: block; height: auto; }
+    .home:has(#analytics-notice:not([hidden])) .art {
+      max-height: none;
+      height: calc(100svh - var(--analytics-space, 0px) - 108px);
+    }
+  }
+  @media print { #analytics-settings, #analytics-notice { display: none !important; } }
+</style>

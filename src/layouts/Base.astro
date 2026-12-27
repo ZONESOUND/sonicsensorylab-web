@@ -6,6 +6,7 @@ import '@fontsource/noto-sans-tc/600.css';
 // Keep page layout in the HTML so cached pages survive a change of asset hashes.
 import layout from '../styles/site.css?inline';
 import Fx from '../components/Fx.astro';
+import Analytics from '../components/Analytics.astro';
 import { ui, url, contact, type Lang } from '../i18n';
 interface Props { lang: Lang; path?: string; title?: string; description: string; image?: string; current?: 'work' | 'about'; home?: boolean }
 const { lang, path = '', title, description, image, current, home = false } = Astro.props;
@@ -82,8 +83,9 @@ const identity = home && {
     <main class="wrap"><slot /></main>
     {current !== 'about' && <footer class="wrap site-footer">
       <span>{t.name}<br />{t.runBy} <a class="link" href={contact.site}>{t.company}</a></span>
-      <span><a href={contact.instagram}>Instagram</a><br /><a href={`mailto:${contact.email}`}>{contact.email}</a></span>
+      <span data-privacy-links><a href={contact.instagram}>Instagram</a><br /><a href={`mailto:${contact.email}`}>{contact.email}</a></span>
     </footer>}
+    {import.meta.env.PROD && root === 'https://sonicsensorylab.art/' && <Analytics lang={lang} />}
     <Fx lang={lang} />
   </body>
 </html>

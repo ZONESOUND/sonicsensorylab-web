@@ -24,7 +24,7 @@ const publications = [
         {t.founded}<br />
         {t.runBy} <a class="link" href={contact.site}>{t.company}</a>
       </p>
-      <p class="meta">
+      <p class="meta" data-privacy-links>
         <a href={`mailto:${contact.email}`}>{contact.email}</a><br />
         <a href={`tel:${contact.phone.replaceAll(' ', '')}`}>{contact.phone}</a><br />
         <a href={contact.instagram}>Instagram</a>
