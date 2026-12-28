@@ -84,6 +84,8 @@ const works = defineCollection({
       // is listed until the editor closes it, without guessing an end date.
       current: z.object({
         ...caption,
+        // A still or a pair of illustrations. Small screens show the first image.
+        images: z.array(image()).min(1).max(2).optional(),
         timeZone: z.string().refine(tz => {
           try { new Intl.DateTimeFormat('en', { timeZone: tz }); return true; }
           catch { return false; }

@@ -1,19 +1,31 @@
 ---
+import CurrentImage from './CurrentImage.astro';
 import { url, type Lang } from '../i18n';
 import type { currentProgramme } from '../current';
-interface Props { entries: ReturnType<typeof currentProgramme>; lang: Lang; label: string }
-const { entries, lang, label } = Astro.props;
+import styles from '../styles/current.css?inline';
+
+interface Props { entries: ReturnType<typeof currentProgramme>; lang: Lang }
+const { entries, lang } = Astro.props;
 ---
+<style is:inline set:html={styles} />
 <section class="current" id="now" aria-labelledby="now-label" hidden={!entries.some(e => e.active)}>
-  <h2 id="now-label">{label}</h2>
+  <h2 id="now-label">{lang === 'zh' ? '當期活動' : 'Current Programme'}</h2>
   <ul>
     {entries.map(e => (
       <li hidden={!e.active} data-start={e.start} data-end={e.end} data-zone={e.timeZone}>
         <a href={url(lang, 'works/' + e.id + '/')}>
-          <i class={`sq ${e.category}`} aria-hidden="true"></i>
-          <span class="now-title">{e.title}</span>
-          <span class="now-place">{e.context}</span>
-          <span class="now-date">{e.end ? <time datetime={e.end}>{e.when}</time> : e.when}</span>
+          <span class="now-media" aria-hidden="true">
+            <CurrentImage images={e.images} poster={e.poster} />
+            <i class={`sq ${e.category}`}></i>
+          </span>
+          <span class="now-title" lang={e.titleLang}>
+            <span>{e.title}</span>
+            {e.englishTitle && <span class="now-original" lang="en">{e.englishTitle}</span>}
+          </span>
+          <span class="now-meta">
+            <span>{e.context}</span>
+            <span class="now-date">{e.end ? <time datetime={e.end}>{e.when}</time> : e.when}</span>
+          </span>
           <span class="now-arrow" aria-hidden="true">→</span>
         </a>
       </li>
@@ -21,8 +33,6 @@ const { entries, lang, label } = Astro.props;
   </ul>
 </section>
 <script is:inline>
-  // GitHub Pages serves a static build. Recheck the local day after midnight
-  // and when the browser restores a tab, even without a fresh deployment.
   (() => {
     const section = document.getElementById('now');
     const jump = document.querySelector('.now-jump');
@@ -30,6 +40,22 @@ const { entries, lang, label } = Astro.props;
     const rows = Array.from(section.querySelectorAll('li'), node => ({
       node, day: new Intl.DateTimeFormat('sv-SE', { timeZone: node.dataset.zone }),
     }));
+
+    // The preview belongs to the same link as the text. Keep it selected
+    // across the gutter so the visitor can move over and click the picture.
+    let selected;
+    function select(node) {
+      if (node === selected) return;
+      selected?.removeAttribute('data-preview');
+      node?.setAttribute('data-preview', '');
+      selected = node;
+    }
+    for (const { node } of rows) {
+      node.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') select(node); });
+      node.addEventListener('focusin', () => select(node));
+    }
+
+    // The static page can stay open past midnight in the venue's time zone.
     let timer;
     function sync() {
       clearTimeout(timer);
@@ -42,7 +68,10 @@ const { entries, lang, label } = Astro.props;
         node.hidden = upcoming || (!!end && today > end);
         if (upcoming || (end && today <= end)) pending = true;
       }
-      jump.hidden = section.hidden = rows.every(({ node }) => node.hidden);
+      const visible = rows.filter(({ node }) => !node.hidden);
+      if (!selected || selected.hidden) select(visible[0]?.node);
+      section.dataset.count = visible.length;
+      jump.hidden = section.hidden = !visible.length;
       if (pending && !document.hidden) timer = setTimeout(sync, 60050 - now.getTime() % 60000);
     }
     sync();

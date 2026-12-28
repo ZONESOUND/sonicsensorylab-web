@@ -20,10 +20,16 @@ export function currentProgramme(works: CollectionEntry<'works'>[], lang: Lang, 
     if (end && end < today) return [];
     const category = project ? 'project' : data.tags.includes('exhibition') ? 'exhibition' : 'event';
     const day = zh ? endDate.replaceAll('-', '.') : english.format(new Date(endDate));
-    const when = project ? (zh ? '進行中' : 'Ongoing')
-      : start === end ? day : (zh ? '至 ' : 'Until ') + day;
+    const until = zh ? (category === 'exhibition' ? '展至 ' : '至 ') : 'Until ';
+    const when = project ? (zh ? '進行中' : 'Ongoing') : start === end ? day : until + day;
+    const title = plain(data[lang].title);
+    const englishTitle = plain(data.en.title);
     return [{
-      id, start, end, category, project, when, title: plain(data[lang].title),
+      id, start, end, category, project, when, title,
+      titleLang: zh && title === englishTitle && /[a-z]/i.test(title) ? 'en' : undefined,
+      englishTitle: zh && data.showEnglishTitle && title !== englishTitle ? englishTitle : undefined,
+      images: item.images ?? [data.cardImage ?? data.image],
+      poster: !item.images && data.poster,
       context: item[lang], timeZone: item.timeZone, active: today >= start,
     }];
   }).sort((a, b) => Number(a.project) - Number(b.project));

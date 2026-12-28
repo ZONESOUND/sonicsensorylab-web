@@ -7,7 +7,12 @@ contributors:
   - { role: collective, en: "Lythologies", zh: "Lythologies" }
 start: "2026-12-10"
 date: "2026.12.10–12.30"
-current: { en: "G.MAP, Gwangju", zh: "韓國光州 G.MAP", timeZone: "Asia/Seoul" }
+showEnglishTitle: true
+current:
+  en: "G.MAP, Gwangju"
+  zh: "韓國光州 G.MAP"
+  timeZone: "Asia/Seoul"
+  images: [../../assets/works/culture-loop-facade-retouched.png]
 place:
   en: "G.MAP (Gwangju Media Art Platform), Gwangju, South Korea"
   zh: "韓國光州媒體藝術平台 G.MAP"

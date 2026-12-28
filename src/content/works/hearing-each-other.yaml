@@ -3,7 +3,9 @@ start: "2026-12-27"
 date: "2026.12.27"
 dateLabel: { en: "First meeting", zh: "首次聚會" }
 place: { en: "Online", zh: "線上" }
+showEnglishTitle: true
 current:
+  images: [../../assets/works/hearing-headphones.png, ../../assets/works/hearing-radios.png]
   en: "Research group"
   zh: "共學研究計畫"
   ongoing: true

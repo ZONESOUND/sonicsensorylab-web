@@ -10,7 +10,7 @@ const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const all = await works();
 const entries = currentProgramme(all, lang);
-const nowLabel = lang === 'zh' ? '當期活動' : 'What’s on';
+const nowLabel = lang === 'zh' ? '當期活動' : 'Current';
 ---
 <Base lang={lang} description={t.homeDescription} current="work" home>
   <Fragment slot="current">
@@ -20,7 +20,7 @@ const nowLabel = lang === 'zh' ? '當期活動' : 'What’s on';
     <div class="art"><h1 class="big">{t.name}</h1></div>
     <p class="intro"><Inline prose text={t.lead.replace(t.name, '**'+t.name+'**')} /></p>
   </div>
-  {entries.length > 0 && <Current {entries} {lang} label={nowLabel} />}
+  {entries.length > 0 && <Current {entries} {lang} />}
   <nav class="filter" id="all" aria-label={t.filter}>
     <a href="#all" data-tag="">{t.all}</a>
     {filters.map((f) => <a href={`#${f}`} data-tag={f}><i class={`sq ${f}`}></i>{

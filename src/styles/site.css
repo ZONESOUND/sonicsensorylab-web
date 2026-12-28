@@ -116,63 +116,6 @@ h2 { margin: 88px 0 28px; font-size: 24px; }
 .sq.exhibition { background: #8c8c8c; }
 .sq.event { background: #12906f; }
 
-/* Programme index. The category mark repeats the key on the work wall. */
-.home .site-header .now-jump[hidden] { display: none; }
-.current:not([hidden]) {
-  scroll-margin-top: 42px;
-  margin-top: 32px;
-  border-block: 1px solid var(--ink);
-  display: grid;
-  grid-template-columns: 1fr 3.8fr;
-  column-gap: var(--gap);
-}
-.current h2 { margin: 0; padding-top: 19px; font-size: clamp(22px, 2vw, 27px); line-height: 1.25; letter-spacing: -.025em; }
-.current ul { list-style: none; padding: 0; margin: 0; }
-.current li:not([hidden]) ~ li { border-top: 1px solid #aaa; }
-.current a {
-  display: grid;
-  grid-template-columns: 11px minmax(0, 1.5fr) minmax(0, 1fr) 145px 30px;
-  gap: 12px;
-  align-items: center;
-  padding-block: 20px;
-  line-height: 1.4;
-}
-.current .sq { margin-right: 0; }
-.now-title { font-size: clamp(17px, 1.5vw, 20px); letter-spacing: -.018em; text-wrap: balance; }
-.now-place, .now-date { color: var(--soft); font-size: 15px; text-wrap: pretty; }
-.now-date { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.now-arrow { text-align: right; font-size: 21px; line-height: 1; }
-.current a:is(:hover,:focus-visible) .now-title { text-decoration: underline; text-underline-offset: 5px; }
-@media (prefers-reduced-motion: no-preference) and (hover: hover) {
-  .now-arrow { transition: transform .2s ease; }
-  .current a:hover .now-arrow { transform: translateX(3px); }
-}
-@media (max-width: 1000px) {
-  .current:not([hidden]) { display: block; }
-  .current h2 { padding-block: 17px; border-bottom: 1px solid #aaa; }
-}
-@media (max-width: 700px), (max-height: 520px) and (pointer: coarse) {
-  .home .site-header nav:has(.now-jump:not([hidden])) {
-    max-width: 360px;
-    margin-left: 49px;
-    flex: 1;
-    justify-content: space-between;
-    font-size: clamp(13px, 3.7vw, 15px);
-    gap: 4px;
-  }
-  .home .site-header nav:has(.now-jump:not([hidden])) a:not(.lang) { padding-inline: 2px; white-space: nowrap; }
-  .home .site-header nav:has(.now-jump:not([hidden])) .lang { margin-left: 0; padding-inline: clamp(9px, calc(9vw - 19px), 16px); }
-  .current:not([hidden]) { scroll-margin-top: 42px; margin-top: 44px; }
-  .current h2 { padding-top: 25px; }
-  .current a { grid-template-columns: 9px 1fr auto; padding-block: 16px; gap: 6px 9px; }
-  .current .sq { width: 9px; height: 9px; }
-  .now-title { grid-column: 2 / -1; grid-row: 1; padding-right: 28px; font-size: clamp(16px, 4.35vw, 19px); }
-  .now-arrow { grid-column: 3; grid-row: 1; }
-  .now-place { grid-column: 2; }
-  .now-place, .now-date { font-size: clamp(13px, 3.5vw, 15px); }
-  .home .current:not([hidden]) ~ .filter { border-top: none; margin-top: 24px; padding-top: 0; }
-}
-
 .squares { position: absolute; z-index: 1; top: 0; left: 0; display: flex; }
 .squares .sq { width: 18px; height: 18px; margin: 0; }
 .card[hidden] { display: none; }

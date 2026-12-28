@@ -1,0 +1,105 @@
+.home .site-header .now-jump[hidden] { display: none; }
+@media (max-width: 700px), (max-height: 520px) and (pointer: coarse) {
+  .home .site-header nav:has(.now-jump:not([hidden])) {
+    max-width: 360px;
+    margin-left: 49px;
+    flex: 1;
+    justify-content: space-between;
+    font-size: clamp(13px, 3.7vw, 15px);
+    gap: 4px;
+  }
+  .home .site-header nav:has(.now-jump:not([hidden])) a:not(.lang) { padding-inline: 2px; white-space: nowrap; }
+  .home .site-header nav:has(.now-jump:not([hidden])) .lang { margin-left: 0; padding-inline: clamp(9px, calc(9vw - 19px), 16px); }
+  .home .current:not([hidden]) ~ .filter { border-top: none; margin-top: 24px; padding-top: 0; }
+}
+
+/* A linked thumbnail list also works with touch, zoom or scripting disabled. */
+.current {
+  margin-top: 32px; scroll-margin-top: 42px; border-block: 1px solid var(--ink);
+  container-type: inline-size;
+}
+.current h2 {
+  margin: 0; padding: 18px 0 22px; font-size: clamp(23px, 3vw, 34px);
+  line-height: 1.22; letter-spacing: -.03em;
+}
+.current h2:lang(zh-Hant) { letter-spacing: 0; }
+.current ul { list-style: none; margin: 0; padding: 0; }
+.current li:not([hidden]) { display: grid; border-top: 1px solid #aaa; }
+.current a {
+  display: grid; min-width: 0;
+  grid-template-columns: clamp(78px, 26vw, 132px) minmax(0, 1fr) auto;
+  column-gap: clamp(10px, 3.5vw, 26px); row-gap: 5px; padding-block: 17px;
+  line-height: 1.35; overflow-wrap: anywhere;
+}
+.now-media {
+  grid-area: 1 / 1 / 3 / 2; align-self: center; display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr); aspect-ratio: 5 / 4;
+}
+.now-image {
+  grid-area: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+.now-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.now-image.poster img, .now-image.pair img { object-fit: contain; }
+.now-image.pair { background: white; }
+.now-image.pair img { height: 92%; }
+.now-image.pair img + img { display: none; }
+.current .sq { grid-area: 1 / 1; width: 10px; height: 10px; margin: 0; z-index: 1; }
+.now-title { grid-column: 2; align-self: end; font-size: clamp(16px, 2vw, 21px); text-wrap: balance; }
+.now-title:lang(en) { letter-spacing: -.02em; }
+.now-original { display: block; margin-top: 3px; font-size: .85em; letter-spacing: -.012em; }
+.now-meta {
+  grid-area: 2 / 2 / 3 / -1; display: flex; flex-direction: column; gap: 3px; align-self: start;
+  color: var(--soft); font-size: clamp(13px, 3.5vw, 15px); text-wrap: pretty;
+}
+.now-date { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.now-arrow { grid-area: 1 / 3; font-size: 21px; line-height: 1.1; align-self: center; }
+.current a:focus-visible .now-title > :first-child { text-decoration: underline; text-underline-offset: .2em; }
+@media (hover: hover) and (max-width: 939px) {
+  .current a:hover .now-title > :first-child { text-decoration: underline; text-underline-offset: .2em; }
+}
+@media (max-width: 700px) {
+  .current { margin-top: 44px; }
+  .current h2 { padding: 20px 0 16px; }
+}
+@media (min-width: 600px) {
+  .now-meta { flex-direction: row; justify-content: space-between; gap: 15px; }
+}
+
+/* One shared picture area for a fine pointer. The link and its picture never
+   change order, so native focus, browser navigation and taps all work alike. */
+@media (min-width: 940px) and (hover: hover) and (pointer: fine) {
+  .current[data-count] ul {
+    --title-size: clamp(19px, 1.8vw, 24px);
+    --picture: calc((100cqi - var(--gap)) * .52);
+    position: relative; margin-bottom: 26px; padding-left: calc(var(--picture) + var(--gap));
+    display: grid; grid-auto-rows: 1fr; min-height: calc(var(--picture) * .58);
+  }
+  .current[data-count="2"] ul { --picture: 45cqi; }
+  .current[data-count="1"] ul { --picture: min(36cqi, 380px); }
+  .current[data-count] a {
+    align-content: center; align-items: center; padding-block: 18px;
+    grid-template-columns: 11px minmax(0, 1fr) auto; gap: 9px 12px;
+  }
+  .current[data-count] .now-media { display: contents; }
+  .current[data-count] .now-image {
+    grid-area: auto; position: absolute; inset: 0 auto 0 0; width: var(--picture); height: 100%;
+    opacity: 0; pointer-events: none; aspect-ratio: auto;
+  }
+  .current[data-count] .pair img { display: block; width: 48%; }
+  .current[data-count] .sq {
+    width: 11px; height: 11px; align-self: start;
+    margin-top: calc(var(--title-size) * .675 - 5.5px);
+  }
+  .current[data-count] .now-title { font-size: var(--title-size); }
+  .current[data-count] .now-original { font-size: .74em; color: var(--soft); }
+  .current[data-count] .now-arrow { font-size: 26px; align-self: start; }
+  .current [data-preview] .now-image { opacity: 1; pointer-events: auto; z-index: 1; }
+  .current [data-preview] .now-title > :first-child {
+    text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .22em;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .current .now-image { transition: opacity .18s ease; }
+    .current .now-arrow { transition: transform .16s ease; }
+    .current a:hover .now-arrow { transform: translateX(3px); }
+  }
+}
