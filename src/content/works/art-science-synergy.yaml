@@ -34,11 +34,11 @@ en:
 gallery:
   - image: ../../assets/works/cavs-display.jpg
     alt:
-      zh: "海報牆下的兩座黑色展臺上分別陳列詩集與文集。"
-      en: "Two books on black stands in front of the poster wall."
+      zh: "書籍直立在高低錯落的黑色展臺上，後方是海報牆。"
+      en: "Books stand upright on black plinths of different heights in front of a wall of posters."
     print: { light: gallery, roll: -0.55, lean: 0.7 }
-    zh: "三個螢幕穿插在文獻之間，展臺上陳列《Center Poems》與《Centerbook》。"
-    en: "Three screens among the posters, with *Center Poems* and *Centerbook* on the stands below."
+    zh: "展出的詩集《Center Poems》與文集《Centerbook》。"
+    en: "The poetry collection *Center Poems* and the anthology *Centerbook* on display."
   - image: ../../assets/works/cavs-tour.jpg
     alt:
       zh: "參加導覽的觀眾在展場聽取作品介紹。"
@@ -312,8 +312,8 @@ archive:
     - heading: { zh: "國科會科技大樓", en: "Science and Technology Building" }
       image: ../../assets/cavs/technology-building.webp
       alt:
-        zh: "科技大樓的白色展牆上，三個螢幕與成排的海報、照片相間。"
-        en: "Three monitors and rows of posters and photographs on the wall at the Science and Technology Building."
+        zh: "科技大樓的白色展牆上，螢幕穿插在成排的海報和照片之間。"
+        en: "Video screens hang among rows of posters and photographs on a white wall at the Science and Technology Building."
       zh: "「前衛視覺研究中心檔案」展牆，臺北，2024 年 5 至 8 月。取自「匯聚」展覽紀錄。"
       en: "*Snapshots of CAVS*, Taipei, May–August 2024. Installation view from the *Convergence* exhibition archive."
       programme: { zh: "「科藝匯聚週」論壇與放映", en: "Panel discussion and film screening" }
@@ -322,8 +322,8 @@ archive:
     - heading: { zh: "聲化感官實驗室", en: "Sonic Sensory Lab" }
       image: ../../assets/works/cavs-visitor.jpg
       alt:
-        zh: "北流展場的觀眾戴著耳機看影片，身旁的展臺陳列兩本出版品。"
-        en: "A visitor watches a film with headphones beside two books on stands at Taipei Music Center."
+        zh: "北流展場的觀眾站在海報牆前看影片，身旁陳列著書籍。"
+        en: "A visitor watches a film on the poster wall beside a book display at Taipei Music Center."
       zh: "「科藝匯聚」文獻展示區，臺北流行音樂中心，2024 年 9 至 11 月。取自聲化感官實驗室展覽紀錄。"
       en: "*Art-Science Synergy*, Taipei Music Center, September–November 2024. Installation view from the Sonic Sensory Lab archive."
       programme: { zh: "同期展覽", en: "Companion exhibitions" }

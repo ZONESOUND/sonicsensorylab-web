@@ -31,11 +31,11 @@ const ui = zh
   </div>}
   <section id="screens" aria-labelledby="screens-title">
     <h2 id="screens-title">{zh ? '放映選輯' : 'Films'}</h2>
-    <p class="guide-note">{zh ? '展場以三個螢幕放映五部作品。點選劇照可閱讀介紹。' : 'Five films played across three screens in the gallery. Select a still to read about the work.'}</p>
+    <p class="guide-note">{zh ? '現場放映多部作品。點選劇照可閱讀介紹。' : 'These films were shown at the exhibition. Select a still to read more.'}</p>
     <div class="programmes">
-      {screens.map((screen, index) => (
+      {screens.map(screen => (
         <section class="programme" style={{'--films': screen.entries.length}}>
-          <h3><small>{zh ? '螢幕' : 'Screen'} {index + 1}</small>{screen.heading[lang]}</h3>
+          <h3>{screen.heading[lang]}</h3>
           <div class="stills">
             {screen.entries.map(entry => <ArchiveRecord {entry} {lang} {source} kind="film" />)}
           </div>

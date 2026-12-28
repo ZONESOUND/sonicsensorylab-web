@@ -76,10 +76,10 @@
 .archive-guide .programmes { display: flex; gap: var(--gutter); margin-top: 32px; }
 .archive-guide .programme { flex: var(--films) 1 0; min-width: 0; }
 .archive-guide .programme h3 {
-  display: flex; flex-direction: column; gap: 4px; margin-bottom: 16px;
+  margin-bottom: 16px;
   border-top: 1px solid var(--ink); padding-top: 12px;
 }
-.archive-guide .programme small, .archive-guide .archive-venues small {
+.archive-guide .archive-venues small {
   font-size: 13px; color: var(--soft); font-variant-numeric: tabular-nums;
 }
 .archive-guide :is(.sheets, .stills) {
@@ -215,8 +215,6 @@ html:has(.archive-viewer[open]) { overflow: hidden; scrollbar-gutter: stable; }
 }
 @media (max-width: 940px) {
   .archive-guide .programmes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; }
-  .archive-guide .programme h3 { flex-direction: row; gap: .9em; align-items: baseline; }
-  .archive-guide .programme small { flex-shrink: 0; }
   .archive-guide .stills .archive-record:only-child summary {
     display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; align-items: center;
   }
