@@ -66,12 +66,12 @@ speakers:
       en: "Zone Sound Creative is a sound design studio that develops teaching kits for schools. Students use the kits to build and modify electronic instruments and sound installations."
   - name: { zh: "陳旻靖", en: "Chen Min-Ching" }
     bio:
-      zh: "融聲創意團隊成員，擔任兩場教師研習的講師，帶領教師組裝接收器，嘗試用不同光源製作聲音裝置。"
-      en: "Chen led both teacher workshops for Zone Sound Creative in 2024. Teachers built receivers and experimented with different light sources to create sound installations."
+      zh: "融聲創意團隊成員。她在研習中帶領教師組裝接收器，嘗試用不同光源製作聲音裝置。"
+      en: "Chen led the teacher workshops for Zone Sound Creative in 2024. Teachers built receivers and experimented with different light sources to create sound installations."
 reading:
   - href: https://zonesoundcreative.com/portfolio/lifi-project
     en: Building a light transmitter and a solar receiver · Zone Sound Creative
     zh: 融聲創意，〈用光源廣播聲音的創作探索〉
   - href: https://imedia.culture.tw/channel/nhclac/zh_tw/media/139519
-    en: Workshop film · National Hsinchu Living Arts Center (in Chinese)
+    en: Workshop film · National Hsinchu Living Arts Center (in Mandarin)
     zh: 國立新竹生活美學館，Li-Fi 實作課程紀錄影片

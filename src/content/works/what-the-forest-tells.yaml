@@ -21,8 +21,8 @@ publicEvent:
     - { zh: "週六至週日 13:00–18:00", en: "Sat–Sun 13:00–18:00" }
 image: ../../assets/works/forest-poster.jpg
 imageAlt:
-  zh: "「WHAT THE FOREST TELLS」海報。五隻手繪的鳥穿梭在兩位藝術家的名字和作品名稱之間。下方的照片裡，一束光照亮林地上的一朵褐色蘑菇。"
-  en: "WHAT THE FOREST TELLS poster. Five hand-drawn birds weave among the artists’ names and the titles of their works. A shaft of light falls on a brown mushroom on the forest floor below."
+  zh: "「WHAT THE FOREST TELLS」海報。手繪的鳥穿梭在藝術家的名字和作品名稱之間。下方的照片裡，一束光照亮林地上的一朵褐色蘑菇。"
+  en: "WHAT THE FOREST TELLS poster. Hand-drawn birds weave among the artists’ names and the titles of their works. A shaft of light falls on a brown mushroom on the forest floor below."
 poster: true
 cardPosition: top
 partOf: subterranea
@@ -30,7 +30,7 @@ en:
   title: "WHAT THE FOREST TELLS"
   summary: "Yuchin Chen and Lilac Red explore listening through poetry, video and field recordings from Latvia’s forests. On view at Sonic Sensory Lab in Taipei from 26 December 2026 to 24 January 2027."
   body:
-    - "In the summer of 2025, **Yuchin Chen** and **Lilac Red** spent two months at RIXC Fields in Latvia as part of the *Subterranea* residency exchange. Both works in this exhibition began with recordings they made in the forest."
+    - "In the summer of 2025, **Yuchin Chen** and **Lilac Red** spent two months at RIXC Fields in Latvia as part of the *Subterranea* residency exchange. Their field recordings in the forest became the starting point for this exhibition."
     - "Chen turned the words that AI models used to describe the recordings into poems. In Lilac Red’s video and sound installation, a traveller’s account of the forest mingles with the sounds recorded there."
   credits:
     - "Co-organizer: Zone Sound Creative"
@@ -40,7 +40,7 @@ zh:
   title: "WHAT THE FOREST TELLS"
   summary: "陳瑜璟與賈梨以拉脫維亞森林的田野錄音發展出詩作與聲音錄像裝置。2026 年 12 月 26 日至 2027 年 1 月 24 日於聲化感官實驗室展出。"
   body:
-    - "2025 年夏天，**陳瑜璟**與**賈梨**參與臺灣與拉脫維亞的「潛域」駐村交流計畫，在 RIXC Fields 駐村兩個月。這次展出的兩件作品，都從她們在當地森林採集的聲音展開。"
+    - "2025 年夏天，**陳瑜璟**與**賈梨**參與臺灣與拉脫維亞的「潛域」駐村交流計畫，在 RIXC Fields 駐村兩個月。她們以當地森林的錄音為素材，發展出這次展出的作品。"
     - "陳瑜璟把錄音交給不同的 AI 模型，再將模型對聲音的描述與分類標籤編成詩。賈梨的聲音與錄像裝置讓林間的聲響與旅人的敘述交織，試著回到感官尚未被命名的時刻。"
   credits:
     - "協辦｜融聲創意"
@@ -49,7 +49,7 @@ zh:
 statements:
   - title: "Birds are chirping and chirping"
     artist: { zh: "陳瑜璟", en: "Yuchin Chen" }
-    translationNote: "The final question was translated from the artist’s Chinese text for this exhibition page."
+    translationNote: "The final question was translated from the artist’s original statement for this page."
     zh:
       - "作為一項藝術探索，將在拉脫維亞森林中採集的長時間田野錄音，輸入至不同的 AI「聲音理解」（Audio Understanding）模型。這類模型依據各自的訓練資料庫，對聲音事件進行描述、分析與分類。此作品將這些描述與標籤重組、轉化成詩，探討當不僅跨越不同的頻率，機器更與我們用截然不同的覺知、時間、空間與網絡層次「理解聲音」，機器的「聆聽」代表什麼？這種聆聽包含著什麼？它能否聽見尚未學會辨識的事物？"
       - "如果 AI 模型是透過以人類感知與語言所標註的聲音資料庫進行訓練，那麼它們對聲音的理解在多大程度上與我們有何不同？這種差異又如何形塑它們（本身作為非人類實體）感知並與其他非人類存在互動的能力？"
@@ -85,18 +85,18 @@ mediaTitle:
   en: "Excerpts from Lilac Red’s *CHŌRA//MĒNYMA*"
 audio:
   file: chora-sound.m4a
-  zh: "聲音節選，雙聲道，28 秒。下方三段影像皆為無聲片段，可分開播放。"
-  en: "Stereo sound excerpt, 28 seconds. The three silent video excerpts below play independently."
+  zh: "聲音節選。下方的影像片段沒有聲音，可分開播放。"
+  en: "Audio excerpt. The silent video clips below can be played separately."
 clips:
   - file: chora-light.mp4
     poster: ../../assets/works/chora-light.jpg
-    zh: "水面上的光與樹影，18 秒。"
-    en: "Light and reflections of trees on water, 18 seconds."
+    zh: "水面上的光與樹影。"
+    en: "Light and reflections of trees on water."
   - file: chora-water.mp4
     poster: ../../assets/works/chora-water.jpg
-    zh: "漂浮在水面的葉片，18 秒。"
-    en: "Leaves floating on the water, 18 seconds."
+    zh: "漂浮在水面的葉片。"
+    en: "Leaves floating on the water."
   - file: chora-leaves.mp4
     poster: ../../assets/works/chora-leaves.jpg
-    zh: "藍色枝葉間的深紅色葉片，18 秒。"
-    en: "Deep red leaves among blue foliage, 18 seconds."
+    zh: "藍色枝葉間的深紅色葉片。"
+    en: "Deep red leaves among blue foliage."

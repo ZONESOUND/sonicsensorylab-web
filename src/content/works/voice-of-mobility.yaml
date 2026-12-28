@@ -22,7 +22,7 @@ en:
   title: "Voice of Mobility: Data Sonification Workshop"
   summary: "At National Taiwan University, participants explored data sonification by using Taipei Metro figures to control a synthesizer in Max."
   body:
-    - "How do geographers study the way people move through a city? Before the workshop, **Tzai-Hung Wen**, professor of geography at National Taiwan University, moderated a discussion with curator **Ya-Tien Shih** and the three instructors on how to represent movement in sound."
+    - "How do geographers study the way people move through a city? Before the workshop, **Tzai-Hung Wen**, professor of geography at National Taiwan University, moderated a discussion with curator **Ya-Tien Shih** and the workshop instructors on how to represent movement in sound."
     - "Artist **Hui-Chun Yang** introduced the data. **Yuchin Chen** and **Po-Hao Chi** of Sonic Sensory Lab then showed participants how to use Taipei Metro figures to control a synthesizer in Max. The group compared what they could hear when changes in the figures affected pitch, volume or tone colour."
   credits:
     - "Organizer: Zone Sound Creative"
@@ -32,7 +32,7 @@ zh:
   title: "Voice of Mobility 資料聲音化工作坊"
   summary: "臺大地理系的資料聲音化工作坊以臺北捷運為例，讓學員嘗試用合成器將資料轉為音樂，聽出數值的變化。"
   body:
-    - "地理學家如何研究人在城市中的移動？臺大地理系**溫在弘**教授主持「為什麼要資料聲音化？」座談，與策展人**施雅恬**及三位講師討論如何用聲音呈現人群移動的規律。"
+    - "地理學家如何研究人在城市中的移動？臺大地理系**溫在弘**教授主持「為什麼要資料聲音化？」座談，與策展人**施雅恬**及工作坊講師討論如何用聲音呈現人群移動的規律。"
     - "座談後，創作者**楊惠鈞**介紹資料的特性，聲化感官實驗室的**陳瑜璟**與**紀柏豪**帶領學員在 Max 軟體中用臺北捷運的資料控制合成器。學員比較同一組數值用音高、音量或音色呈現時，聽起來有什麼不同。"
   credits:
     - "活動籌辦：融聲創意"
@@ -74,5 +74,5 @@ speakers:
       en: "Shih is an independent curator and arts editor. Her research explores how artists document sound and convey what they hear through writing and images."
 reading:
   - href: https://zonesoundcreative.com/blog/workshop-sonification
-    en: Workshop notes and examples (in Chinese)
+    en: Workshop notes and examples (in Mandarin)
     zh: 融聲創意，〈臺大地理系《Voice of Mobility》資料聲音化實作側記〉

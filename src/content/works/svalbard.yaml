@@ -16,8 +16,8 @@ en:
   by: "Maggie Coblentz"
   summary: "Maggie Coblentz hosts a conversation about testing instruments for lunar exploration, recording wild geese and making art on Svalbard."
   body:
-    - "In an online discussion moderated by Fieldscape founder **Maggie Coblentz**, two teams shared their fieldwork on Svalbard, a Norwegian archipelago in the Arctic."
-    - "**Cody Paige** of the MIT Media Lab described testing laser scanners on Svalbard to prepare for mapping the Moon. **Patrick Chwalek**, who develops sensors for field research at the lab, explained how his team used ten synchronised microphones to record geese."
+    - "In an online discussion moderated by Fieldscape founder **Maggie Coblentz**, artists and researchers shared their fieldwork on Svalbard, a Norwegian archipelago in the Arctic."
+    - "**Cody Paige** of the MIT Media Lab described testing laser scanners on Svalbard to prepare for mapping the Moon. **Patrick Chwalek**, who develops sensors for field research at the lab, explained how his team recorded the calls of geese from different directions using synchronised microphones."
     - "Artists **Nancy Valladares** and **Rae Hsu** of the collective Lythologies introduced *Stories Written by the Sky*, a project inspired by the Svalbard Global Seed Vault. An audience question prompted a discussion about the carbon footprint of travelling to the Arctic to make art."
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
@@ -28,8 +28,8 @@ zh:
   by: "Maggie Coblentz"
   summary: "Maggie Coblentz 邀請研究者與藝術家分享在斯瓦巴群島測試月球測繪工具、記錄雁鳴與創作的經驗。"
   body:
-    - "兩支考察隊在這場線上座談中，分享了在挪威斯瓦巴群島的研究與創作經驗。座談由 Fieldscape 創辦人 **Maggie Coblentz** 主持。"
-    - "麻省理工學院媒體實驗室的 **Cody Paige** 分享團隊如何在島上測試雷射掃描設備，為測繪月球地形做準備。**Patrick Chwalek** 在同一實驗室研發野外感測設備，他介紹了團隊用來記錄雁鳴的十支同步麥克風。"
+    - "在這場由 Fieldscape 創辦人 **Maggie Coblentz** 主持的線上座談中，研究人員與藝術家分享了在挪威斯瓦巴群島的考察與創作經驗。"
+    - "麻省理工學院媒體實驗室的 **Cody Paige** 分享團隊如何在島上測試雷射掃描設備，為測繪月球地形做準備。**Patrick Chwalek** 在同一實驗室研發野外感測設備，他介紹了團隊如何從不同方向同步錄下雁鳴。"
     - "岩性合作社的藝術家 **Nancy Valladares** 與**徐叡平**介紹了受斯瓦巴全球種子庫啟發的創作計畫《天空寫下的故事》。兩人也回應觀眾對北極考察碳排放的提問。"
   credits:
     - "展覽主辦單位：國家實驗研究院"
@@ -58,14 +58,14 @@ speakers:
       en: "Hsu is an artist and educator who works with materials ranging from glass to living bacteria. With Nancy Valladares, she runs Lythologies, a research collective exploring food sovereignty and preservation in a changing climate."
 reading:
   - href: https://zonesoundcreative.com/blog/svalbard
-    en: "Fieldwork and the discussion on Svalbard · Zone Sound Creative"
+    en: "Fieldwork and the discussion on Svalbard · Zone Sound Creative (in Mandarin)"
     zh: "斯瓦巴群島田野研究與座談紀錄 · 融聲創意"
   - href: https://act.mit.edu/2024/07/convergence-artistic-explorations-from-nature-to-society/
     en: "Fieldscape’s Arctic fieldwork in *Convergence* · MIT Program in Art, Culture and Technology"
     zh: "「匯聚」展覽中的 Fieldscape 極地田野研究 · 麻省理工學院藝術、文化與科技學程（英文）"
   - href: https://zonesoundcreative.com/blog/convergence-events
-    en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
-    zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
+    en: "*Convergence: Artistic Explorations from Nature to Society* · Public programme"
+    zh: 「匯聚：從自然到社會的藝術探索」國際交流展公眾活動
 gallery:
   - image: ../../assets/works/svalbard-terrain.webp
     subject: material

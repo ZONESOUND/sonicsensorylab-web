@@ -17,12 +17,12 @@ exhibition: { en: "*Convergence*", zh: "「匯聚」" }
 en:
   title: "Scientists × Artists Prototyping Room"
   by: "Chia-Chen Kuo, Hsiao-Hui Chang"
-  summary: "Sonic Sensory Lab and the Coevolution Research Assembly invited audiences to sit in on the first conversations between two pairs of scientists and artists."
+  summary: "Sonic Sensory Lab and the Coevolution Research Assembly invited audiences to hear how artists and scientists develop a proposal when they first meet."
   body:
-    - "For *Borders Topography*, the Coevolution Research Assembly brought three pairs of scientists and artists together for a year to explore touch, astrophysics and human relationships with animals. As we prepared to show their work at *Convergence*, we wondered how each pair had settled on a question they wanted to pursue together."
-    - "Sonic Sensory Lab and the Assembly invited the public to sit in on two such first meetings. We adapted a workshop format the Assembly had used in 2021 and 2022. Taiwan’s National Science and Technology Council recommended two scientists, and the Assembly invited two artists. At the roundtable, each scientist paired up with an artist to discuss ideas for a joint project."
+    - "For *Borders Topography*, the Coevolution Research Assembly paired scientists with artists for a year to explore touch, astrophysics and human relationships with animals. As we prepared to show their work at *Convergence*, we wondered how each pair had settled on a question they wanted to pursue together."
+    - "Sonic Sensory Lab and the Assembly turned the Assembly’s proposal workshop into a public roundtable. Scientists recommended by Taiwan’s National Science and Technology Council met artists invited by the Assembly. Each scientist paired up with an artist, and the audience followed their first conversations as they sketched out a proposal."
     - "**Chia-Chen Kuo**, a researcher in high-performance computing, explained how her team generated images in real time to keep a dancer’s digital double in sync with the dancer on stage. Choreographer **Su Wen-Chi** described how watching your double dance alongside you can change your sense of your own body."
-    - "In the second conversation, media artist **Yao Jui-Lan** spoke about working with scientists and residents in the mining town of Jinguashi. **Hsiao-Hui Chang** drew on her experience caring for laboratory mice to discuss the ethics of animal research and the search for alternatives. All four speakers shared their impressions at the end of the session."
+    - "Media artist **Yao Jui-Lan** spoke about working with scientists and residents in the mining town of Jinguashi. **Hsiao-Hui Chang** drew on her experience caring for laboratory mice to discuss the ethics of animal research and the search for alternatives. The speakers then compared notes on how they approached the proposals."
     - "Su recalled how conversations with physicists during her residency at CERN, the European particle physics laboratory, changed the way she imagined time and space. Her account made us think about how we turn data into sound at the lab. If we began by asking researchers which changes they wanted to hear in the data, would we choose to collect different data?"
   credits:
     - "Exhibition organizer: National Applied Research Laboratories"
@@ -31,12 +31,12 @@ en:
 zh:
   title: "科學家✕藝術家提案室"
   by: "郭嘉真、張小慧"
-  summary: "科學家和藝術家第一次見面，如何找到想一起研究的題目？聲化感官實驗室與共演化研究隊邀請觀眾旁聽兩組講者的提案過程。"
+  summary: "科學家和藝術家第一次見面，如何找到想一起研究的題目？聲化感官實驗室與共演化研究隊邀請觀眾旁聽他們討論合作提案的過程。"
   body:
-    - "「匯聚」展出了共演化研究隊「邊界測繪學」計畫的成果。三組科學家與藝術家用了一年的時間，分別探索皮膚的觸覺、天文物理和人與動物的關係。籌備展覽時，我們很好奇，來自不同領域的兩個人，最初是怎麼找到想一起研究的題目？"
-    - "聲化感官實驗室與共演化研究隊因此合辦了這場圓桌論壇，邀請觀眾旁聽兩組講者的初次對談。論壇沿用研究隊在 2021、2022 年舉辦提案工作坊的方式，由國科會推薦兩位科學家，研究隊邀請兩位藝術家，現場配對討論合作構想。"
+    - "「匯聚」展出共演化研究隊「邊界測繪學」計畫的成果。科學家與藝術家合作一年，分別研究皮膚的觸覺、天文物理和人與動物的關係。籌備展覽時，我們很好奇，來自不同領域的人最初是怎麼找到想一起研究的題目？"
+    - "聲化感官實驗室與共演化研究隊合辦這場圓桌論壇，沿用研究隊提案工作坊的做法。國科會推薦的科學家與研究隊邀請的藝術家在現場配對，觀眾可以從他們初次交談開始，旁聽合作構想如何成形。"
     - "**郭嘉真**分享了她將高速運算應用於舞蹈演出的經驗。為了讓舞者和螢幕上的分身同步演出，團隊必須即時算出每一格影像。編舞家**蘇文琪**則談起與數位分身同臺的經驗，以及在臺上看見另一個自己時，身體感受的變化。"
-    - "在另一組對談裡，媒體藝術家**姚睿蘭**分享她在金瓜石做田野調查時，與科學家和當地居民合作的經驗。**張小慧**從照顧實驗鼠的日常工作談到動物實驗的倫理，以及有哪些方法可以減少對實驗動物的依賴。最後，四位講者一起回顧了這次提案的過程。"
+    - "在另一組對談裡，媒體藝術家**姚睿蘭**分享她在金瓜石做田野調查時，與科學家和當地居民合作的經驗。**張小慧**從照顧實驗鼠的日常工作談到動物實驗的倫理，以及有哪些方法可以減少對實驗動物的依賴。講者最後一起回顧了各自提出合作構想的過程。"
     - "蘇文琪提到，她在歐洲核子研究組織駐村時，與物理學家的交談改變了她對時間和空間的想像。這讓我們想到實驗室的聲響化計畫。如果在蒐集資料之前，就和研究者談談彼此想從聲音裡聽出哪些變化，我們會選擇記錄不同的資料嗎？"
   credits:
     - "展覽主辦單位：國家實驗研究院"
@@ -74,8 +74,8 @@ speakers:
       en: "Yao is a Taipei-based media artist who initiated *System of Conductors*. She traces the copper in everyday electronics back to the mines to study how extraction changes local environments. She has also worked with a marine scientist to lead a field trip to observe horseshoe crabs on the tidal flats of Kinmen."
 reading:
   - href: https://zonesoundcreative.com/blog/prototyping-room
-    en: "Roundtable report · Zone Sound Creative (in Chinese)"
+    en: "Roundtable report · Zone Sound Creative (in Mandarin)"
     zh: "科學家✕藝術家提案室活動回顧 · 融聲創意"
   - href: https://zonesoundcreative.com/blog/convergence-events
-    en: "*Convergence: Artistic Explorations from Nature to Society* · All eight public events"
-    zh: 「匯聚：從自然到社會的藝術探索」國際交流展，八場公眾活動
+    en: "*Convergence: Artistic Explorations from Nature to Society* · Public programme"
+    zh: 「匯聚：從自然到社會的藝術探索」國際交流展公眾活動

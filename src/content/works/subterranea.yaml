@@ -11,8 +11,8 @@ en:
   by: "Yuchin Chen, Lilac Red, Tuan Mu, Rodolphe Macabéo, ChiaYi Chen"
   summary: "Subterranea connects Taiwan and Latvia through artist residencies, field recordings and 3D scans of forests, peat bogs and coastal landscapes."
   body:
-    - "*Subterranea* is a residency exchange between Sonic Sensory Lab, Zone Sound Creative and the RIXC Center for New Media Culture in Latvia. Three groups of artists used field recordings and 3D scans to study changes in Latvia’s forests, peat bogs and coastal landscapes."
-    - "In 2025, installation artist **Yuchin Chen** and theatre performer **Lilac Red** gathered sounds and images for *What the forest tells*. **Tuan Mu**, who trained in ink painting, and composer **Rodolphe Macabéo** worked in Ķemeri National Park to record and scan the peat bogs. The following year, **ChiaYi Chen**, an artist who studies the relationship between plants and buildings, combined textures of dead wood, fungi and crumbling coastal bunkers in the augmented reality work *Fallen Landscapes*."
+    - "*Subterranea* is a residency exchange between Sonic Sensory Lab, Zone Sound Creative and the RIXC Center for New Media Culture in Latvia. Artists used field recordings and 3D scans to study changes in Latvia’s forests, peat bogs and coastal landscapes."
+    - "In 2025, installation artist **Yuchin Chen** and theatre performer **Lilac Red** gathered sounds and images for *What the forest tells*. **Tuan Mu**, who trained in ink painting, and composer **Rodolphe Macabéo** worked in Ķemeri National Park to record and scan the peat bogs. The following year, **ChiaYi Chen**, whose work explores the relationship between plants and buildings, created *Fallen Landscapes*. This augmented reality work combines the textures of dead wood, fungi and crumbling concrete from coastal bunkers."
     - "At Taipei Music Center, Sonic Sensory Lab presents work from the residencies alongside conversations about how the artists collected and selected material in the field."
   credits:
     - "Partner: RIXC Center for New Media Culture"
@@ -21,9 +21,9 @@ en:
 zh:
   title: "潛域 Subterranea"
   by: "陳瑜璟、賈梨、段沐、Rodolphe Macabéo、陳家翊"
-  summary: "「潛域」是臺灣與拉脫維亞的駐村交流計畫。三組藝術家用田野錄音與立體掃描記錄森林、泥炭沼澤與海岸的變化。"
+  summary: "在臺灣與拉脫維亞的「潛域」駐村交流計畫中，藝術家透過田野錄音與立體掃描，記錄森林、泥炭沼澤與海岸的變化。"
   body:
-    - "「潛域」是聲化感官實驗室、融聲創意與拉脫維亞 RIXC 新媒體文化中心合作的駐村交流計畫。三組藝術家在拉脫維亞的森林、泥炭沼澤與海岸工作，透過錄音與立體掃描記錄地景的變化。"
+    - "「潛域」是聲化感官實驗室、融聲創意與拉脫維亞 RIXC 新媒體文化中心合作的駐村交流計畫。駐村藝術家在拉脫維亞的森林、泥炭沼澤與海岸工作，透過錄音與立體掃描記錄地景的變化。"
     - "2025 年，影像裝置藝術家**陳瑜璟**與劇場表演者**賈梨**從森林中的聲音與影像發展出「What the forest tells」。受過水墨訓練的**段沐**與作曲家 **Rodolphe Macabéo** 走訪 Ķemeri 國家公園，記錄泥炭沼澤的聲響與地貌。隔年，關注植物與建築關係的藝術家**陳家翊**將枯木、真菌與海岸碉堡剝落的混凝土紋理，重組為擴增實境作品《枯景地景》。"
     - "聲化感官實驗室在臺北流行音樂中心陸續展出駐村作品，並邀請藝術家分享各自在田野中採集與選擇素材的方法。"
   credits:
@@ -57,10 +57,10 @@ gallery:
     zh: "主視覺。"
 reading:
   - href: https://zonesoundcreative.com/blog/subterranea-research01
-    en: "Art, technology and ecology · *Subterranea* research report"
+    en: "Art, technology and ecology · *Subterranea* research report (in Mandarin)"
     zh: "「潛域」研究報告一 · 科技藝術與跨界協作"
   - href: https://zonesoundcreative.com/blog/subterranea-research02
-    en: "Cultural exchange between Taiwan and Latvia · *Subterranea* research report"
+    en: "Cultural exchange between Taiwan and Latvia · *Subterranea* research report (in Mandarin)"
     zh: "「潛域」研究報告二 · 地緣夾縫中的知識外交"
 
 sessions:

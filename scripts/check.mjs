@@ -99,6 +99,16 @@ for (const p of pages) {
   const visibleText = html.replace(/<(style|script)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, '');
   const metadata = [...html.matchAll(/<(?:img|meta|video)\b[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].map(m => m[0]).join('');
   if (visibleText.includes('*') || metadata.includes('*')) errors.push(`${p}: unresolved editorial markup`);
+  if (/\(in (?:Traditional )?Chinese\)/i.test(visibleText)) {
+    errors.push(p + ': use (in Mandarin) for language notes');
+  }
+  if (html.includes('id="members"')) {
+    const disclosure = html.match(/<details\b([^>]*\bid="members"[^>]*)>([\s\S]*?)<\/details>/);
+    if (!disclosure || /\sopen\b/.test(disclosure[1]) || !/<summary[ >]/.test(disclosure[2]) ||
+        !disclosure[2].includes('<li>') || html.includes('href="#members"')) {
+      errors.push(p + ': member list must be in one disclosure, closed on entry');
+    }
+  }
   if (html.includes('<article>')) {
     // Google Events only accepts a physical venue. Archive pages must remain indexable
     // even when they aren't listings for an event that readers can attend.

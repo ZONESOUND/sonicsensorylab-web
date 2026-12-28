@@ -9,26 +9,26 @@ instagram: CyXPwgSvAkt
 en:
   title: "Put ’em in a Box"
   by: "Ya-Tien Shih"
-  summary: "Curator Ya-Tien Shih invited five artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki."
+  summary: "Curator Ya-Tien Shih invited artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki."
   body:
-    - "Independent curator and arts editor **Ya-Tien Shih** explores how the natural environment shapes what happens in a gallery. For *Put ’em in a Box*, she invited five artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki. How do people in one city interpret the sounds of another?"
+    - "Independent curator and arts editor **Ya-Tien Shih** explores how the natural environment shapes what happens in a gallery. For *Put ’em in a Box*, she invited artists to exchange field recordings from Taipei, Tainan, Tokyo, Perth and Helsinki. How do people in one city interpret the sounds of another?"
     - "Each artist wrote instructions for others to make a sound or video recording where they lived. The “boxes” of the title ranged from video call windows and postal parcels to the gallery at Sonic Sensory Lab."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
 zh:
   title: "我們把它都裝在一個盒子裡"
   by: "施雅恬"
-  summary: "施雅恬邀請五位藝術家交換五座城市的田野錄音，探討聲音在錄製、傳送與重播之間如何被另一個地方的人理解。"
+  summary: "施雅恬邀請藝術家交換田野錄音，探討人們如何理解另一座城市的聲音。"
   body:
-    - "獨立策展人與藝文編輯**施雅恬**關注自然環境與展覽空間的關係。在「我們把它都裝在一個盒子裡」中，她邀請五位藝術家交換臺北、臺南、東京、柏斯與赫爾辛基的田野錄音，探討一座城市的聲音如何被另一個地方的人理解。"
-    - "五位藝術家各自寫下錄音或拍攝的指引，交由不同城市的人詮釋。從線上會議的視窗、郵寄的紙箱到聲化感官實驗室的展間，展名裡的「盒子」指的是這些聲音與影像在傳遞途中經過的空間。"
+    - "獨立策展人與藝文編輯**施雅恬**關注自然環境與展覽空間的關係。在「我們把它都裝在一個盒子裡」中，她邀請藝術家交換臺北、臺南、東京、柏斯與赫爾辛基的田野錄音，探討一座城市的聲音如何被另一個地方的人理解。"
+    - "藝術家各自寫下錄音或拍攝的指引，交由不同城市的人詮釋。從線上會議的視窗、郵寄的紙箱到聲化感官實驗室的展間，展名裡的「盒子」指的是這些聲音與影像在傳遞途中經過的空間。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"
 pdf:
   file: "undertone-vol1.pdf"
   page: 6
-  en: "The curatorial text in *UNDERTONE*, vol. 1, follows the artists’ exchanges across five cities, from the windows of their video calls to the boxes they sent by post."
-  zh: "《UNDERTONE》第 1 期收錄策展文字與展場照片。文章從線上會議的視窗談到郵寄的紙箱，回顧五座城市的藝術家如何交換各自的聲音紀錄。"
+  en: "The curatorial text in *UNDERTONE*, vol. 1, follows the artists’ exchanges between cities, from the windows of their video calls to the boxes they sent by post."
+  zh: "《UNDERTONE》第 1 期收錄策展文字與展場照片。文章從線上會議的視窗談到郵寄的紙箱，回顧不同城市的藝術家如何交換各自的聲音紀錄。"
 gallery:
   - image: ../../assets/works/box-1.jpg
     en: "Exhibition view at Sonic Sensory Lab."
@@ -56,7 +56,7 @@ gallery:
     zh: "主視覺。"
 reading:
   - href: https://zonesoundcreative.com/blog/putem-in-a-box
-    en: "Exhibition text and individual works · Zone Sound Creative"
+    en: "Exhibition text and individual works · Zone Sound Creative (in Mandarin)"
     zh: "策展論述與展出作品 · 融聲創意"
 artists:
   - name: { zh: "宋夏然", en: "Sarah Song" }

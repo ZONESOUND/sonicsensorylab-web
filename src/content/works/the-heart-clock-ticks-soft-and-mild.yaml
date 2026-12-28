@@ -10,24 +10,24 @@ instagram: C_fGlgoyPTB
 en:
   title: "the heart clock ticks soft and mild:\nsand, stones, notebook and boots"
   by: "Lilac Red"
-  summary: "Curated by Lilac Red, this exhibition brings together six artists working with video, sound, photography and writing on time at dawn and dusk."
+  summary: "Curator Lilac Red brings together video, sound, photography and writing to explore how we experience time at dawn and dusk."
   body:
     - "Curated by **Lilac Red**, *the heart clock ticks soft and mild* explores the experience of time at dawn and dusk. In these brief transitions, the curator describes feeling both immersed in her surroundings and distant from them."
-    - "The exhibition brings together video, sound, photography and writing by six artists. Their accounts of different places trace shifts between immediate experience, memory and imagination, and moments when the boundaries between self and others begin to blur."
+    - "In video, sound, photographs and writing, the artists describe how time passes in different places. Their accounts move between immediate experience, memory and imagination, tracing moments when the boundaries between self and others begin to blur."
   credits:
     - "Special thanks: Zone Sound Creative"
 zh:
   title: "the heart clock ticks soft and mild:\nsand, stones, notebook and boots"
   by: "賈梨"
-  summary: "策展人賈梨以清晨與黃昏為題，透過六位藝術家的錄像、聲音、攝影與文字，探討晝夜交替時的時間感。"
+  summary: "策展人賈梨以清晨與黃昏為題，透過錄像、聲音、攝影與文字，探討晝夜交替時的時間感。"
   body:
     - "「the heart clock ticks soft and mild」從晝夜交替時的感官經驗出發。策展人**賈梨**關注清晨與黃昏短暫的過渡時刻，人在其中既感到與周遭環境融為一體，又彷彿置身事外。"
-    - "展覽匯集六位藝術家在不同地方創作的錄像、聲音、攝影與文字作品。透過這些對個人經驗的記述，賈梨探討時間感如何在當下、記憶與想像之間游移，以及自我與他人的界線何時開始模糊。"
+    - "藝術家以錄像、聲音、攝影與文字記下自己在不同地方的經驗。賈梨透過這些作品，探討時間感如何在當下、記憶與想像之間游移，以及自我與他人的界線何時開始模糊。"
   credits:
     - "特別感謝：融聲創意"
 reading:
   - href: https://zonesoundcreative.com/blog/the-heart-clock-ticks-soft-and-mild-sand-stones-notebook-and-boots
-    en: "Curator’s text and artist biographies · Zone Sound Creative"
+    en: "Curator’s text (in Mandarin) and artist biographies · Zone Sound Creative"
     zh: "策展全文與藝術家介紹 · 融聲創意"
 gallery:
   - image: ../../assets/works/heart-clock-installation.webp
@@ -40,8 +40,8 @@ gallery:
     en: "A transparent umbrella by the roadside in Hisako Nakaoka’s *Interpreter*."
     zh: "中岡尚子《Interpreter》中的一幕，透明雨傘倒在路旁。"
   - image: ../../assets/works/heart-clock-portraits.webp
-    en: "Francis Chiang’s six black-and-white portraits, hung in a single column."
-    zh: "江守恩的六張黑白肖像，沿著牆面由上而下排列。"
+    en: "Francis Chiang’s black-and-white portraits hang in a vertical row."
+    zh: "江守恩的黑白肖像沿牆面由上而下排列。"
   - image: ../../assets/works/heart-clock-window.jpg
     en: "Looking into the gallery from the window on the evening before the opening."
     zh: "開展前一晚，從落地窗旁往展場內看。"

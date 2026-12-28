@@ -11,7 +11,7 @@ en:
   by: "Shang-Yun Wu"
   summary: "Electronic musician Shang-Yun Wu taught participants to generate sounds and separate parts of recordings with AI for use in their own music."
   body:
-    - "Electronic musician **Shang-Yun Wu** introduced two uses of artificial intelligence in composition. Participants isolated individual parts of recordings and generated new sounds, then edited both into their own arrangements."
+    - "Electronic musician **Shang-Yun Wu** showed participants how to use artificial intelligence to isolate parts of a recording and generate new sounds. They edited these sounds into arrangements of their own."
     - "Wu used a model from the Institute for Research and Coordination in Acoustics and Music in Paris to show how training material affects timbre. She also demonstrated how to build audio tools in Max."
   credits:
     - "Support for Sonic Sensory Lab: National Culture and Arts Foundation, Taiwan"
@@ -20,7 +20,7 @@ zh:
   by: "吳尚芸"
   summary: "吳尚芸示範如何用人工智慧生成聲音、分離錄音中的聲部，再將這些素材用於電子音樂創作。"
   body:
-    - "電子音樂家**吳尚芸**介紹兩種運用人工智慧作曲的方法。學員從既有錄音中分離出不同聲部，也試著生成新的聲音，再把這些素材剪輯成自己的編曲。"
+    - "電子音樂家**吳尚芸**帶領學員運用人工智慧，從錄音中分離出不同聲部，並試著生成新的聲音。學員再以這些素材編曲。"
     - "吳尚芸以法國聲學與音樂研究協調中心開發的模型為例，說明訓練素材如何影響生成的音色，並示範如何用 Max 軟體設計聲音處理工具。"
   credits:
     - "聲化感官實驗室平台補助單位：國家文化藝術基金會"

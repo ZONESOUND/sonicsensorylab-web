@@ -82,7 +82,7 @@ archive:
       alt:
         zh: "研究員聚集在一排傾斜的發光板旁，一面小螢幕架在裝置上方。"
         en: "Fellows beside a row of tilted, brightly lit panels with a small monitor mounted above."
-      zh: "研究員在室內測試《中心光束》。同年，團隊在德國卡塞爾的戶外展出這件作品，兩位電影工作者也在當地拍下了製作過程。"
+      zh: "研究員在室內測試《中心光束》。同年，團隊在德國卡塞爾的戶外展出這件作品，電影工作者 Richard Leacock 與 Jon Rubin 在當地拍下了製作過程。"
       en: "CAVS fellows test *Centerbeam* indoors. Later that year the team installed the work outdoors in Kassel, Germany, where filmmakers Richard Leacock and Jon Rubin documented the collaboration."
       source:
         href: https://act.mit.edu/about/history/
@@ -253,8 +253,8 @@ archive:
           title: { zh: "Form and Universe", en: "Form and Universe" }
           label: { zh: "J. M. de Prada", en: "J. M. de Prada" }
           alt: { zh: "米色窄幅海報上，兩組放射狀線條在方框裡交會。", en: "Two diagrams of radiating lines on a narrow beige poster." }
-          zh: "**J. M. de Prada** 以幾何繪圖探討平面與空間的關係。兩幅圖中，直線從不同的點向外延伸，交錯出彎曲的輪廓。"
-          en: "In two geometric drawings by **J. M. de Prada**, straight lines extend from a series of points. Where the lines intersect, the outlines of curved surfaces emerge."
+          zh: "**J. M. de Prada** 以幾何繪圖探討平面與空間的關係。圖中的直線從不同的點向外延伸，交錯出彎曲的輪廓。"
+          en: "In these geometric drawings by **J. M. de Prada**, straight lines extend from a series of points. Where the lines intersect, the outlines of curved surfaces emerge."
         - id: franzheim
           image: ../../assets/cavs/franzheim.webp
           title: { zh: "Franzheim: Water and Sky", en: "Franzheim: Water and Sky" }
@@ -286,8 +286,8 @@ archive:
           second:
             image: ../../assets/cavs/arttransition-a.webp
             alt: { zh: "第二天的討論現場，與會者在牆上留下手寫筆記。", en: "The discussion continues on the second day with notes on the walls." }
-          zh: "CAVS 在麻省理工學院發起「Arttransition ’90」國際藝術、科學與技術會議。這兩幅全景拼貼記錄了 4 月 27、28 日的會前討論。"
-          en: "CAVS convened *Arttransition ’90*, an international conference on art, science and technology at MIT. Two photographic panoramas record the preparatory meetings on 27 and 28 April 1990."
+          zh: "CAVS 在麻省理工學院發起「Arttransition ’90」國際藝術、科學與技術會議。全景拼貼記錄了 4 月 27、28 日的會前討論。"
+          en: "CAVS convened *Arttransition ’90*, an international conference on art, science and technology at MIT. These photographic panoramas record the preparatory meetings on 27 and 28 April 1990."
     - heading: { zh: "出版品", en: "Books" }
       entries:
         - id: center-poems
@@ -334,13 +334,13 @@ reading:
     en: "MIT Center for Advanced Visual Studies Special Collection"
   - href: https://zonesoundcreative.com/blog/mit-cavs
     zh: "融聲創意，〈CAVS 的藝術實驗與臺北「匯聚」展〉"
-    en: "Zone Sound Creative on MIT’s Center for Advanced Visual Studies and *Convergence* in Taipei (in Chinese)"
+    en: "Zone Sound Creative on MIT’s Center for Advanced Visual Studies and *Convergence* in Taipei (in Mandarin)"
   - href: https://zonesoundcreative.com/portfolio/convergence
     zh: "「匯聚：從自然到社會的藝術探索」策展論述"
     en: "*Convergence: Artistic Explorations from Nature to Society* · Curatorial statement"
   - href: https://zonesoundcreative.com/blog/convergence-art-review
     zh: "施雅恬，〈科技大樓裡的當代藝術展覽〉"
-    en: "Ya-Tien Shih on the *Convergence* exhibition (in Chinese)"
+    en: "Ya-Tien Shih on the *Convergence* exhibition (in Mandarin)"
   - href: https://papiro.unizar.es/ojs/index.php/zarch/en/article/view/4298
     zh: "Covadonga Lorenzo 談查爾斯河計畫"
     en: "Covadonga Lorenzo on the Charles River Project"

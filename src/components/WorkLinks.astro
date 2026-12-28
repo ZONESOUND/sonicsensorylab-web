@@ -17,5 +17,10 @@ const { lang, related, reading } = Astro.props;
 </section>}
 {reading.length > 0 && <section class="reading">
   <h2>{lang === 'zh' ? '延伸閱讀' : 'Further reading'}</h2>
-  <ul>{reading.map(item => <li><a class="link" href={item.href}><Inline text={item[lang]} /></a></li>)}</ul>
+  <ul>{reading.map(item => {
+    const [label, rest] = item[lang].split('(in Mandarin)');
+    return <li><a class="link" href={item.href}><Inline text={label} />{rest !== undefined && <>
+      <span class="line-end">(in Mandarin)</span><Inline text={rest} />
+    </>}</a></li>;
+  })}</ul>
 </section>}

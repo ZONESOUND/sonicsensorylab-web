@@ -50,7 +50,7 @@ zh:
 clips:
   - file: culture-loop-sound.mp4
     poster: ../../assets/works/culture-loop-sound.jpg
-    en: "Sound design study. As the gap between the forecast and the simulated pH widens, a sentence breaks into overlapping fragments. The diagram tracks each fragment across four speakers. The study uses synthesized Korean speech."
+    en: "Sound design study. As the gap between the forecast and the simulated pH widens, a sentence breaks into overlapping fragments. The diagram shows which speaker plays each fragment. The study uses synthesized Korean speech."
     zh: "聲音設計示意。模擬的 pH 值與預測值相差越大，語句就被切得越碎，片段彼此重疊。圖中標出各片段在哪一支喇叭播放。示意使用韓語合成語音。"
   - file: culture-loop-model.mp4
     poster: ../../assets/works/culture-loop-model.jpg
