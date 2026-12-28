@@ -1,67 +1,63 @@
-tags: [workshop]
+tags: [workshop, exchange]
 byRole: facilitators
+facilitatorsInText: true
 start: "2025-06-21"
 date: "2025.6.21–6.22"
 place: { en: "Jiugang Island, Hsinchu City, Taiwan", zh: "新竹市北區舊港島" }
 image: ../../assets/works/island-of-afterglow.jpg
 imageSubject: participants
+imageAlt:
+  zh: "一位居民手持麥克風，參與者圍坐在紅磚屋前的庭院裡。"
+  en: "A resident holds a microphone as participants gather in a courtyard outside a red brick house."
 imageCaption:
-  zh: "紀柏豪與島港豐巢邀請舊港島居民分享河口的生活經驗。"
-  en: "Po-Hao Chi and Dao Gang Feng Chao invited residents of Jiugang Island to share their experiences of life at the river mouth."
+  zh: "舊港島的居民在自家院子裡談起聚落淹水的經歷。"
+  en: "In a courtyard on Jiugang Island, residents shared their memories of flooding in the village."
 poster: false
 programme: { en: "*Song of the Wind*", zh: "「風之歌」" }
 en:
   title: "Island of Afterglow"
   by: "Po-Hao Chi, Dao Gang Feng Chao"
-  summary: "Po-Hao Chi and Dao Gang Feng Chao led day and night walks on Jiugang Island in Hsinchu, followed by a workshop on making models from memory."
+  summary: "Residents and participants explored daily rhythms on Jiugang Island in Hsinchu through sound walks, shadow plays and model making."
   body:
-    - "Artist **Po-Hao Chi** and **Dao Gang Feng Chao**, a community group based on Jiugang Island, planned day and night walks with local residents. Participants followed changes in light, tides and sound at the mouth of the Touqian River in Hsinchu."
-    - "Curator **Sunyoung Oh** invited Chi and the group to develop the workshop for *Song of the Wind*. Participants marked sounds and residents’ memories of flooding on a hand-drawn map, then built models of the island from memory and scanned them with their phones."
+    - "At the mouth of the Touqian River in Hsinchu, Taiwan, Jiugang Island was once a trading port. As the channel silted up, it became a fishing harbour. Fishers still plan their days around the tides. The sound of traffic on Jiugang Bridge follows the rhythm of the daily commute."
+    - "Korean curator **Sunyoung Oh** launched *Song of the Wind* in Wando to explore how environmental change affects coastal and riverside communities across Asia. Project 7½, the Accton Arts Foundation and the local community group **Dao Gang Feng Chao** co-organized “Island of Afterglow” as part of the project’s fieldwork in Hsinchu."
+    - "At Oh’s invitation, sound artist **Po-Hao Chi** planned day and night walks with the group and island residents. The walks drew on French philosopher Henri Lefebvre’s study of everyday rhythms. Participants listened to the sounds along the route and noted when their breathing and footsteps quickened or slowed."
+    - "On the night walk, participants used light and shadow to tell one resident’s story of crossing a wooden footbridge as a young bride. Drawing on residents’ memories of floods, others used clay and string to trace roads and levees on models of the island."
   credits:
     - "Workshop development with Fang-Yu Tsui and Fifi Hu of Zone Sound Creative"
-    - "Co-organizers: Project 7½, Accton Arts Foundation, Dao Gang Feng Chao"
     - "Support for *Song of the Wind*: Arts Council Korea"
     - "Support for Sonic Sensory Lab’s education programme: National Culture and Arts Foundation, Taiwan"
     - "Courtyard and model photographs: Yao Yu-sheng © *Song of the Wind* project and the participants"
 zh:
   title: "微光小島｜走讀 × 敘事共創工作坊"
   by: "紀柏豪、島港豐巢"
-  summary: "紀柏豪與島港豐巢帶領參與者日夜走訪新竹舊港島，將河口的聲響與居民的記憶記錄在地圖和模型中。"
+  summary: "「微光小島」是「風之歌」在新竹舊港島的田野工作坊。參與者從河口的聲響與居民的記憶出發，用光影和模型呈現島上的生活節奏。"
   body:
-    - "「微光小島」以新竹頭前溪出海口的舊港島為場域。藝術家**紀柏豪**、在地社區營造團隊**島港豐巢**與居民共同規劃走讀路線，帶領參與者在夜間與白天走訪河口，觀察潮汐、光線與沿岸聲響的變化。"
-    - "應策展人 **Sunyoung Oh** 邀請，紀柏豪與島港豐巢為「風之歌」計畫設計了這場工作坊。參與者在手繪地圖上記下沿途的聲音與居民對淹水的記憶，再將各自記得的島嶼做成模型，用手機掃描成三維影像。"
+    - "新竹舊港島位於頭前溪出海口，是昔日竹塹港的所在地。隨著河道淤積，商港逐漸轉為漁港。如今，漁民仍依潮汐安排作息。每天早晚，島上還能聽見通勤車輛駛過舊港大橋的聲音。"
+    - "韓國策展人 **Sunyoung Oh** 在莞島發起跨國藝術計畫「風之歌」，關注環境變遷如何影響亞洲各地河岸與沿海聚落的生活。「微光小島」是計畫在新竹的田野工作坊，由韓國團隊 Project 7½、財團法人智邦藝術基金會與在地團隊**島港豐巢**共同協辦。"
+    - "聲音藝術家**紀柏豪**應邀與島港豐巢、當地居民共同規劃走讀路線，將法國哲學家 Henri Lefebvre 的節奏分析運用在田野調查中。參與者在白天和夜裡走訪聚落，比較沿途的聲響，留意自己的腳步與呼吸何時加快或放慢。"
+    - "一位居民談起當年嫁到舊港島時走過的木板橋。夜間走讀時，參與者用光影重現她過橋的情景。也有人聽了居民講述淹水的經歷，在島嶼模型上用黏土和線材勾勒出堤防與道路。"
   credits:
     - "參與工作坊設計：崔芳瑜、胡貽斐（融聲創意）"
-    - "共同協辦：Project 7½、財團法人智邦藝術基金會、島港豐巢"
     - "「風之歌」計畫支持單位：韓國文化藝術委員會"
     - "聲化感官實驗室教育推廣補助單位：國家文化藝術基金會"
     - "庭院與模型照片：Yao Yu-sheng，©「風之歌」計畫及參與者"
-sessions:
-  - when: "6.21 19:00–21:00"
-    zh: "夜間走讀，在島港豐巢集合，走到舊港大橋下。"
-    en: "Night walk from the Dao Gang Feng Chao community base to Jiugang Bridge."
-  - when: "6.22 10:30–12:00"
-    zh: "日間走讀，沿著捕魚路徑與堤防走訪聚落。"
-    en: "Daytime walk along fishing paths and the levee, with visits to residents in the village."
-  - when: "6.22 13:00–15:30"
-    zh: "舊港里活動中心，島嶼模型製作、故事分享與立體掃描。"
-    en: "Model making, storytelling and 3D scanning at Jiugang Village Activity Centre."
-speakers:
-  - name: { zh: "紀柏豪", en: "Po-Hao Chi" }
-    bio:
-      zh: "聲音藝術家。他在新竹舊港島與汐止基隆河沿岸從事田野調查，透過錄音、走讀與居民訪談，研究人們如何適應河川水位的變化。"
-      en: "Chi is a sound artist. In his fieldwork on Jiugang Island and along the Keelung River in Xizhi, he uses recordings, walks and interviews to study how people live with changing water levels."
-  - name: { zh: "島港豐巢", en: "Dao Gang Feng Chao" }
-    bio:
-      zh: "新竹舊港島的社區營造團隊。團隊與居民從過去捕魚的路徑和聚落的淹水經驗，整理出這次走讀的路線。"
-      en: "This community group works with residents of Jiugang Island in Hsinchu. Together they drew on old fishing routes and memories of flooding to plan the walks."
 reading:
   - href: "https://hy-phen.space/journal/issue-4/island-of-afterglow/"
     en: "Po-Hao Chi, “Island of Afterglow: Attuning to Rhythms at the Edge of Water,” *Hyphen Journal*, issue 4, 2025"
     zh: "紀柏豪，〈Island of Afterglow: Attuning to Rhythms at the Edge of Water〉，《Hyphen Journal》第 4 期，2025 年"
+  - href: "https://hy-phen.space/journal/issue-4/song-of-the-wind/"
+    en: "Sunyoung Oh, “Song of the Wind: Imagining the Future of Collaboration through Incomplete Rhythms (2022–2025),” *Hyphen Journal*, issue 4, 2025"
+    zh: "Sunyoung Oh，〈Song of the Wind: Imagining the Future of Collaboration through Incomplete Rhythms (2022–2025)〉，《Hyphen Journal》第 4 期，2025 年"
   - href: "https://zonesoundcreative.com/blog/lefebvre-rhythmanalysis"
     en: "Field notes on rhythm and daily life on Jiugang Island (in Mandarin)"
     zh: "〈在舊港島練習節奏分析：從 Lefebvre 的 Rhythmanalysis 談起〉，融聲創意"
+  - href: "https://zonesoundcreative.com/blog/illuminating-with-light"
+    en: "Fang-Yu Tsui on storytelling with light and shadow (in Mandarin)"
+    zh: "崔芳瑜，〈以光輝映：舊港島光影敘事〉，融聲創意"
+  - href: "https://zonesoundcreative.com/blog/the-inner-island"
+    en: "Fifi Hu on making models of Jiugang Island from memory (in Mandarin)"
+    zh: "胡貽斐，〈微光小島：舊港島的傾聽、陪伴與轉譯〉，融聲創意"
 gallery:
   - image: ../../assets/works/island-of-afterglow-map.jpg
     subject: material

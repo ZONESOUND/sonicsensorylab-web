@@ -79,7 +79,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
 ---
 <Base lang={lang} path={`works/${work.id}/`} title={plain(text.title)} description={description} image={image.src}>
   <script is:inline type="application/ld+json" set:html={schema} />
-  <article>
+  <article data-facilitators-in-text={work.data.facilitatorsInText || undefined}>
     {archive && <ArchiveWall {archive} {lang} />}
     {!archive && !side && (imageCaption ? (
       <figure class="wide captioned-hero" data-subject={work.data.imageSubject} style={`--aspect: ${image.width / image.height}`}>

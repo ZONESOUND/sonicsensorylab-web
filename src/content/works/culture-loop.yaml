@@ -9,6 +9,7 @@ start: "2026-12-10"
 date: "2026.12.10–12.30"
 showEnglishTitle: true
 current:
+  title: { en: "Culture Loop at OPEN LAB", zh: "《培養迴路》參展「OPEN LAB」" }
   en: "G.MAP, Gwangju"
   zh: "韓國光州 G.MAP"
   timeZone: "Asia/Seoul"

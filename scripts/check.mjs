@@ -109,7 +109,7 @@ for (const p of pages) {
       errors.push(p + ': member list must be in one disclosure, closed on entry');
     }
   }
-  if (html.includes('<article>')) {
+  if (/<article\b/.test(html)) {
     // Google Events only accepts a physical venue. Archive pages must remain indexable
     // even when they aren't listings for an event that readers can attend.
     const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
@@ -173,8 +173,15 @@ for (const p of pages) {
     const tags = html.split('<div class="work-tags">')[1]?.split('</div>')[0] ?? '';
     if (tags.includes('class="sq event"')) {
       const profiles = html.match(/<section class="profiles" id="speakers">([\s\S]*?)<\/section>/)?.[1] ?? '';
-      const names = [...profiles.matchAll(/<dt><b>([^<]+)<\/b><\/dt><dd>(?!<\/dd>)/g)].map(m => m[1]);
-      if (!names.length || !html.includes('href="#speakers"')) errors.push(p + ': missing event profiles or link');
+      const jump = html.includes('href="#speakers"');
+      const inText = html.includes('data-facilitators-in-text="true"');
+      const names = inText
+        ? [...html.matchAll(/<dd class="byline">([\s\S]*?)<\/dd>/g)].flatMap(m => clean(m[1].split('<small>')[0]).split(/, |、/))
+        : [...profiles.matchAll(/<dt><b>([^<]+)<\/b><\/dt><dd>(?!<\/dd>)/g)].map(m => m[1]);
+      if (inText) {
+        if (html.includes('id="speakers"') || jump || !names.length || names.some(name => !seen.has(name)))
+          errors.push(p + ': check facilitator credits in the body');
+      } else if (!names.length || !jump) errors.push(p + ': missing event profiles or link');
       for (const [figure] of html.matchAll(/<figure\b[^>]*data-subject="speakers"[^>]*>[\s\S]*?<\/figure>/g)) {
         const caption = figure.match(/<figcaption>([\s\S]*?)<\/figcaption>/)?.[1] ?? '';
         if (!names.some(name => caption.includes(name))) errors.push(p + ': missing speaker in rendered caption');

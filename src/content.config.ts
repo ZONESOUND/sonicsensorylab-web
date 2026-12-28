@@ -84,6 +84,8 @@ const works = defineCollection({
       // is listed until the editor closes it, without guessing an end date.
       current: z.object({
         ...caption,
+        // Full listing titles for an external show, independent of the work title.
+        title: z.object(caption).strict().optional(),
         // A still or a pair of illustrations. Small screens show the first image.
         images: z.array(image()).min(1).max(2).optional(),
         timeZone: z.string().refine(tz => {
@@ -139,6 +141,7 @@ const works = defineCollection({
       }).strict().optional(),
       artists: z.array(profile).default([]),
       speakers: z.array(profile).default([]),
+      facilitatorsInText: z.boolean().default(false),
       archive: z.object({
         source: archiveSource,
         history: z.array(record).default([]),
@@ -183,6 +186,9 @@ const works = defineCollection({
         'Only a project with a single starting milestone can be ongoing.')
       .refine(w => !w.imagePrint || w.imageCaption, 'A treated lead photograph needs a caption.')
       .refine(w => !w.runs || !w.publicEvent, 'Publish separate listings for separate public events.')
+      .refine(w => !w.facilitatorsInText ||
+        (w.byRole === 'facilitators' && w.tags.includes('workshop') && !w.speakers.length),
+        'Introduce workshop facilitators either in the text or in separate profiles.')
       .refine(w => w.byPeople
       ? !!w.byRole && !w.en.by && !w.zh.by
       : !!w.byRole === !!w.en.by && !!w.byRole === !!w.zh.by,
@@ -196,7 +202,8 @@ const works = defineCollection({
         if (!w.tags.some(tag => filterOf(tag) === 'event')) return;
         const issue = (path: (string | number)[], message: string) =>
           ctx.addIssue({ code: 'custom', path, message });
-        if (!w.byRole || !w.speakers.length) issue(['speakers'], 'Credit and introduce the people leading the event.');
+        if (!w.byRole || (!w.speakers.length && !w.facilitatorsInText))
+          issue(['speakers'], 'Credit and introduce the people leading the event.');
 
         // A group in the programme can have a different order from the bios.
         // A thesis advisor in the credits does not imply attendance.
@@ -205,9 +212,16 @@ const works = defineCollection({
           ...w.contributors.filter(c => c.role !== 'advisor')];
         for (const credit of credits) {
           const zh = credit.zh.split('、'), en = credit.en.split(', ');
-          if (zh.length !== en.length) issue(['speakers'], 'Check the number of names in ' + credit.en);
+          if (zh.length !== en.length) {
+            issue(['speakers'], 'Check the number of names in ' + credit.en);
+            continue;
+          }
           for (const [i, name] of zh.entries()) {
-            if (!names.some(n => n.zh === name && n.en === en[i]))
+            if (w.facilitatorsInText) {
+              if (!w.zh.body.some(p => p.includes(`**${name}**`)) || !w.en.body.some(p => p.includes(`**${en[i]}**`)))
+                issue(['facilitatorsInText'], 'Credit each facilitator in both introductions.');
+              names.push({ zh: name, en: en[i] });
+            } else if (!names.some(n => n.zh === name && n.en === en[i]))
               issue(['speakers'], 'Missing or mismatched profile for ' + name + ' / ' + en[i]);
           }
         }
