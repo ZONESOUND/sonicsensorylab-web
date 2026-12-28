@@ -43,6 +43,7 @@
 .now-image.pair { background: white; }
 .now-image.pair img { height: 92%; }
 .now-image.pair img + img { display: none; }
+.now-image.mirror img { height: 100%; }
 .current .sq { grid-area: 1 / 1; width: 10px; height: 10px; margin: 0; z-index: 1; }
 .now-title { grid-column: 2; align-self: end; font-size: clamp(16px, 2vw, 21px); text-wrap: balance; }
 .now-title:lang(en) { letter-spacing: -.02em; }
@@ -86,6 +87,11 @@
     opacity: 0; pointer-events: none; aspect-ratio: auto;
   }
   .current[data-count] .pair img { display: block; width: 48%; }
+  /* Join matching prints at the centre, cropping only the inner paper edge. */
+  .current[data-count] .mirror img {
+    width: 50%; height: auto; aspect-ratio: .9; object-fit: cover; object-position: left center;
+  }
+  .current[data-count] .mirror img + img { transform: scaleX(-1); }
   .current[data-count] .sq {
     width: 11px; height: 11px; align-self: start;
     margin-top: calc(var(--title-size) * .675 - 5.5px);

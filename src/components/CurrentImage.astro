@@ -19,7 +19,7 @@ const crop = !second && !poster && !vector && width >= 5 ? await getImage({
 }) : null;
 ---
 {second ? (
-  <span class="now-image pair">
+  <span class:list={['now-image', 'pair', { mirror: first.src === second.src }]}>
     {images.map(src =>
       <Image {src} alt="" loading="lazy" decoding="async" quality={83}
         widths={widths(Math.min(src.width, 660), [96, 192, 256, 320, 420])}

@@ -5,12 +5,13 @@ dateLabel: { en: "First meeting", zh: "首次聚會" }
 place: { en: "Online", zh: "線上" }
 showEnglishTitle: true
 current:
-  images: [../../assets/works/hearing-duet.svg]
+  # Repeat the cover illustration for a facing pair on wide screens.
+  images: [../../assets/works/hearing-ear.png, ../../assets/works/hearing-ear.png]
   en: "Research group"
   zh: "共學研究計畫"
   ongoing: true
 image: ../../assets/works/hearing-each-other.png
-cardImage: ../../assets/works/hearing-each-other-card.png
+cardImage: ../../assets/works/hearing-touch.png
 imageAlt:
   en: "Hearing Each Other. Pink waves and pulses run at different rhythms across a deep violet background."
   zh: "「聽見彼此」的中英文標題下方，深紫色底上排列著疏密不同的粉紅色波形。"
