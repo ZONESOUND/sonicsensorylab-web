@@ -12,7 +12,8 @@ const widths = (limit: number, candidates: number[]) => [...candidates.filter(w 
 // Match the compact slot at build time. Only photos can be cropped.
 // Posters and the two square illustrations keep their full composition.
 const width = Math.floor(Math.min(first.width, first.height * 1.25, 400) / 5) * 5;
-const crop = !second && !poster && width >= 5 ? await getImage({
+const vector = first.format === 'svg';
+const crop = !second && !poster && !vector && width >= 5 ? await getImage({
   src: first, width, height: width * 4 / 5, fit: 'cover', position: 'center',
   widths: widths(width, [105, 140, 210, 270, 320]), quality: 83, format: 'webp',
 }) : null;
@@ -24,6 +25,10 @@ const crop = !second && !poster && width >= 5 ? await getImage({
         widths={widths(Math.min(src.width, 660), [96, 192, 256, 320, 420])}
         sizes={`${wide} min(25vw, 320px), clamp(60px, 20vw, 100px)`} />
     )}
+  </span>
+) : vector ? (
+  <span class="now-image">
+    <img src={first.src} width={first.width} height={first.height} alt="" loading="lazy" decoding="async" />
   </span>
 ) : (
   <picture class:list={['now-image', { poster }]}>

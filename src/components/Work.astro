@@ -100,8 +100,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       <div class="meta">
         {journal && <div class="group-status">
           {work.data.current?.ongoing && <strong>{lang === 'zh' ? '計畫進行中' : 'In progress'}</strong>}
-          <Inline prose text={journal.notice[lang]} /><br />
-          <a class="link" href="#members">{lang === 'zh' ? '認識共學成員' : 'Meet the participants'} ↓</a>
+          <Inline prose text={journal.notice[lang]} />
         </div>}
         <dl class="details">
           {bylines.map(({ role, names, alphabetical, note }) => <>
@@ -152,18 +151,20 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       <div class="body">{text.body.map((p) => <p><Inline prose text={p} /></p>)}
         {sessions.length > 0 && <dl class="sessions">{sessions.map(item =>
           <><dt>{item.when}</dt><dd><Inline text={item[lang]} /></dd></>)}</dl>}
-        {journal && <section class="journal" id="journal">
-          <h2>{lang === 'zh' ? '共學紀錄' : 'Research journal'}</h2>
-          {journal.entries.toSorted((a,b) => b.date.localeCompare(a.date)).map(entry => <>
-            <h3><time datetime={entry.date}>{entry.date.replaceAll('-', '.')}</time>{entry.title[lang]}</h3>
-            <p><Inline prose text={entry[lang]} /></p>
-          </>)}
-        </section>}
         {!archive && !journal && <WorkLinks {lang} {related} {reading} />}
         {!guide && !journal && text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>
     {journal && <>
+      <section class="journal" id="journal">
+        <h2>{lang === 'zh' ? '共學紀錄' : 'Research journal'}</h2>
+        {journal.entries.toSorted((a,b) => b.date.localeCompare(a.date)).map(entry => (
+          <div class="journal-entry">
+            <h3><time datetime={entry.date}>{entry.date.replaceAll('-', '.')}</time>{entry.title[lang]}</h3>
+            <div class="body"><p><Inline prose text={entry[lang]} /></p></div>
+          </div>
+        ))}
+      </section>
       <ResearchGroup {journal} {lang} />
       <div class="journal-tail">
         <WorkLinks {lang} {related} {reading} />

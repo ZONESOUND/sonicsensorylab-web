@@ -11,15 +11,15 @@ interface Props {
 const { journal, lang } = Astro.props;
 const zh = lang === 'zh';
 ---
-<section class="research-group" id="members" aria-labelledby="members-heading">
-  <header>
-    <h2 id="members-heading">{zh ? '共學成員' : 'Participants'}</h2>
-    <p>{zh ? '依第一次聚會的分享順序排列' : 'In order of presentation at the first meeting'}</p>
-  </header>
+<details class="research-group" id="members">
+  <summary>
+    <h2>{zh ? '共學成員' : 'Participants'}<span aria-hidden="true" class="group-toggle"></span></h2>
+  </summary>
+  <p class="group-order">{zh ? '依首次聚會的分享順序排列' : 'In order of presentation at the first meeting'}</p>
   <ul>
     {journal.members.map(({ name, bio, image }) => (
       <li>
-        <Image src={image} alt="" widths={[144, 288, 400]} sizes="(max-width: 700px) 24vw, 144px" quality={88} loading="lazy" />
+        <Image src={image} alt="" widths={[108, 216, 324]} sizes="(max-width: 440px) 23vw, 108px" quality={88} loading="lazy" />
         <div>
           <h3>{name[lang]}</h3>
           <p><Inline prose text={bio[lang]} /></p>
@@ -27,7 +27,7 @@ const zh = lang === 'zh';
       </li>
     ))}
   </ul>
-</section>
+</details>
 <script is:inline>
   (() => {
     const language = document.querySelector('.site-header .lang');
