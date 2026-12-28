@@ -31,7 +31,9 @@ const ui = zh
   </div>}
   <section id="screens" aria-labelledby="screens-title">
     <h2 id="screens-title">{zh ? '放映選輯' : 'Films'}</h2>
-    <p class="guide-note">{zh ? '現場放映多部作品。點選劇照可閱讀介紹。' : 'These films were shown at the exhibition. Select a still to read more.'}</p>
+    <p class="guide-note">
+      <span>{zh ? '現場放映多部作品。' : 'These films were shown at the exhibition.'}</span>{!zh && ' '}<span>{zh ? '點選劇照可閱讀介紹。' : 'Select a still to read more.'}</span>
+    </p>
     <div class="programmes">
       {screens.map(screen => (
         <section class="programme" style={{'--films': screen.entries.length}}>
