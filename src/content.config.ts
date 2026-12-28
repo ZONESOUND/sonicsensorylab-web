@@ -78,6 +78,17 @@ const works = defineCollection({
       period: z.string().optional(), // overall period when date refers to an exhibition or first session
       exhibition: z.object(caption).strict().optional(),
       date: z.string(), // shown on the page
+      dateLabel: z.object(caption).strict().optional(),
+      // A short venue or format for the home index. An ongoing project
+      // is listed until the editor closes it, without guessing an end date.
+      current: z.object({
+        ...caption,
+        timeZone: z.string().refine(tz => {
+          try { new Intl.DateTimeFormat('en', { timeZone: tz }); return true; }
+          catch { return false; }
+        }, 'Unknown local time zone.').default('Asia/Taipei'),
+        ongoing: z.boolean().default(false),
+      }).strict().optional(),
       // For exhibitions with a closure between runs, date is the span on the index.
       runs: z.array(z.string().regex(/^\d{4}\.\d{1,2}\.\d{1,2}–(?:\d{4}\.)?\d{1,2}\.\d{1,2}$/)).min(2).optional(),
       place: z.object({ en: z.string().min(1), zh: z.string().min(1) }).strict().optional(), // set only when a source names it
@@ -115,6 +126,13 @@ const works = defineCollection({
       }).strict()).default([]),
       mediaTitle: z.object(caption).strict().optional(),
       audio: z.object({ file, ...caption }).strict().optional(),
+      journal: z.object({
+        notice: z.object(caption).strict(),
+        entries: z.array(z.object({
+          date: z.iso.date(), title: z.object(caption).strict(), ...caption,
+        }).strict()).min(1),
+        members: z.array(profile.extend({ image: image() })).min(1),
+      }).strict().optional(),
       artists: z.array(profile).default([]),
       speakers: z.array(profile).default([]),
       archive: z.object({
@@ -155,6 +173,10 @@ const works = defineCollection({
     }).strict().refine(w => !w.publicEvent || (w.place && w.place.en !== 'Online' && w.place.zh !== '線上'
       && /^\d{4}\.\d+\.\d+/.test(w.date)),
       'A public event needs a physical venue and an exact date.')
+      .refine(w => !w.current || (!w.runs && /^\d{4}\.\d{1,2}\.\d{1,2}(?:–(?:\d{4}\.)?\d{1,2}\.\d{1,2})?$/.test(w.date)),
+        'The current programme requires one precise date or date range.')
+      .refine(w => !w.current?.ongoing || (w.tags.includes('project') && !w.publicEvent && !w.date.includes('–')),
+        'Only a project with a single starting milestone can be ongoing.')
       .refine(w => !w.imagePrint || w.imageCaption, 'A treated lead photograph needs a caption.')
       .refine(w => !w.runs || !w.publicEvent, 'Publish separate listings for separate public events.')
       .refine(w => w.byPeople

@@ -75,6 +75,7 @@ const identity = home && {
     <header class="wrap site-header">
       {!home && <a class="brand" href={url(lang)}>{t.name}</a>}
       <nav aria-label={lang === 'zh' ? '主要導覽' : 'Main navigation'}>
+        <slot name="current" />
         <a href={url(lang) + '#all'} aria-current={current === 'work' ? 'page' : undefined}>{t.work}</a>
         <a href={url(lang, 'about/')} aria-current={current === 'about' ? 'page' : undefined}>{t.about}</a>
         <a class="lang" href={url(other, path)} lang={t.otherLang} hreflang={t.otherLang}>{t.other}</a>

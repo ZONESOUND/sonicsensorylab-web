@@ -6,6 +6,7 @@ byPeople:
 start: "2026-12-26"
 date: "2026.12.26–2027.01.24"
 place: { en: "Sonic Sensory Lab, W102, 1F, Cultural Cube, Taipei Music Center, Taipei", zh: "聲化感官實驗室，臺北流行音樂中心文化館 1 樓 W102" }
+current: { en: "Taipei Music Center", zh: "臺北流行音樂中心" }
 publicEvent:
   street: { en: "No. 99, Sec. 7, Zhongxiao E. Rd., Nangang District", zh: "臺北市南港區忠孝東路七段 99 號" }
   city: { en: "Taipei", zh: "臺北市" }

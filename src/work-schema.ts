@@ -3,7 +3,7 @@ import { plain } from './editorial';
 import { ui, url, type Lang } from './i18n';
 
 // Use the published dates, not the sorting key. Keep the precision of year and month ranges.
-function interval(value: string, time?: string) {
+export function interval(value: string, time?: string) {
   const [first, last] = value.split('–');
   const iso = (part: string) => part.split('.').map(n => n.padStart(2, '0')).join('-');
   const start = iso(first);

@@ -1,0 +1,52 @@
+---
+import { url, type Lang } from '../i18n';
+import type { currentProgramme } from '../current';
+interface Props { entries: ReturnType<typeof currentProgramme>; lang: Lang; label: string }
+const { entries, lang, label } = Astro.props;
+---
+<section class="current" id="now" aria-labelledby="now-label" hidden={!entries.some(e => e.active)}>
+  <h2 id="now-label">{label}</h2>
+  <ul>
+    {entries.map(e => (
+      <li hidden={!e.active} data-start={e.start} data-end={e.end} data-zone={e.timeZone}>
+        <a href={url(lang, 'works/' + e.id + '/')}>
+          <i class={`sq ${e.category}`} aria-hidden="true"></i>
+          <span class="now-title">{e.title}</span>
+          <span class="now-place">{e.context}</span>
+          <span class="now-date">{e.end ? <time datetime={e.end}>{e.when}</time> : e.when}</span>
+          <span class="now-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>
+<script is:inline>
+  // GitHub Pages serves a static build. Recheck the local day after midnight
+  // and when the browser restores a tab, even without a fresh deployment.
+  (() => {
+    const section = document.getElementById('now');
+    const jump = document.querySelector('.now-jump');
+    if (!section || !jump) return;
+    const rows = Array.from(section.querySelectorAll('li'), node => ({
+      node, day: new Intl.DateTimeFormat('sv-SE', { timeZone: node.dataset.zone }),
+    }));
+    let timer;
+    function sync() {
+      clearTimeout(timer);
+      const now = new Date();
+      let pending = false;
+      for (const { node, day } of rows) {
+        const today = day.format(now);
+        const { start, end } = node.dataset;
+        const upcoming = today < start;
+        node.hidden = upcoming || (!!end && today > end);
+        if (upcoming || (end && today <= end)) pending = true;
+      }
+      jump.hidden = section.hidden = rows.every(({ node }) => node.hidden);
+      if (pending && !document.hidden) timer = setTimeout(sync, 60050 - now.getTime() % 60000);
+    }
+    sync();
+    addEventListener('pageshow', sync);
+    document.addEventListener('visibilitychange', sync);
+  })();
+</script>

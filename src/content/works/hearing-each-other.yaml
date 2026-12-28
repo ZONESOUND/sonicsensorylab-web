@@ -1,0 +1,90 @@
+tags: [project]
+start: "2026-12-27"
+date: "2026.12.27"
+dateLabel: { en: "First meeting", zh: "首次聚會" }
+place: { en: "Online", zh: "線上" }
+current:
+  en: "Research group"
+  zh: "共學研究計畫"
+  ongoing: true
+image: ../../assets/works/hearing-each-other.png
+cardImage: ../../assets/works/hearing-each-other-card.png
+imageAlt:
+  en: "Hearing Each Other. Pink waves and pulses run at different rhythms across a deep violet background."
+  zh: "「聽見彼此」的中英文標題下方，深紫色底上排列著疏密不同的粉紅色波形。"
+poster: true
+related: [body-electric, another-shape-of-sound]
+reading:
+  - href: "https://sonicsensorylab.art/rhythmic-entanglements.pdf"
+    en: "*Rhythmic Entanglements* (bilingual foldout, PDF)"
+    zh: "《節奏繞纏》中英雙語摺頁（PDF）"
+en:
+  title: "Hearing Each Other"
+  summary: "Hearing Each Other explores how differences in hearing and movement shape the way we make music together. Meet the eight participants and follow their research."
+  body:
+    - "**Zone Sound Creative** brought together eight people working in music, design, performance and museum education for *Hearing Each Other*. The group explores how people who hear and move in different ways can make music together."
+    - "In *Body Electric* and *Rhythmic Entanglements*, participants used their breath or the movement of a pair of handles to make music. How closely do those sounds match what the player feels? Group members will try out ideas with collaborators and bring their observations back to the group."
+  credits:
+    - "Project lead: Po-Hao Chi"
+    - "Project coordination: Fifi Hu"
+    - "Supported by the National Culture and Arts Foundation, Taiwan"
+zh:
+  title: "聽見彼此"
+  summary: "「聽見彼此」邀請八位創作者與研究者，從各自的聽覺與身體經驗出發，探討不同的人如何一起創作音樂。共學紀錄與成員的試作將在這裡陸續更新。"
+  body:
+    - "「聽見彼此：多元身體的聲音、感知與共融實踐」是**融聲創意**發起的共學研究計畫。八位成員來自音樂、設計、表演藝術與博物館教育等領域，共同探討聽覺經驗與身體條件各異的人如何一起創作音樂。"
+    - "在「生物電聲」和「節奏繞纏」中，團隊曾把呼吸的起伏、推拉把手的動作轉成聲音。這些聲音與演奏者當下的感受有多接近？共學成員將各自發展試作，邀請夥伴體驗，再把觀察與回饋帶回聚會討論。"
+  credits:
+    - "計畫主持：紀柏豪"
+    - "專案統籌：胡貽斐"
+    - "補助單位：國家文化藝術基金會"
+journal:
+  notice:
+    zh: "這裡會持續更新共學紀錄，陸續分享成員的研究筆記與試作過程。"
+    en: "We’ll update this page with notes from our gatherings, experiments and essays by the participants."
+  entries:
+    - date: "2026-12-27"
+      title: { zh: "差異與聆聽", en: "Differences in Listening" }
+      zh: "第一次線上聚會討論「聽覺多樣性」。團隊以公共洗手間的烘手機為例，談到設計公共空間時，通常以誰的聽覺經驗為準。八位成員也分享了自己的創作與教學經驗，從舞蹈練習中對呼吸的覺察，談到如何用觸覺感受聲音。"
+      en: "At our first online meeting, a study of hand dryers in public bathrooms prompted a discussion about whose hearing guides the design of public spaces. Members shared examples from their work, including how dancers listen to their breathing and how people experience sound through touch."
+  members:
+    - name: { zh: "保羅", en: "Paul" }
+      image: ../../assets/works/hearing-handles.png
+      bio:
+        zh: "從事互動設計，曾和團隊將上肢復健器材「同動車」改裝成樂器。推拉連動的把手就能控制聲音與投影。"
+        en: "Paul designs musical interfaces. In one project, players controlled sound and projected images by moving the linked handles of a rehabilitation device."
+    - name: { zh: "芝良", en: "Chih-Liang" }
+      image: ../../assets/works/hearing-guzheng.png
+      bio:
+        zh: "作曲家，關注運動與演奏的關係。曾讓表演者戴著心率感測器在舞臺上跑步，以心跳的變化即時改變古箏的聲音。"
+        en: "Composer Chih-Liang uses movement in performance. In one work, a runner’s heart rate changed the sound of a guzheng, a Chinese zither."
+    - name: { zh: "哲瑀", en: "DEL" }
+      image: ../../assets/works/hearing-radios.png
+      bio:
+        zh: "創作當代音樂與聲音裝置。在《月光》中，八臺收音機各自播放聲音，細微的時間差隨著展期逐漸累積。"
+        en: "DEL composes contemporary music and makes sound installations. In one piece, eight radios slowly drifted out of sync over the course of the exhibition."
+    - name: { zh: "臨霜", en: "Lin-Shuang" }
+      image: ../../assets/works/hearing-piano.png
+      bio:
+        zh: "創作橫跨應用音樂與新媒體藝術。曾邀請參與者把形容自己的詞畫下來，再依照畫裡的線條與色彩即興彈奏鋼琴。"
+        en: "Lin-Shuang works in music and new media. In one project, participants drew words that described them. Lin-Shuang improvised on piano from the drawings alone."
+    - name: { zh: "思雅", en: "Debby" }
+      image: ../../assets/works/hearing-headphones.png
+      bio:
+        zh: "爵士作曲家與演奏者，近年也參與劇場創作。在《群體動物》中，觀眾聽著耳機裡的指令行動，從不同角色的視角經歷同一場事件。"
+        en: "Debby composes and performs jazz. In a theatre piece, audience members followed instructions through headphones to act out different roles in the same event."
+    - name: { zh: "唯秀", en: "Hsiuuu" }
+      image: ../../assets/works/hearing-walking.png
+      bio:
+        zh: "從事舞蹈、操偶與教學。長年的舞蹈訓練讓唯秀習慣留意呼吸與肌肉張力，也關心成長環境如何影響身體記憶。"
+        en: "Hsiuuu works in dance, puppetry and teaching. Years of dance training inform a close attention to breathing, muscle tension and memories of movement."
+    - name: { zh: "曼嘉", en: "Jiajia" }
+      image: ../../assets/works/hearing-touch.png
+      bio:
+        zh: "從戲劇與視覺創作探索人與人之間的溝通。在一場車站演出中，演員穿梭於人群之間，用旋律代替臺詞。"
+        en: "Jiajia explores how people communicate through theatre and visual art. In one performance, actors moved through a station, trading melodies in place of spoken lines."
+    - name: { zh: "軒齊", en: "Hsuan-Chi" }
+      image: ../../assets/works/hearing-fieldnotes.png
+      bio:
+        zh: "從事博物館教育與策展。曾帶領學員在森林和校園裡散步，以感官筆記、繪圖與藍晒記錄沿途的觀察。"
+        en: "A museum educator and curator, Hsuan-Chi has led walks in forests and on school grounds, using journals, drawings and cyanotype prints to record observations."

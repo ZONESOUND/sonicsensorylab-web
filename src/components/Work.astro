@@ -4,6 +4,7 @@ import type { CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { displayTags, filterOf } from '../tags';
 import Card from './Card.astro';
+import ResearchGroup from './ResearchGroup.astro';
 import WorkGallery from './WorkGallery.astro';
 import PhotoPrint from './PhotoPrint.astro';
 import ArchiveGuide from './ArchiveGuide.astro';
@@ -18,7 +19,7 @@ import { ui, url, works, type Lang } from '../i18n';
 interface Props { lang: Lang; work: CollectionEntry<'works'>; next: CollectionEntry<'works'> }
 const { lang, work, next } = Astro.props;
 const t = ui[lang];
-const { image, imageCaption, tags, publicEvent, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists, speakers } = work.data;
+const { journal, image, imageCaption, tags, publicEvent, date, place, time, gallery, partOf, clips, byRole, festival, exhibition, programme, period, film, pdf, instagram, sessions, reading, artists, speakers } = work.data;
 const { statements, mediaTitle, audio, archive, runs } = work.data;
 const guide = statements.length > 0;
 const all = await works();
@@ -71,7 +72,7 @@ const dateLabel = (period || publicEvent?.hours || runs) && tags.includes('exhib
 const placeLabel = place?.en === 'Online' || (tags.includes('residency') && !tags.includes('exhibition'))
   ? labels.location : labels.venue;
 // Label a different venue immediately below the lead photograph.
-const side = !archive && !imageCaption && image.width / image.height < 1.2;
+const side = !archive && !imageCaption && (!!journal || image.width / image.height < 1.2);
 const lead = { src: image, alt: work.data.imageAlt?.[lang] ?? plain(text.title), widths: [640, 1000, 1600, 2000], sizes: '(max-width: 1400px) 100vw, 1280px' };
 const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).replace(/</g, '\\u003c');
 ---
@@ -87,10 +88,15 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
         <figcaption><Inline text={imageCaption[lang]} /></figcaption>
       </figure>
     ) : <Image class="hero" {...lead} loading="eager" />)}
-    <div class:list={['cols', { side, guide }]}>
+    <div class:list={['cols', { side, guide, 'journal-page': journal }]}>
       {side && <Image class="hero" src={image} alt={lead.alt} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
       <h1><WorkTitle title={text.title} by={text.by} /></h1>
       <div class="meta">
+        {journal && <div class="group-status">
+          {work.data.current?.ongoing && <strong>{lang === 'zh' ? '計畫進行中' : 'In progress'}</strong>}
+          <Inline prose text={journal.notice[lang]} /><br />
+          <a class="link" href="#members">{lang === 'zh' ? '認識共學成員' : 'Meet the participants'} ↓</a>
+        </div>}
         <dl class="details">
           {bylines.map(({ role, names, alphabetical, note }) => <>
             <dt>{t.roles[role]}{alphabetical && <span class="name-order" title={orderLabel} aria-label={orderLabel}>A–Z</span>}</dt>
@@ -108,7 +114,7 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
             {lang === 'zh' ? <>「{plain(parent.data.zh.title)}」</> : <cite>{plain(parent.data.en.title)}</cite>}
           </a></dd></>}
           {period && <><dt>{labels.period}</dt><dd>{period}</dd></>}
-          <dt>{dateLabel}</dt><dd>{runs ? runs.map(run => <div>{run}</div>) : date}</dd>
+          <dt>{work.data.dateLabel?.[lang] ?? dateLabel}</dt><dd>{runs ? runs.map(run => <div>{run}</div>) : date}</dd>
           {publicEvent?.hours && <>
             <dt>{lang === 'zh' ? '開放時間' : 'Hours'}</dt>
             <dd>{publicEvent.hours.map(row => <div>{row[lang]}</div>)}</dd>
@@ -140,10 +146,24 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
       <div class="body">{text.body.map((p) => <p><Inline prose text={p} /></p>)}
         {sessions.length > 0 && <dl class="sessions">{sessions.map(item =>
           <><dt>{item.when}</dt><dd><Inline text={item[lang]} /></dd></>)}</dl>}
-        {!archive && <WorkLinks {lang} {related} {reading} />}
-        {!guide && text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
+        {journal && <section class="journal" id="journal">
+          <h2>{lang === 'zh' ? '共學紀錄' : 'Research journal'}</h2>
+          {journal.entries.toSorted((a,b) => b.date.localeCompare(a.date)).map(entry => <>
+            <h3><time datetime={entry.date}>{entry.date.replaceAll('-', '.')}</time>{entry.title[lang]}</h3>
+            <p><Inline prose text={entry[lang]} /></p>
+          </>)}
+        </section>}
+        {!archive && !journal && <WorkLinks {lang} {related} {reading} />}
+        {!guide && !journal && text.credits.length > 0 && <div class="credits">{text.credits.map((c) => <p><Inline text={c} /></p>)}</div>}
       </div>
     </div>
+    {journal && <>
+      <ResearchGroup {journal} {lang} />
+      <div class="journal-tail">
+        <WorkLinks {lang} {related} {reading} />
+        {text.credits.length > 0 && <div class="credits">{text.credits.map(c => <p><Inline text={c} /></p>)}</div>}
+      </div>
+    </>}
     {guide && <div id="works">
       {statements.map(item => <section class="statement">
         <header>

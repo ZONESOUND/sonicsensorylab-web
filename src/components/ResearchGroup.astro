@@ -1,0 +1,40 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../i18n';
+import Inline from './Inline.astro';
+
+interface Props {
+  journal: NonNullable<CollectionEntry<'works'>['data']['journal']>;
+  lang: Lang;
+}
+const { journal, lang } = Astro.props;
+const zh = lang === 'zh';
+---
+<section class="research-group" id="members" aria-labelledby="members-heading">
+  <header>
+    <h2 id="members-heading">{zh ? '共學成員' : 'Participants'}</h2>
+    <p>{zh ? '依第一次聚會的分享順序排列' : 'In order of presentation at the first meeting'}</p>
+  </header>
+  <ul>
+    {journal.members.map(({ name, bio, image }) => (
+      <li>
+        <Image src={image} alt="" widths={[144, 288, 400]} sizes="(max-width: 700px) 24vw, 144px" quality={88} loading="lazy" />
+        <div>
+          <h3>{name[lang]}</h3>
+          <p><Inline prose text={bio[lang]} /></p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>
+<script is:inline>
+  (() => {
+    const language = document.querySelector('.site-header .lang');
+    function keepSection() {
+      language.hash = ['#members', '#journal'].includes(location.hash) ? location.hash : '';
+    }
+    addEventListener('hashchange', keepSection);
+    keepSection();
+  })();
+</script>

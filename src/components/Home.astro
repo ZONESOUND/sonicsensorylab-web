@@ -1,18 +1,26 @@
 ---
 import Inline from './Inline.astro';
 import Base from '../layouts/Base.astro';
+import Current from './Current.astro';
+import { currentProgramme } from '../current';
 import Card from './Card.astro';
 import { ui, works, type Lang } from '../i18n';
 import { filters } from '../tags';
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const all = await works();
+const entries = currentProgramme(all, lang);
+const nowLabel = lang === 'zh' ? '當期活動' : 'What’s on';
 ---
 <Base lang={lang} description={t.homeDescription} current="work" home>
+  <Fragment slot="current">
+    {entries.length > 0 && <a class="now-jump" href="#now" hidden={!entries.some(e => e.active)}>{nowLabel}</a>}
+  </Fragment>
   <div class="top">
     <div class="art"><h1 class="big">{t.name}</h1></div>
     <p class="intro"><Inline prose text={t.lead.replace(t.name, '**'+t.name+'**')} /></p>
   </div>
+  {entries.length > 0 && <Current {entries} {lang} label={nowLabel} />}
   <nav class="filter" id="all" aria-label={t.filter}>
     <a href="#all" data-tag="">{t.all}</a>
     {filters.map((f) => <a href={`#${f}`} data-tag={f}><i class={`sq ${f}`}></i>{
@@ -36,6 +44,8 @@ const all = await works();
   const toggle = scope.querySelector('a')!;
   const narrow = toggle.textContent!.trim();
   const language = document.querySelector<HTMLAnchorElement>('.site-header .lang')!;
+  const now = document.querySelector<HTMLAnchorElement>('.now-jump');
+  const work = document.querySelector<HTMLAnchorElement>('.site-header a[href$="#all"]')!;
   const valid = new Set(['all', 'residency', ...links.map(a => a.dataset.tag)]);
   function read() {
     const key = location.hash.slice(1);
@@ -50,7 +60,15 @@ const all = await works();
     for (const c of cards) {
       c.hidden = residency ? !c.hasAttribute('data-residency') : !!tag && !c.dataset.tags!.split(' ').includes(tag);
     }
-    language.hash = valid.has(key) ? key : '';
+    const onNow = key === 'now' && now && !now.hidden;
+    if (onNow) {
+      now.setAttribute('aria-current', 'location');
+      work.removeAttribute('aria-current');
+    } else {
+      now?.removeAttribute('aria-current');
+      work.setAttribute('aria-current', 'page');
+    }
+    language.hash = valid.has(key) || onNow ? key : '';
   }
   for (const a of [...links, toggle]) a.addEventListener('click', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || e.button !== 0) return;
@@ -60,5 +78,7 @@ const all = await works();
   });
   addEventListener('hashchange', read);
   read();
-  if (location.hash && valid.has(location.hash.slice(1))) filter.scrollIntoView();
+  if (location.hash === '#now') {
+    (document.querySelector('#now:not([hidden])') ?? filter).scrollIntoView();
+  } else if (location.hash && valid.has(location.hash.slice(1))) filter.scrollIntoView();
 </script>
