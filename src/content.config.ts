@@ -50,6 +50,7 @@ const works = defineCollection({
     const record = z.object({
       id: z.string().regex(/^[a-z0-9-]+$/),
       title: z.object(caption).strict(),
+      showEnglishTitle: z.boolean().optional(),
       label: z.object(caption).strict(),
       image: image(),
       alt: z.object(caption).strict(),
@@ -108,6 +109,7 @@ const works = defineCollection({
       imageSubject: subject.optional(),
       imagePrint: print.optional(),
       cardTitle: z.object(caption).strict().optional(),
+      showEnglishTitle: z.boolean().optional(),
       cardImage: image().optional(), // keep the original hero on the work page
       cardCrop: z.object({
         zoom: z.number().min(1).max(2), x: z.number(), y: z.number(),

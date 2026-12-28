@@ -1,4 +1,5 @@
 tags: [exhibition, exchange]
+showEnglishTitle: true
 start: "2024-09-21"
 date: "2024.9.21–11.10"
 runs: ["2024.9.21–10.13", "2024.10.19–11.10"]
@@ -93,6 +94,7 @@ archive:
         - id: helium
           image: ../../assets/cavs/helium.webp
           title: { zh: "天空藝術：氦氣活動", en: "Sky Art: Helium Events" }
+          showEnglishTitle: true
           label: { zh: "奧托・皮納", en: "Otto Piene" }
           alt:
             zh: "人們站在山坡上，五條充滿氦氣的彩色長管在慕尼黑奧林匹克公園上空拱成一道彩虹。"
@@ -102,6 +104,7 @@ archive:
         - id: centerbeam
           image: ../../assets/cavs/centerbeam.webp
           title: { zh: "中心光束", en: "Centerbeam" }
+          showEnglishTitle: true
           label: { zh: "紀錄片 · 1978", en: "Documentary · 1978" }
           alt:
             zh: "《中心光束》在卡塞爾的戶外展場，蒸汽沿著一排傾斜的面板向外噴出。"
@@ -113,7 +116,8 @@ archive:
         - id: light-dance
           image: ../../assets/cavs/light-dance.webp
           title: { zh: "光之舞", en: "Light Dance" }
-          label: { zh: "Seth Riskin · 1985–1987", en: "Seth Riskin · 1985–1987" }
+          showEnglishTitle: true
+          label: { zh: "Seth Riskin · 1987–1995", en: "Seth Riskin · 1987–1995" }
           alt:
             zh: "黑暗中，舞者手腳上的光源在地面和牆角投出交叉的光線。"
             en: "Beams from the dancer’s limbs cross the floor and walls of a dark room."
@@ -124,6 +128,7 @@ archive:
         - id: inner-eye
           image: ../../assets/cavs/eye.webp
           title: { zh: "內在之眼：從內而外", en: "The Inner Eye: From the Inside Out" }
+          showEnglishTitle: true
           label: { zh: "Elizabeth Goldring、Vin Grabill · 1985", en: "Elizabeth Goldring, Vin Grabill · 1985" }
           alt:
             zh: "錄像中，眼睛的特寫浮現紫色、綠色和紅色的重疊輪廓。"
@@ -133,12 +138,13 @@ archive:
         - id: visual-language
           image: ../../assets/cavs/visual-language.webp
           title: { zh: "給盲人的視覺語言", en: "A Visual Language for the Blind" }
-          label: { zh: "Elizabeth Goldring、Robert Webb · 1990 年代", en: "Elizabeth Goldring, Robert Webb · 1990s" }
+          showEnglishTitle: true
+          label: { zh: "Elizabeth Goldring、Robert Webb · 1991", en: "Elizabeth Goldring, Robert Webb · 1991" }
           alt:
-            zh: "藍色投影幕上散布著字母，研究人員坐在幕前操作儀器。"
-            en: "Letters appear on a blue screen behind a researcher at an optical instrument."
-          zh: "一次眼科檢查中，詩人**伊莉莎白・戈德林**請醫師把英文單字「sun」投射到她的視網膜上。那是她幾個月來第一次看見文字。紀錄片介紹她與儀器發明人 **Robert Webb** 的合作。他們將檢查眼底的技術用於閱讀，幫助視障者辨認文字與圖形。"
-          en: "During an eye examination, **Elizabeth Goldring** asked her doctor to project the word “sun” onto her retina. It was the first word she had seen in months. The documentary follows her work with **Robert Webb**, the inventor of the instrument, to help people with limited sight recognise words and images."
+            zh: "藍色投影幕上散布著字母，一個人坐在幕前的桌旁。"
+            en: "Letters are scattered across a blue screen. A person sits at a table in front of it."
+          zh: "一次眼科檢查中，詩人**伊莉莎白・戈德林**請醫師把英文單字「sun」投射到她的視網膜上。那是她幾個月來第一次看見文字。紀錄片介紹她與儀器發明人 **Robert Webb** 的合作。他們將檢查眼底的技術用於閱讀，幫助視障者辨認文字與圖形。片中也收錄了 1991 年 4 月 10 日在 CAVS 演出的《Retinal Poetry》。"
+          en: "During an eye examination, **Elizabeth Goldring** asked her doctor to project the word “sun” onto her retina. It was the first word she had seen in months. The documentary follows her work with **Robert Webb**, the inventor of the instrument, to help people with limited sight recognise words and images. The film also includes footage of *Retinal Poetry*, performed at CAVS on 10 April 1991."
   groups:
     - heading: { zh: "課程與校園", en: "Campus" }
       entries:
@@ -196,6 +202,7 @@ archive:
         - id: icarus
           image: ../../assets/cavs/icarus.webp
           title: { zh: "伊卡洛斯", en: "Icarus" }
+          showEnglishTitle: true
           label: { zh: "雷射歌劇 · 1982", en: "Laser opera · 1982" }
           alt: { zh: "紅色的 Icarus 字樣下方，一個人形張開雙臂，身後是方格。", en: "A figure with outstretched arms against a grid below the title Icarus in red." }
           zh: "**Paul Earls**、**奧托・皮納**與 **Ron Hays** 以希臘神話中伊卡洛斯飛向太陽的故事創作雷射歌劇。海報來自 1982 年奧地利林茲布魯克納音樂廳的演出，片段也收錄在《天空藝術：氦氣活動》中。"

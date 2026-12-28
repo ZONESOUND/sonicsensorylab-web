@@ -15,6 +15,7 @@ interface Props {
 const { entry, source, lang, group, kind = 'document' } = Astro.props;
 const film = kind === 'film';
 const zh = lang === 'zh';
+const showEnglish = zh && entry.showEnglishTitle && entry.title.en !== entry.title.zh;
 const credit = entry.source ?? source;
 const images = entry.second ? [entry, entry.second] : [entry];
 const full = zh ? '開啟大圖' : 'Full image';
@@ -33,7 +34,10 @@ const sizes = kind === 'history'
       )}
     </span>
     <span class="record-heading">
-      <span class="record-name"><Inline text={entry.title[lang]} /></span>
+      <span class="record-name">
+        <Inline text={entry.title[lang]} />
+        {showEnglish && <span class="record-original" lang="en"><Inline text={entry.title.en} /></span>}
+      </span>
       <span class="record-label">{entry.label[lang]}</span>
     </span>
   </summary>

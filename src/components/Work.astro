@@ -32,6 +32,7 @@ const videos = await Promise.all(clips.map(async clip => ({
 })));
 const file = (name: string) => url('en') + name;
 const text = work.data[lang];
+const showEnglish = lang === 'zh' && work.data.showEnglishTitle && plain(text.title) !== plain(work.data.en.title);
 const description = plain(text.summary);
 // Cross-links work in both directions. Formal project membership is listed separately.
 const related = all.filter(w => w.id !== work.id &&
@@ -90,7 +91,12 @@ const schema = JSON.stringify(workSchema(work, lang, Astro.site!, people)).repla
     ) : <Image class="hero" {...lead} loading="eager" />)}
     <div class:list={['cols', { side, guide, 'journal-page': journal }]}>
       {side && <Image class="hero" src={image} alt={lead.alt} widths={[640, 1000, 1600]} sizes="(max-width: 640px) 100vw, 590px" loading="eager" />}
-      <h1><WorkTitle title={text.title} by={text.by} /></h1>
+      {showEnglish ? (
+        <hgroup>
+          <h1><WorkTitle title={text.title} by={text.by} /></h1>
+          <p lang="en"><WorkTitle title={work.data.en.title} by={work.data.en.by} /></p>
+        </hgroup>
+      ) : <h1><WorkTitle title={text.title} by={text.by} /></h1>}
       <div class="meta">
         {journal && <div class="group-status">
           {work.data.current?.ongoing && <strong>{lang === 'zh' ? '計畫進行中' : 'In progress'}</strong>}

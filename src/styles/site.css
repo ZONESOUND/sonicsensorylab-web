@@ -290,10 +290,16 @@ cite { font: italic 1.12em/1 Georgia, 'Times New Roman', serif; }
 .hero { display: block; width: 100%; height: auto; max-height: 78vh; margin-top: 12px; object-fit: contain; object-position: center; }
 .captioned-hero { max-width: calc(78vh * var(--aspect)); margin: 0 auto; }
 .cols { display: grid; grid-template-columns: 1fr 2fr; gap: var(--gap); margin: 36px 0 90px; }
-.cols h1 { grid-column: 1 / -1; margin: 0; font-size: clamp(30px, 3.2vw, 46px); }
+.cols > :is(h1, hgroup) { grid-column: 1 / -1; }
+.cols hgroup { margin: 0; min-width: 0; }
+.cols hgroup p {
+  margin: 7px 0 0; color: var(--soft); font-size: clamp(17px, 1.6vw, 23px);
+  line-height: 1.35; letter-spacing: -.015em; text-wrap: balance;
+}
+.cols h1 { margin: 0; font-size: clamp(30px, 3.2vw, 46px); }
 .cols.side { grid-template-columns: 6fr 7fr; grid-template-rows: auto auto 1fr; margin-top: 12px; }
 .side .hero { grid-row: 1 / span 3; max-height: none; margin: 0; }
-.side h1 { grid-column: auto; }
+.side > :is(h1, hgroup) { grid-column: auto; }
 .meta { margin: 0; font-size: 15px; line-height: 1.8; color: var(--soft); }
 .body { max-width: min(42em, 68ch); overflow-wrap: anywhere; font-size: 17px; line-height: 1.75; }
 article:lang(zh-Hant) .body { max-width: 38em; line-height: 1.95; }
@@ -566,7 +572,7 @@ figcaption { text-wrap: balance; }
 }
 @media (max-width: 700px) {
   .cols.guide { margin: 12px 0 32px; }
-  .guide h1 { grid-row: 1; }
+  .guide > :is(h1, hgroup) { grid-row: 1; }
   .guide .meta { grid-row: 2; }
   .guide .hero { grid-row: 3; }
   .guide .work-tags { display: none; }
@@ -579,7 +585,7 @@ figcaption { text-wrap: balance; }
   .cols.side.journal-page { gap: 22px clamp(34px, 4.6vw, 64px); margin-bottom: 62px; }
   .journal-page .hero { grid-area: 1 / 1 / 3 / 2; }
   .journal-page .meta { grid-area: 3 / 1; }
-  .journal-page h1 { grid-area: 1 / 2; }
+  .journal-page > :is(h1, hgroup) { grid-area: 1 / 2; }
   .journal-page .body { grid-area: 2 / 2 / 4 / 3; }
 }
 .group-status { margin-bottom: 1.3em; max-width: 31ch; text-wrap: pretty; }
